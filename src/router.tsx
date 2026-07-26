@@ -10,6 +10,8 @@ export const getRouter = () => {
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
+    // Indexed URLs all carry a trailing slash — links and matches must too.
+    trailingSlash: "always",
   });
 
   return router;

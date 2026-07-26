@@ -9,8 +9,14 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as IndexRouteImport } from './routes/index'
 
+const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
+  id: '/all-consent-forms',
+  path: '/all-consent-forms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +25,39 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/all-consent-forms'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/all-consent-forms'
+  id: '__root__' | '/' | '/all-consent-forms'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AllConsentFormsRoute: typeof AllConsentFormsRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/all-consent-forms': {
+      id: '/all-consent-forms'
+      path: '/all-consent-forms'
+      fullPath: '/all-consent-forms'
+      preLoaderRoute: typeof AllConsentFormsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +70,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AllConsentFormsRoute: AllConsentFormsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

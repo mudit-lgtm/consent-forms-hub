@@ -10,11 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
+import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
 
 const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
   id: '/all-consent-forms',
   path: '/all-consent-forms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutUsRoute = AboutUsRouteImport.update({
+  id: '/about-us',
+  path: '/about-us',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -25,27 +31,31 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/all-consent-forms'
+  fullPaths: '/' | '/about-us' | '/all-consent-forms'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/all-consent-forms'
-  id: '__root__' | '/' | '/all-consent-forms'
+  to: '/' | '/about-us' | '/all-consent-forms'
+  id: '__root__' | '/' | '/about-us' | '/all-consent-forms'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutUsRoute: typeof AboutUsRoute
   AllConsentFormsRoute: typeof AllConsentFormsRoute
 }
 
@@ -56,6 +66,13 @@ declare module '@tanstack/react-router' {
       path: '/all-consent-forms'
       fullPath: '/all-consent-forms'
       preLoaderRoute: typeof AllConsentFormsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about-us': {
+      id: '/about-us'
+      path: '/about-us'
+      fullPath: '/about-us'
+      preLoaderRoute: typeof AboutUsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -70,6 +87,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutUsRoute: AboutUsRoute,
   AllConsentFormsRoute: AllConsentFormsRoute,
 }
 export const routeTree = rootRouteImport

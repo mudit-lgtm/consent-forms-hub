@@ -44,10 +44,30 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+/**
+ * Indexed URLs all end in a trailing slash. Any page request without one gets a
+ * permanent redirect so we never serve the same content on two URLs.
+ * Skips files (anything with an extension) and API routes.
+ */
+function trailingSlashRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  const { pathname } = url;
+  if (pathname === "/" || pathname.endsWith("/")) return;
+  if (pathname.startsWith("/api/") || pathname.startsWith("/_")) return;
+  if (pathname.slice(pathname.lastIndexOf("/")).includes(".")) return;
+
+  url.pathname = `${pathname}/`;
+  return Response.redirect(url.toString(), 301);
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const redirect = trailingSlashRedirect(request);
+      if (redirect) return redirect;
+
       const handler = await getServerEntry();
+
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
     } catch (error) {

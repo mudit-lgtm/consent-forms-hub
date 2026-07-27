@@ -6,6 +6,8 @@ export interface FormEntry {
   /** Short card blurb */
   blurb: string;
   siloId: SiloId;
+  /** Guide pages are explanatory articles with no downloadable template. */
+  guide?: boolean;
 }
 
 export type SiloId = "interview" | "medical" | "travel" | "nhs";
@@ -17,6 +19,8 @@ export interface Silo {
   pillarPath: string;
   tagline: string;
   forms: FormEntry[];
+  /** Educational articles in the same silo (no download). */
+  guides: FormEntry[];
 }
 
 const f = (siloId: SiloId, path: string, name: string, blurb: string): FormEntry => ({
@@ -26,20 +30,52 @@ const f = (siloId: SiloId, path: string, name: string, blurb: string): FormEntry
   blurb,
 });
 
+const g = (siloId: SiloId, path: string, name: string, blurb: string): FormEntry => ({
+  siloId,
+  path,
+  name,
+  blurb,
+  guide: true,
+});
+
 export const silos: Silo[] = [
   {
     id: "interview",
     name: "Interview & Research Consent Forms",
     navLabel: "Interview Consent Forms",
-    pillarPath: "/interview-consent-form-template/",
+    pillarPath: "/interview-consent-form/",
     tagline:
-      "Consent forms for research interviews, focus groups, dissertations, journalism and recorded conversations.",
+      "Consent forms for research interviews, focus groups, dissertations, journalism, podcasts, video calls and recorded conversations.",
     forms: [
+      f(
+        "interview",
+        "/interview-consent-form-template/",
+        "Interview Consent Form Template",
+        "The blank, general-purpose template you can adapt to almost any interview.",
+      ),
+      f(
+        "interview",
+        "/interview-consent-form-sample/",
+        "Interview Consent Form Sample",
+        "A completed example showing how each field should be filled in.",
+      ),
+      f(
+        "interview",
+        "/informed-interview-consent-form/",
+        "Informed Consent Form for Interviews",
+        "Full informed-consent wording: purpose, risks, rights and withdrawal.",
+      ),
       f(
         "interview",
         "/interview-consent-form-for-research/",
         "Research Interview Consent Form",
-        "The general-purpose consent form for academic and applied research interviews.",
+        "For academic and applied research interviews with a named study.",
+      ),
+      f(
+        "interview",
+        "/irb-interview-consent-form/",
+        "IRB Interview Consent Form",
+        "Structured to match typical Institutional Review Board requirements.",
       ),
       f(
         "interview",
@@ -55,33 +91,9 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/informed-interview-consent-form/",
-        "Informed Consent Form for Interviews",
-        "Full informed-consent wording: purpose, risks, rights and withdrawal.",
-      ),
-      f(
-        "interview",
-        "/journalism-interview-consent-form/",
-        "Journalism Interview Consent Form",
-        "On-the-record, attribution and publication permissions for reporters.",
-      ),
-      f(
-        "interview",
         "/dissertation-interview-consent-form/",
         "Dissertation Interview Consent Form",
         "Sized for masters and PhD fieldwork with supervisor details.",
-      ),
-      f(
-        "interview",
-        "/participant-interview-consent-form/",
-        "Participant Interview Consent Form",
-        "Participant-facing wording in plain, non-academic English.",
-      ),
-      f(
-        "interview",
-        "/simple-interview-consent-form/",
-        "Simple Interview Consent Form",
-        "A one-page form when you need consent fast and without jargon.",
       ),
       f(
         "interview",
@@ -91,21 +103,71 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/interview-consent-form-sample/",
-        "Interview Consent Form Sample",
-        "A completed example showing how each field should be filled in.",
+        "/participant-interview-consent-form/",
+        "Participant Interview Consent Form",
+        "Participant-facing wording in plain, non-academic English.",
       ),
       f(
         "interview",
-        "/irb-interview-consent-form/",
-        "IRB Interview Consent Form",
-        "Structured to match typical Institutional Review Board requirements.",
+        "/journalism-interview-consent-form/",
+        "Journalism Interview Consent Form",
+        "On-the-record status, attribution and the right to quote.",
+      ),
+      f(
+        "interview",
+        "/podcast-interview-consent-form/",
+        "Podcast Interview Consent Form",
+        "Audio publishing, distribution platforms and episode release rights.",
+      ),
+      f(
+        "interview",
+        "/media-interview-consent-form/",
+        "Media Interview Consent Form",
+        "Broadcast, TV and news usage rights, including likeness in footage.",
+      ),
+      f(
+        "interview",
+        "/online-interview-consent-form/",
+        "Online Interview Consent Form",
+        "Remote interviews on Zoom or Teams, data transmission and screen recording.",
+      ),
+      f(
+        "interview",
+        "/video-interview-consent-form/",
+        "Video Interview Consent Form",
+        "Visual recording, facial likeness and editing or reuse of footage.",
       ),
       f(
         "interview",
         "/recording-interview-consent-form/",
         "Recording Consent Form",
-        "Explicit permission to audio or video record and store the interview.",
+        "The act of recording itself: capture, storage and deletion policy.",
+      ),
+      f(
+        "interview",
+        "/ux-interview-consent-form/",
+        "UX Research Interview Consent Form",
+        "Product research sessions, screen plus voice capture and anonymised reporting.",
+      ),
+      f(
+        "interview",
+        "/simple-interview-consent-form/",
+        "Simple Interview Consent Form",
+        "A one-page form when you need consent fast and without jargon.",
+      ),
+    ],
+    guides: [
+      g(
+        "interview",
+        "/what-is-an-interview-consent-form/",
+        "What Is an Interview Consent Form?",
+        "Definition, legal purpose and when you actually need one.",
+      ),
+      g(
+        "interview",
+        "/how-to-write-an-interview-consent-form/",
+        "How to Write an Interview Consent Form",
+        "A step-by-step walkthrough of every clause, with wording examples.",
       ),
     ],
   },
@@ -115,7 +177,7 @@ export const silos: Silo[] = [
     navLabel: "Medical Consent Forms",
     pillarPath: "/medical-consent-forms/",
     tagline:
-      "Treatment, surgery, dental, vaccination and imaging consent forms for clinics and patients.",
+      "Treatment, surgery, dental, vaccination, transfusion and imaging consent forms for clinics and patients.",
     forms: [
       f(
         "medical",
@@ -154,6 +216,7 @@ export const silos: Silo[] = [
         "Radiographic imaging consent with pregnancy and dose checks.",
       ),
     ],
+    guides: [],
   },
   {
     id: "travel",
@@ -161,31 +224,25 @@ export const silos: Silo[] = [
     navLabel: "Travel & Minor Consent Forms",
     pillarPath: "/travel-consent-forms/",
     tagline:
-      "Parental permission letters for children travelling with one parent, a guardian, or alone.",
+      "Parental permission letters for children travelling with one parent, a guardian, a group, or alone.",
     forms: [
       f(
         "travel",
         "/travel-consent-forms/child-travel-consent-form/",
         "Child Travel Consent Form",
-        "The standard letter of permission for a child travelling abroad.",
+        "The standard letter of permission for a child travelling domestically or abroad.",
       ),
       f(
         "travel",
-        "/travel-consent-forms/minor-travel-consent-form-one-parent/",
-        "Minor Travel Consent (One Parent)",
-        "When a child travels with only one of two legal parents.",
-      ),
-      f(
-        "travel",
-        "/travel-consent-forms/minor-travel-consent-form-without-parent/",
-        "Minor Travel Consent (Without a Parent)",
-        "For a child travelling with a relative, group leader or alone.",
+        "/travel-consent-forms/minor-travel-consent-form/",
+        "Minor Travel Consent Form",
+        "Two variants in one: travelling with one parent, or without either parent.",
       ),
       f(
         "travel",
         "/travel-consent-forms/parental-consent-form-for-travel/",
         "Parental Consent Form for Travel",
-        "General parental authorisation including emergency medical consent.",
+        "Broader parental authorisation for school trips, camps and group travel.",
       ),
       f(
         "travel",
@@ -194,6 +251,7 @@ export const silos: Silo[] = [
         "Consent from a non-applying parent for a child's passport.",
       ),
     ],
+    guides: [],
   },
   {
     id: "nhs",
@@ -228,12 +286,13 @@ export const silos: Silo[] = [
         "Best-interests decisions for adults lacking capacity.",
       ),
     ],
+    guides: [],
   },
 ];
 
 export const siloById = Object.fromEntries(silos.map((s) => [s.id, s])) as Record<SiloId, Silo>;
 
-export const allForms: FormEntry[] = silos.flatMap((s) => s.forms);
+export const allForms: FormEntry[] = silos.flatMap((s) => [...s.forms, ...s.guides]);
 
 export function formByPath(path: string): FormEntry | undefined {
   return allForms.find((x) => x.path === path);
@@ -242,7 +301,7 @@ export function formByPath(path: string): FormEntry | undefined {
 /** Related links: 3 siblings from the same silo + 1 cross-silo page. */
 export function relatedFor(path: string, siloId: SiloId): FormEntry[] {
   const silo = siloById[siloId];
-  const siblings = silo.forms.filter((x) => x.path !== path);
+  const siblings = [...silo.forms, ...silo.guides].filter((x) => x.path !== path);
   const start = Math.max(0, siblings.findIndex((x) => x.path > path));
   const picked = [...siblings.slice(start), ...siblings.slice(0, start)].slice(0, 3);
 
@@ -253,14 +312,14 @@ export function relatedFor(path: string, siloId: SiloId): FormEntry[] {
 
 /** 10 most useful templates across all silos, for the homepage. */
 export const popularPaths = [
+  "/interview-consent-form-template/",
   "/interview-consent-form-for-research/",
-  "/qualitative-interview-consent-form/",
   "/focus-group-interview-consent-form/",
+  "/podcast-interview-consent-form/",
   "/medical-consent-forms/general-medical-consent-form/",
   "/medical-consent-forms/surgery-consent-form/",
   "/medical-consent-forms/vaccine-consent-form/",
   "/travel-consent-forms/child-travel-consent-form/",
-  "/travel-consent-forms/parental-consent-form-for-travel/",
   "/nhs-consent-forms/nhs-consent-form-1/",
   "/nhs-consent-forms/nhs-consent-form-2/",
 ];

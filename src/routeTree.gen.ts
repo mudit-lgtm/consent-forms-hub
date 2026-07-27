@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as InterviewConsentFormRouteImport } from './routes/interview-consent-form'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
@@ -23,6 +24,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InterviewConsentFormRoute = InterviewConsentFormRouteImport.update({
+  id: '/interview-consent-form',
+  path: '/interview-consent-form',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
@@ -45,6 +51,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
@@ -52,6 +59,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
@@ -60,6 +68,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
@@ -69,6 +78,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/interview-consent-form'
     | '/privacy-policy'
     | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
@@ -76,6 +86,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/interview-consent-form'
     | '/privacy-policy'
     | '/sitemap.xml'
   id:
@@ -83,6 +94,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/interview-consent-form'
     | '/privacy-policy'
     | '/sitemap.xml'
   fileRoutesById: FileRoutesById
@@ -91,6 +103,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   AllConsentFormsRoute: typeof AllConsentFormsRoute
+  InterviewConsentFormRoute: typeof InterviewConsentFormRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
@@ -109,6 +122,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form': {
+      id: '/interview-consent-form'
+      path: '/interview-consent-form'
+      fullPath: '/interview-consent-form'
+      preLoaderRoute: typeof InterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/all-consent-forms': {
@@ -139,9 +159,20 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   AllConsentFormsRoute: AllConsentFormsRoute,
+  InterviewConsentFormRoute: InterviewConsentFormRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

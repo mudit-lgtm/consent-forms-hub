@@ -71,7 +71,7 @@ function Home() {
               Browse all consent forms <ArrowRight className="size-4" />
             </AppLink>
             <AppLink
-              to="/interview-consent-form-template/"
+              to="/interview-consent-form/"
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold hover:bg-secondary"
             >
               Interview consent forms

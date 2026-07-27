@@ -62,7 +62,29 @@ function AllForms() {
               </li>
             ))}
           </ul>
+
+          {s.guides.length > 0 && (
+            <div className="mt-6">
+              <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+                Guides
+              </h3>
+              <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+                {s.guides.map((f) => (
+                  <li key={f.path}>
+                    <AppLink
+                      to={f.path}
+                      className="group block h-full rounded-xl border border-dashed border-border p-4 transition-colors hover:bg-secondary"
+                    >
+                      <span className="block text-sm font-semibold">{f.name}</span>
+                      <span className="mt-1 block text-xs text-muted-foreground">{f.blurb}</span>
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </section>
+
       ))}
     </div>
   );

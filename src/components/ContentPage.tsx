@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import type { PageContent } from "@/lib/page-content";
 import { buildHead } from "@/lib/seo";
 import { siloById } from "@/data/forms";
@@ -30,13 +29,6 @@ export function headFor(content: PageContent) {
   });
 }
 
-/** Convenience: a fully wired content route in one call. */
-export function contentRoute(id: string, content: PageContent) {
-  return createFileRoute(id as never)({
-    head: () => headFor(content),
-    component: () => <ContentPage content={content} />,
-  });
-}
 
 export function ContentPage({ content }: { content: PageContent }) {
   return (

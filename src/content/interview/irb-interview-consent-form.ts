@@ -93,8 +93,11 @@ export const content: PageContent = {
       ],
     },
     {
-      q2: "placeholder",
-    } as unknown as never,
+      h2: "Common Rule compliance is a floor, not a ceiling",
+      body: [
+        "Meeting the Common Rule elements satisfies the federal minimum, but individual IRBs often add institution-specific requirements: a particular header format, mandatory statements about data storage location, or specific wording for studies involving audio recording. Always check your board's current template language before finalising a form, since wording that was acceptable last year may have been updated.",
+      ],
+    },
   ],
   faqs: [
     {

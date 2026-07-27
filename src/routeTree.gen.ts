@@ -10,8 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SimpleInterviewConsentFormRouteImport } from './routes/simple-interview-consent-form'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as InterviewConsentFormTemplateRouteImport } from './routes/interview-consent-form-template'
+import { Route as InterviewConsentFormSampleRouteImport } from './routes/interview-consent-form-sample'
 import { Route as InterviewConsentFormRouteImport } from './routes/interview-consent-form'
+import { Route as InformedInterviewConsentFormRouteImport } from './routes/informed-interview-consent-form'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
@@ -21,16 +25,40 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SimpleInterviewConsentFormRoute =
+  SimpleInterviewConsentFormRouteImport.update({
+    id: '/simple-interview-consent-form',
+    path: '/simple-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InterviewConsentFormTemplateRoute =
+  InterviewConsentFormTemplateRouteImport.update({
+    id: '/interview-consent-form-template',
+    path: '/interview-consent-form-template',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormSampleRoute =
+  InterviewConsentFormSampleRouteImport.update({
+    id: '/interview-consent-form-sample',
+    path: '/interview-consent-form-sample',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const InterviewConsentFormRoute = InterviewConsentFormRouteImport.update({
   id: '/interview-consent-form',
   path: '/interview-consent-form',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InformedInterviewConsentFormRoute =
+  InformedInterviewConsentFormRouteImport.update({
+    id: '/informed-interview-consent-form',
+    path: '/informed-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
   id: '/all-consent-forms',
   path: '/all-consent-forms',
@@ -51,16 +79,24 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
   '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
   '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesById {
@@ -68,8 +104,12 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
   '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRouteTypes {
@@ -78,24 +118,36 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/informed-interview-consent-form'
     | '/interview-consent-form'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
     | '/privacy-policy'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/informed-interview-consent-form'
     | '/interview-consent-form'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
     | '/privacy-policy'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
   id:
     | '__root__'
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/informed-interview-consent-form'
     | '/interview-consent-form'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
     | '/privacy-policy'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
   fileRoutesById: FileRoutesById
 }
@@ -103,8 +155,12 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   AllConsentFormsRoute: typeof AllConsentFormsRoute
+  InformedInterviewConsentFormRoute: typeof InformedInterviewConsentFormRoute
   InterviewConsentFormRoute: typeof InterviewConsentFormRoute
+  InterviewConsentFormSampleRoute: typeof InterviewConsentFormSampleRoute
+  InterviewConsentFormTemplateRoute: typeof InterviewConsentFormTemplateRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  SimpleInterviewConsentFormRoute: typeof SimpleInterviewConsentFormRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
@@ -117,6 +173,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/simple-interview-consent-form': {
+      id: '/simple-interview-consent-form'
+      path: '/simple-interview-consent-form'
+      fullPath: '/simple-interview-consent-form'
+      preLoaderRoute: typeof SimpleInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy-policy': {
       id: '/privacy-policy'
       path: '/privacy-policy'
@@ -124,11 +187,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/interview-consent-form-template': {
+      id: '/interview-consent-form-template'
+      path: '/interview-consent-form-template'
+      fullPath: '/interview-consent-form-template'
+      preLoaderRoute: typeof InterviewConsentFormTemplateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-sample': {
+      id: '/interview-consent-form-sample'
+      path: '/interview-consent-form-sample'
+      fullPath: '/interview-consent-form-sample'
+      preLoaderRoute: typeof InterviewConsentFormSampleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/interview-consent-form': {
       id: '/interview-consent-form'
       path: '/interview-consent-form'
       fullPath: '/interview-consent-form'
       preLoaderRoute: typeof InterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/informed-interview-consent-form': {
+      id: '/informed-interview-consent-form'
+      path: '/informed-interview-consent-form'
+      fullPath: '/informed-interview-consent-form'
+      preLoaderRoute: typeof InformedInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/all-consent-forms': {
@@ -159,10 +243,24 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   AllConsentFormsRoute: AllConsentFormsRoute,
+  InformedInterviewConsentFormRoute: InformedInterviewConsentFormRoute,
   InterviewConsentFormRoute: InterviewConsentFormRoute,
+  InterviewConsentFormSampleRoute: InterviewConsentFormSampleRoute,
+  InterviewConsentFormTemplateRoute: InterviewConsentFormTemplateRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  SimpleInterviewConsentFormRoute: SimpleInterviewConsentFormRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

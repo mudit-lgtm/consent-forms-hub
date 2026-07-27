@@ -28,7 +28,13 @@ export const Route = createFileRoute("/sitemap.xml")({
               changefreq: "monthly" as const,
               priority: "0.7",
             })),
+            ...s.guides.map((f) => ({
+              path: f.path,
+              changefreq: "monthly" as const,
+              priority: "0.6",
+            })),
           ]),
+
         ];
 
         const urls = entries.map((e) =>

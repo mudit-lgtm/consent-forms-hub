@@ -9,22 +9,166 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WhatIsAnInterviewConsentFormRouteImport } from './routes/what-is-an-interview-consent-form'
+import { Route as VideoInterviewConsentFormRouteImport } from './routes/video-interview-consent-form'
+import { Route as UxInterviewConsentFormRouteImport } from './routes/ux-interview-consent-form'
+import { Route as StudentInterviewConsentFormRouteImport } from './routes/student-interview-consent-form'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SimpleInterviewConsentFormRouteImport } from './routes/simple-interview-consent-form'
+import { Route as RecordingInterviewConsentFormRouteImport } from './routes/recording-interview-consent-form'
+import { Route as QualitativeInterviewConsentFormRouteImport } from './routes/qualitative-interview-consent-form'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as PodcastInterviewConsentFormRouteImport } from './routes/podcast-interview-consent-form'
+import { Route as ParticipantInterviewConsentFormRouteImport } from './routes/participant-interview-consent-form'
+import { Route as OnlineInterviewConsentFormRouteImport } from './routes/online-interview-consent-form'
+import { Route as MediaInterviewConsentFormRouteImport } from './routes/media-interview-consent-form'
+import { Route as JournalismInterviewConsentFormRouteImport } from './routes/journalism-interview-consent-form'
+import { Route as IrbInterviewConsentFormRouteImport } from './routes/irb-interview-consent-form'
+import { Route as InterviewConsentFormTemplateRouteImport } from './routes/interview-consent-form-template'
+import { Route as InterviewConsentFormSampleRouteImport } from './routes/interview-consent-form-sample'
+import { Route as InterviewConsentFormForResearchRouteImport } from './routes/interview-consent-form-for-research'
+import { Route as InterviewConsentFormRouteImport } from './routes/interview-consent-form'
+import { Route as InformedInterviewConsentFormRouteImport } from './routes/informed-interview-consent-form'
+import { Route as HowToWriteAnInterviewConsentFormRouteImport } from './routes/how-to-write-an-interview-consent-form'
+import { Route as FocusGroupInterviewConsentFormRouteImport } from './routes/focus-group-interview-consent-form'
+import { Route as DissertationInterviewConsentFormRouteImport } from './routes/dissertation-interview-consent-form'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
 
+const WhatIsAnInterviewConsentFormRoute =
+  WhatIsAnInterviewConsentFormRouteImport.update({
+    id: '/what-is-an-interview-consent-form',
+    path: '/what-is-an-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const VideoInterviewConsentFormRoute =
+  VideoInterviewConsentFormRouteImport.update({
+    id: '/video-interview-consent-form',
+    path: '/video-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const UxInterviewConsentFormRoute = UxInterviewConsentFormRouteImport.update({
+  id: '/ux-interview-consent-form',
+  path: '/ux-interview-consent-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudentInterviewConsentFormRoute =
+  StudentInterviewConsentFormRouteImport.update({
+    id: '/student-interview-consent-form',
+    path: '/student-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SimpleInterviewConsentFormRoute =
+  SimpleInterviewConsentFormRouteImport.update({
+    id: '/simple-interview-consent-form',
+    path: '/simple-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const RecordingInterviewConsentFormRoute =
+  RecordingInterviewConsentFormRouteImport.update({
+    id: '/recording-interview-consent-form',
+    path: '/recording-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const QualitativeInterviewConsentFormRoute =
+  QualitativeInterviewConsentFormRouteImport.update({
+    id: '/qualitative-interview-consent-form',
+    path: '/qualitative-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PodcastInterviewConsentFormRoute =
+  PodcastInterviewConsentFormRouteImport.update({
+    id: '/podcast-interview-consent-form',
+    path: '/podcast-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ParticipantInterviewConsentFormRoute =
+  ParticipantInterviewConsentFormRouteImport.update({
+    id: '/participant-interview-consent-form',
+    path: '/participant-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const OnlineInterviewConsentFormRoute =
+  OnlineInterviewConsentFormRouteImport.update({
+    id: '/online-interview-consent-form',
+    path: '/online-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MediaInterviewConsentFormRoute =
+  MediaInterviewConsentFormRouteImport.update({
+    id: '/media-interview-consent-form',
+    path: '/media-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const JournalismInterviewConsentFormRoute =
+  JournalismInterviewConsentFormRouteImport.update({
+    id: '/journalism-interview-consent-form',
+    path: '/journalism-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IrbInterviewConsentFormRoute = IrbInterviewConsentFormRouteImport.update({
+  id: '/irb-interview-consent-form',
+  path: '/irb-interview-consent-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InterviewConsentFormTemplateRoute =
+  InterviewConsentFormTemplateRouteImport.update({
+    id: '/interview-consent-form-template',
+    path: '/interview-consent-form-template',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormSampleRoute =
+  InterviewConsentFormSampleRouteImport.update({
+    id: '/interview-consent-form-sample',
+    path: '/interview-consent-form-sample',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormForResearchRoute =
+  InterviewConsentFormForResearchRouteImport.update({
+    id: '/interview-consent-form-for-research',
+    path: '/interview-consent-form-for-research',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormRoute = InterviewConsentFormRouteImport.update({
+  id: '/interview-consent-form',
+  path: '/interview-consent-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InformedInterviewConsentFormRoute =
+  InformedInterviewConsentFormRouteImport.update({
+    id: '/informed-interview-consent-form',
+    path: '/informed-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const HowToWriteAnInterviewConsentFormRoute =
+  HowToWriteAnInterviewConsentFormRouteImport.update({
+    id: '/how-to-write-an-interview-consent-form',
+    path: '/how-to-write-an-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FocusGroupInterviewConsentFormRoute =
+  FocusGroupInterviewConsentFormRouteImport.update({
+    id: '/focus-group-interview-consent-form',
+    path: '/focus-group-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DissertationInterviewConsentFormRoute =
+  DissertationInterviewConsentFormRouteImport.update({
+    id: '/dissertation-interview-consent-form',
+    path: '/dissertation-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
   id: '/all-consent-forms',
   path: '/all-consent-forms',
@@ -45,23 +189,86 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
+  '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-for-research': typeof InterviewConsentFormForResearchRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
+  '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
+  '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
+  '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
+  '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
+  '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/qualitative-interview-consent-form': typeof QualitativeInterviewConsentFormRoute
+  '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
+  '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
+  '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
+  '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-for-research': typeof InterviewConsentFormForResearchRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
+  '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
+  '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
+  '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
+  '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
+  '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/qualitative-interview-consent-form': typeof QualitativeInterviewConsentFormRoute
+  '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
+  '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
+  '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
+  '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
+  '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
+  '/interview-consent-form': typeof InterviewConsentFormRoute
+  '/interview-consent-form-for-research': typeof InterviewConsentFormForResearchRoute
+  '/interview-consent-form-sample': typeof InterviewConsentFormSampleRoute
+  '/interview-consent-form-template': typeof InterviewConsentFormTemplateRoute
+  '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
+  '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
+  '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
+  '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
+  '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/qualitative-interview-consent-form': typeof QualitativeInterviewConsentFormRoute
+  '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
+  '/simple-interview-consent-form': typeof SimpleInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
+  '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
+  '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -69,34 +276,146 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/dissertation-interview-consent-form'
+    | '/focus-group-interview-consent-form'
+    | '/how-to-write-an-interview-consent-form'
+    | '/informed-interview-consent-form'
+    | '/interview-consent-form'
+    | '/interview-consent-form-for-research'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
+    | '/irb-interview-consent-form'
+    | '/journalism-interview-consent-form'
+    | '/media-interview-consent-form'
+    | '/online-interview-consent-form'
+    | '/participant-interview-consent-form'
+    | '/podcast-interview-consent-form'
     | '/privacy-policy'
+    | '/qualitative-interview-consent-form'
+    | '/recording-interview-consent-form'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
+    | '/student-interview-consent-form'
+    | '/ux-interview-consent-form'
+    | '/video-interview-consent-form'
+    | '/what-is-an-interview-consent-form'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/dissertation-interview-consent-form'
+    | '/focus-group-interview-consent-form'
+    | '/how-to-write-an-interview-consent-form'
+    | '/informed-interview-consent-form'
+    | '/interview-consent-form'
+    | '/interview-consent-form-for-research'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
+    | '/irb-interview-consent-form'
+    | '/journalism-interview-consent-form'
+    | '/media-interview-consent-form'
+    | '/online-interview-consent-form'
+    | '/participant-interview-consent-form'
+    | '/podcast-interview-consent-form'
     | '/privacy-policy'
+    | '/qualitative-interview-consent-form'
+    | '/recording-interview-consent-form'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
+    | '/student-interview-consent-form'
+    | '/ux-interview-consent-form'
+    | '/video-interview-consent-form'
+    | '/what-is-an-interview-consent-form'
   id:
     | '__root__'
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/dissertation-interview-consent-form'
+    | '/focus-group-interview-consent-form'
+    | '/how-to-write-an-interview-consent-form'
+    | '/informed-interview-consent-form'
+    | '/interview-consent-form'
+    | '/interview-consent-form-for-research'
+    | '/interview-consent-form-sample'
+    | '/interview-consent-form-template'
+    | '/irb-interview-consent-form'
+    | '/journalism-interview-consent-form'
+    | '/media-interview-consent-form'
+    | '/online-interview-consent-form'
+    | '/participant-interview-consent-form'
+    | '/podcast-interview-consent-form'
     | '/privacy-policy'
+    | '/qualitative-interview-consent-form'
+    | '/recording-interview-consent-form'
+    | '/simple-interview-consent-form'
     | '/sitemap.xml'
+    | '/student-interview-consent-form'
+    | '/ux-interview-consent-form'
+    | '/video-interview-consent-form'
+    | '/what-is-an-interview-consent-form'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   AllConsentFormsRoute: typeof AllConsentFormsRoute
+  DissertationInterviewConsentFormRoute: typeof DissertationInterviewConsentFormRoute
+  FocusGroupInterviewConsentFormRoute: typeof FocusGroupInterviewConsentFormRoute
+  HowToWriteAnInterviewConsentFormRoute: typeof HowToWriteAnInterviewConsentFormRoute
+  InformedInterviewConsentFormRoute: typeof InformedInterviewConsentFormRoute
+  InterviewConsentFormRoute: typeof InterviewConsentFormRoute
+  InterviewConsentFormForResearchRoute: typeof InterviewConsentFormForResearchRoute
+  InterviewConsentFormSampleRoute: typeof InterviewConsentFormSampleRoute
+  InterviewConsentFormTemplateRoute: typeof InterviewConsentFormTemplateRoute
+  IrbInterviewConsentFormRoute: typeof IrbInterviewConsentFormRoute
+  JournalismInterviewConsentFormRoute: typeof JournalismInterviewConsentFormRoute
+  MediaInterviewConsentFormRoute: typeof MediaInterviewConsentFormRoute
+  OnlineInterviewConsentFormRoute: typeof OnlineInterviewConsentFormRoute
+  ParticipantInterviewConsentFormRoute: typeof ParticipantInterviewConsentFormRoute
+  PodcastInterviewConsentFormRoute: typeof PodcastInterviewConsentFormRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  QualitativeInterviewConsentFormRoute: typeof QualitativeInterviewConsentFormRoute
+  RecordingInterviewConsentFormRoute: typeof RecordingInterviewConsentFormRoute
+  SimpleInterviewConsentFormRoute: typeof SimpleInterviewConsentFormRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  StudentInterviewConsentFormRoute: typeof StudentInterviewConsentFormRoute
+  UxInterviewConsentFormRoute: typeof UxInterviewConsentFormRoute
+  VideoInterviewConsentFormRoute: typeof VideoInterviewConsentFormRoute
+  WhatIsAnInterviewConsentFormRoute: typeof WhatIsAnInterviewConsentFormRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/what-is-an-interview-consent-form': {
+      id: '/what-is-an-interview-consent-form'
+      path: '/what-is-an-interview-consent-form'
+      fullPath: '/what-is-an-interview-consent-form'
+      preLoaderRoute: typeof WhatIsAnInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video-interview-consent-form': {
+      id: '/video-interview-consent-form'
+      path: '/video-interview-consent-form'
+      fullPath: '/video-interview-consent-form'
+      preLoaderRoute: typeof VideoInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ux-interview-consent-form': {
+      id: '/ux-interview-consent-form'
+      path: '/ux-interview-consent-form'
+      fullPath: '/ux-interview-consent-form'
+      preLoaderRoute: typeof UxInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/student-interview-consent-form': {
+      id: '/student-interview-consent-form'
+      path: '/student-interview-consent-form'
+      fullPath: '/student-interview-consent-form'
+      preLoaderRoute: typeof StudentInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -104,11 +423,130 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/simple-interview-consent-form': {
+      id: '/simple-interview-consent-form'
+      path: '/simple-interview-consent-form'
+      fullPath: '/simple-interview-consent-form'
+      preLoaderRoute: typeof SimpleInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recording-interview-consent-form': {
+      id: '/recording-interview-consent-form'
+      path: '/recording-interview-consent-form'
+      fullPath: '/recording-interview-consent-form'
+      preLoaderRoute: typeof RecordingInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/qualitative-interview-consent-form': {
+      id: '/qualitative-interview-consent-form'
+      path: '/qualitative-interview-consent-form'
+      fullPath: '/qualitative-interview-consent-form'
+      preLoaderRoute: typeof QualitativeInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy-policy': {
       id: '/privacy-policy'
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcast-interview-consent-form': {
+      id: '/podcast-interview-consent-form'
+      path: '/podcast-interview-consent-form'
+      fullPath: '/podcast-interview-consent-form'
+      preLoaderRoute: typeof PodcastInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/participant-interview-consent-form': {
+      id: '/participant-interview-consent-form'
+      path: '/participant-interview-consent-form'
+      fullPath: '/participant-interview-consent-form'
+      preLoaderRoute: typeof ParticipantInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/online-interview-consent-form': {
+      id: '/online-interview-consent-form'
+      path: '/online-interview-consent-form'
+      fullPath: '/online-interview-consent-form'
+      preLoaderRoute: typeof OnlineInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/media-interview-consent-form': {
+      id: '/media-interview-consent-form'
+      path: '/media-interview-consent-form'
+      fullPath: '/media-interview-consent-form'
+      preLoaderRoute: typeof MediaInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journalism-interview-consent-form': {
+      id: '/journalism-interview-consent-form'
+      path: '/journalism-interview-consent-form'
+      fullPath: '/journalism-interview-consent-form'
+      preLoaderRoute: typeof JournalismInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/irb-interview-consent-form': {
+      id: '/irb-interview-consent-form'
+      path: '/irb-interview-consent-form'
+      fullPath: '/irb-interview-consent-form'
+      preLoaderRoute: typeof IrbInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-template': {
+      id: '/interview-consent-form-template'
+      path: '/interview-consent-form-template'
+      fullPath: '/interview-consent-form-template'
+      preLoaderRoute: typeof InterviewConsentFormTemplateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-sample': {
+      id: '/interview-consent-form-sample'
+      path: '/interview-consent-form-sample'
+      fullPath: '/interview-consent-form-sample'
+      preLoaderRoute: typeof InterviewConsentFormSampleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-for-research': {
+      id: '/interview-consent-form-for-research'
+      path: '/interview-consent-form-for-research'
+      fullPath: '/interview-consent-form-for-research'
+      preLoaderRoute: typeof InterviewConsentFormForResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form': {
+      id: '/interview-consent-form'
+      path: '/interview-consent-form'
+      fullPath: '/interview-consent-form'
+      preLoaderRoute: typeof InterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/informed-interview-consent-form': {
+      id: '/informed-interview-consent-form'
+      path: '/informed-interview-consent-form'
+      fullPath: '/informed-interview-consent-form'
+      preLoaderRoute: typeof InformedInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-to-write-an-interview-consent-form': {
+      id: '/how-to-write-an-interview-consent-form'
+      path: '/how-to-write-an-interview-consent-form'
+      fullPath: '/how-to-write-an-interview-consent-form'
+      preLoaderRoute: typeof HowToWriteAnInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/focus-group-interview-consent-form': {
+      id: '/focus-group-interview-consent-form'
+      path: '/focus-group-interview-consent-form'
+      fullPath: '/focus-group-interview-consent-form'
+      preLoaderRoute: typeof FocusGroupInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dissertation-interview-consent-form': {
+      id: '/dissertation-interview-consent-form'
+      path: '/dissertation-interview-consent-form'
+      fullPath: '/dissertation-interview-consent-form'
+      preLoaderRoute: typeof DissertationInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/all-consent-forms': {
@@ -139,19 +577,30 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   AllConsentFormsRoute: AllConsentFormsRoute,
+  DissertationInterviewConsentFormRoute: DissertationInterviewConsentFormRoute,
+  FocusGroupInterviewConsentFormRoute: FocusGroupInterviewConsentFormRoute,
+  HowToWriteAnInterviewConsentFormRoute: HowToWriteAnInterviewConsentFormRoute,
+  InformedInterviewConsentFormRoute: InformedInterviewConsentFormRoute,
+  InterviewConsentFormRoute: InterviewConsentFormRoute,
+  InterviewConsentFormForResearchRoute: InterviewConsentFormForResearchRoute,
+  InterviewConsentFormSampleRoute: InterviewConsentFormSampleRoute,
+  InterviewConsentFormTemplateRoute: InterviewConsentFormTemplateRoute,
+  IrbInterviewConsentFormRoute: IrbInterviewConsentFormRoute,
+  JournalismInterviewConsentFormRoute: JournalismInterviewConsentFormRoute,
+  MediaInterviewConsentFormRoute: MediaInterviewConsentFormRoute,
+  OnlineInterviewConsentFormRoute: OnlineInterviewConsentFormRoute,
+  ParticipantInterviewConsentFormRoute: ParticipantInterviewConsentFormRoute,
+  PodcastInterviewConsentFormRoute: PodcastInterviewConsentFormRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  QualitativeInterviewConsentFormRoute: QualitativeInterviewConsentFormRoute,
+  RecordingInterviewConsentFormRoute: RecordingInterviewConsentFormRoute,
+  SimpleInterviewConsentFormRoute: SimpleInterviewConsentFormRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  StudentInterviewConsentFormRoute: StudentInterviewConsentFormRoute,
+  UxInterviewConsentFormRoute: UxInterviewConsentFormRoute,
+  VideoInterviewConsentFormRoute: VideoInterviewConsentFormRoute,
+  WhatIsAnInterviewConsentFormRoute: WhatIsAnInterviewConsentFormRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

@@ -1,7 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2, Download, ShieldCheck, Stethoscope, Plane, Mic, Cross } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  Download,
+  FileText,
+  FileType2,
+  ShieldCheck,
+  Stethoscope,
+  Plane,
+  Mic,
+  Cross,
+  Sparkles,
+} from "lucide-react";
 import { buildHead, type Faq } from "@/lib/seo";
-import { silos, popularForms } from "@/data/forms";
+import { silos, popularForms, allForms } from "@/data/forms";
 import { AppLink } from "@/components/AppLink";
 import { FaqSection } from "@/components/FaqSection";
 
@@ -47,40 +59,101 @@ const siloIcons = {
   nhs: Cross,
 } as const;
 
-function Home() {
+const trustPoints = [
+  "100% free to download",
+  "No account needed",
+  "PDF and Word formats",
+  "Ethics-committee structure",
+  "27 editable templates",
+  "Written and edited by humans",
+];
+
+const steps = [
+  {
+    n: "1",
+    title: "Choose your form type",
+    body: "Pick the template that matches your situation — research interview, surgery, child travel or an NHS consent form. Each page explains exactly when that form is the right one.",
+  },
+  {
+    n: "2",
+    title: "Read what it must include",
+    body: "Every page sets out the clauses that make consent valid, the wording to avoid, and the mistakes that most often make a signed form worthless in practice.",
+  },
+  {
+    n: "3",
+    title: "Download PDF or Word — free",
+    body: "One click generates a formatted, print-ready document in your browser. Nothing you type is sent to us, and there is no watermark on the output.",
+  },
+];
+
+const inclusions = [
+  {
+    title: "A plain description of what is being agreed to",
+    body: "The purpose, what will happen and how long it takes — in language the signer can actually read.",
+  },
+  {
+    title: "Voluntary participation and the right to stop",
+    body: "An explicit statement that agreeing is optional and can be withdrawn without any penalty.",
+  },
+  {
+    title: "Risks, alternatives and realistic outcomes",
+    body: "Anything a reasonable person would want to know before agreeing, including the option of doing nothing.",
+  },
+  {
+    title: "How information will be used and stored",
+    body: "Recording, quoting, retention periods, who sees the record and when it is destroyed.",
+  },
+  {
+    title: "Capacity and who is signing",
+    body: "The signer themselves, a parent, or a best-interests decision-maker — named and identified.",
+  },
+  {
+    title: "Dated signatures from both sides",
+    body: "The date is what proves consent existed before the interview, procedure or trip took place.",
+  },
+];
+
+export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="border-b border-border bg-surface">
-        <div className="mx-auto max-w-4xl px-4 py-16 text-center sm:py-24">
-          <p className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-3 py-1 text-xs font-medium text-muted-foreground">
-            <ShieldCheck className="size-3.5" /> 27 free templates · no account needed
+      <section className="relative overflow-hidden bg-hero text-ink-foreground">
+        <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
+        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
+          <p className="inline-flex items-center gap-2 rounded-full border border-ink-border bg-white/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink-muted uppercase">
+            <Sparkles className="size-3.5" /> 27 templates · 4 categories · PDF &amp; Word
           </p>
-          <h1 className="mt-5 font-display text-4xl leading-[1.1] sm:text-6xl">
-            Free Consent Form Templates for Research, Medical, Travel &amp; More
+          <h1 className="mt-6 max-w-3xl font-display text-5xl leading-[1.05] sm:text-7xl">
+            Consent Forms.
+            <span className="block text-ink-muted">Free to create, fill &amp; download.</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg text-muted-foreground">
-            Download ready-to-use consent form templates — 100% free, no signup required,
-            customizable for your exact situation.
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">
+            Ready-to-use consent form templates for research and interviews, medical treatment,
+            child travel and NHS care. Written from scratch, structured the way ethics committees
+            and clinics expect — and free forever.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <div className="mt-9 flex flex-wrap gap-3">
             <AppLink
               to="/all-consent-forms/"
-              className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90"
+              className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-lift transition-transform hover:-translate-y-0.5"
             >
               Browse all consent forms <ArrowRight className="size-4" />
             </AppLink>
             <AppLink
               to="/interview-consent-form/"
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold hover:bg-secondary"
+              className="inline-flex items-center gap-2 rounded-lg border border-ink-border bg-white/5 px-6 py-3.5 text-sm font-semibold text-ink-foreground transition-colors hover:bg-white/10"
             >
-              Interview consent forms
+              <Download className="size-4" /> Interview consent forms
             </AppLink>
           </div>
-          <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
-            {["Instant download", "PDF and Word", "No email required", "Free forever"].map((t) => (
+        </div>
+
+        {/* Trust strip */}
+        <div className="relative border-t border-ink-border bg-black/15">
+          <ul className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-2 px-4 py-4 text-xs font-medium text-ink-muted sm:text-sm">
+            {trustPoints.map((t) => (
               <li key={t} className="flex items-center gap-1.5">
-                <CheckCircle2 className="size-4 text-primary" /> {t}
+                <CheckCircle2 className="size-4 shrink-0 text-accent" /> {t}
               </li>
             ))}
           </ul>
@@ -88,25 +161,34 @@ function Home() {
       </section>
 
       {/* Category grid */}
-      <section className="mx-auto max-w-6xl px-4 py-16">
-        <h2 className="font-display text-3xl">Browse by category</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="mx-auto max-w-6xl px-4 py-20">
+        <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+          Four silos
+        </p>
+        <h2 className="mt-3 font-display text-4xl">Browse consent forms by category</h2>
+        <p className="mt-3 max-w-2xl text-muted-foreground">
+          Each category has a pillar guide explaining the law and the practice, plus individual
+          templates for the specific situations people actually face.
+        </p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {silos.map((s) => {
             const Icon = siloIcons[s.id];
             return (
               <AppLink
                 key={s.id}
                 to={s.pillarPath}
-                className="group flex flex-col rounded-2xl border border-border bg-card p-5 shadow-card transition-shadow hover:shadow-lift"
+                className="group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card transition-all hover:-translate-y-1 hover:shadow-lift"
               >
-                <span className="flex size-10 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
+                <span className="flex size-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">
                   <Icon className="size-5" />
                 </span>
-                <span className="mt-4 font-display text-xl leading-tight">{s.name}</span>
-                <span className="mt-2 flex-1 text-sm text-muted-foreground">{s.tagline}</span>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                  {s.forms.length} templates
-                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                <span className="mt-5 font-display text-2xl leading-tight">{s.name}</span>
+                <span className="mt-2.5 flex-1 text-sm leading-relaxed text-muted-foreground">
+                  {s.tagline}
+                </span>
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
+                  {s.forms.length + s.guides.length} pages
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                 </span>
               </AppLink>
             );
@@ -116,22 +198,42 @@ function Home() {
 
       {/* Popular templates */}
       <section className="border-y border-border bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-16">
-          <h2 className="font-display text-3xl">Popular templates</h2>
-          <p className="mt-2 text-muted-foreground">
-            The consent forms people download most, across every category.
+        <div className="mx-auto max-w-6xl px-4 py-20">
+          <h2 className="font-display text-4xl">Most downloaded templates</h2>
+          <p className="mt-3 text-muted-foreground">
+            The consent forms people reach for most, across every category.
           </p>
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {popularForms.map((f) => (
               <AppLink
                 key={f.path}
                 to={f.path}
-                className="group flex items-start gap-3 rounded-xl border border-border bg-card p-4 transition-shadow hover:shadow-card"
+                className="group flex flex-col rounded-2xl border border-border bg-card p-5 transition-all hover:-translate-y-0.5 hover:shadow-lift"
               >
-                <Download className="mt-0.5 size-4 shrink-0 text-primary" />
-                <span>
-                  <span className="block text-sm font-semibold">{f.name}</span>
-                  <span className="mt-0.5 block text-xs text-muted-foreground">{f.blurb}</span>
+                <span className="flex items-start gap-3">
+                  <span className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
+                    <FileText className="size-4" />
+                  </span>
+                  <span>
+                    <span className="block text-sm font-semibold">{f.name}</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">
+                      {f.blurb}
+                    </span>
+                  </span>
+                </span>
+                <span className="mt-4 flex items-center justify-between border-t border-border pt-3">
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary">
+                    Download free
+                    <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                  <span className="flex gap-1.5">
+                    <span className="rounded border border-border px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-muted-foreground">
+                      PDF
+                    </span>
+                    <span className="rounded border border-border px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-muted-foreground">
+                      WORD
+                    </span>
+                  </span>
                 </span>
               </AppLink>
             ))}
@@ -139,8 +241,158 @@ function Home() {
         </div>
       </section>
 
+      {/* Download banner */}
+      <section className="mx-auto max-w-6xl px-4 py-16">
+        <div className="flex flex-col gap-6 rounded-3xl bg-primary px-8 py-10 text-primary-foreground shadow-lift sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="font-display text-3xl leading-tight">
+              Download the standard interview consent form
+            </h2>
+            <p className="mt-2 max-w-xl text-sm opacity-85">
+              The general-purpose template most people start from — editable, unwatermarked and
+              ready to sign. No email, no account, no upsell.
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-3">
+            <AppLink
+              to="/interview-consent-form-template/"
+              className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground"
+            >
+              <FileText className="size-4" /> Get the PDF
+            </AppLink>
+            <AppLink
+              to="/interview-consent-form-template/"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold"
+            >
+              <FileType2 className="size-4" /> Get the Word file
+            </AppLink>
+          </div>
+        </div>
+      </section>
+
+      {/* What a consent form must include */}
+      <section className="border-y border-border bg-surface">
+        <div className="mx-auto grid max-w-6xl gap-12 px-4 py-20 lg:grid-cols-2">
+          <div>
+            <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+              The basics
+            </p>
+            <h2 className="mt-3 font-display text-4xl leading-tight">What is a consent form?</h2>
+            <div className="prose-cf mt-5">
+              <p>
+                A consent form is a written record that a person was told what they were agreeing
+                to, understood it, and agreed to it freely. It is not a waiver and it does not
+                transfer away anybody's rights — its job is to prove that a properly informed
+                decision was made, on a specific date, by a named person.
+              </p>
+              <p>
+                That is why a signature on its own is worth very little. What makes a consent record
+                hold up — in an ethics review, a complaint, or a dispute years later — is whether
+                the document itself set out the purpose, the risks, the alternatives and the right
+                to walk away, in language the signer could read in the time available.
+              </p>
+              <p>
+                Every template on this site is built around those elements, then adapted to the
+                situation: an IRB submission needs storage and withdrawal deadlines a vox pop does
+                not, and a surgical consent needs risk disclosure a travel letter never will.
+              </p>
+            </div>
+            <AppLink
+              to="/what-is-an-interview-consent-form/"
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+            >
+              Read the full explainer <ArrowRight className="size-4" />
+            </AppLink>
+          </div>
+
+          <div>
+            <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+              Checklist
+            </p>
+            <h2 className="mt-3 font-display text-4xl leading-tight">
+              What every consent form must include
+            </h2>
+            <ul className="mt-6 space-y-4">
+              {inclusions.map((i) => (
+                <li key={i.title} className="flex gap-3">
+                  <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-primary" />
+                  <span>
+                    <span className="block text-sm font-semibold">{i.title}</span>
+                    <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
+                      {i.body}
+                    </span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Three steps */}
+      <section className="mx-auto max-w-6xl px-4 py-20 text-center">
+        <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+          How it works
+        </p>
+        <h2 className="mt-3 font-display text-4xl">Create your consent form in three steps</h2>
+        <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
+          No sign-up, no subscription, no watermark — just download and sign.
+        </p>
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
+          {steps.map((s) => (
+            <div
+              key={s.n}
+              className="rounded-2xl border border-border bg-card p-7 text-left shadow-card"
+            >
+              <span className="flex size-10 items-center justify-center rounded-full bg-primary font-display text-lg text-primary-foreground">
+                {s.n}
+              </span>
+              <h3 className="mt-5 text-xl">{s.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="border-y border-border bg-surface">
+        <div className="mx-auto max-w-3xl px-4 py-16">
+          <FaqSection faqs={faqs} title="Frequently asked questions" />
+        </div>
+      </section>
+
+      {/* Complete library */}
+      <section className="mx-auto max-w-6xl px-4 py-20">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
+              Complete library
+            </p>
+            <h2 className="mt-3 font-display text-4xl">Every consent form on the site</h2>
+          </div>
+          <AppLink
+            to="/all-consent-forms/"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+          >
+            Open the full index <ArrowRight className="size-4" />
+          </AppLink>
+        </div>
+        <div className="mt-8 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+          {allForms.map((f) => (
+            <AppLink
+              key={f.path}
+              to={f.path}
+              className="flex items-center gap-2.5 rounded-xl border border-border bg-card px-4 py-3 text-sm transition-colors hover:border-primary/40 hover:bg-secondary"
+            >
+              <ShieldCheck className="size-4 shrink-0 text-primary" />
+              <span className="leading-snug">{f.name}</span>
+            </AppLink>
+          ))}
+        </div>
+      </section>
+
       {/* SEO content */}
-      <section className="mx-auto max-w-3xl px-4 py-16">
+      <section className="mx-auto max-w-3xl px-4 pb-20">
         <div className="prose-cf">
           <h2>Why People Choose ConsentForms.xyz</h2>
           <p>
@@ -175,7 +427,7 @@ function Home() {
             <strong>research consent form</strong> for an ethics submission, a{" "}
             <strong>qualitative interview consent form</strong> for semi-structured fieldwork, or a
             focus group version that addresses shared confidentiality, our interview silo covers
-            twelve variants — including IRB-ready wording, dissertation forms with supervisor
+            twenty variants — including IRB-ready wording, dissertation forms with supervisor
             details, journalism release forms and standalone recording permissions.
           </p>
 
@@ -222,8 +474,6 @@ function Home() {
             editable Word format.
           </p>
         </div>
-
-        <FaqSection faqs={faqs} />
       </section>
     </>
   );

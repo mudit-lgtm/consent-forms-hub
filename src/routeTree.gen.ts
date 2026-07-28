@@ -21,6 +21,7 @@ import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as PodcastInterviewConsentFormRouteImport } from './routes/podcast-interview-consent-form'
 import { Route as ParticipantInterviewConsentFormRouteImport } from './routes/participant-interview-consent-form'
 import { Route as OnlineInterviewConsentFormRouteImport } from './routes/online-interview-consent-form'
+import { Route as MedicalConsentFormsRouteImport } from './routes/medical-consent-forms'
 import { Route as MediaInterviewConsentFormRouteImport } from './routes/media-interview-consent-form'
 import { Route as JournalismInterviewConsentFormRouteImport } from './routes/journalism-interview-consent-form'
 import { Route as IrbInterviewConsentFormRouteImport } from './routes/irb-interview-consent-form'
@@ -35,6 +36,12 @@ import { Route as DissertationInterviewConsentFormRouteImport } from './routes/d
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
+import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
+import { Route as MedicalConsentFormsSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.surgery-consent-form'
+import { Route as MedicalConsentFormsGeneralMedicalConsentFormRouteImport } from './routes/medical-consent-forms.general-medical-consent-form'
+import { Route as MedicalConsentFormsDentalTreatmentConsentFormRouteImport } from './routes/medical-consent-forms.dental-treatment-consent-form'
+import { Route as MedicalConsentFormsBloodTransfusionConsentFormRouteImport } from './routes/medical-consent-forms.blood-transfusion-consent-form'
 
 const WhatIsAnInterviewConsentFormRoute =
   WhatIsAnInterviewConsentFormRouteImport.update({
@@ -105,6 +112,11 @@ const OnlineInterviewConsentFormRoute =
     path: '/online-interview-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
+const MedicalConsentFormsRoute = MedicalConsentFormsRouteImport.update({
+  id: '/medical-consent-forms',
+  path: '/medical-consent-forms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MediaInterviewConsentFormRoute =
   MediaInterviewConsentFormRouteImport.update({
     id: '/media-interview-consent-form',
@@ -184,6 +196,42 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MedicalConsentFormsXRayConsentFormRoute =
+  MedicalConsentFormsXRayConsentFormRouteImport.update({
+    id: '/x-ray-consent-form',
+    path: '/x-ray-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
+const MedicalConsentFormsVaccineConsentFormRoute =
+  MedicalConsentFormsVaccineConsentFormRouteImport.update({
+    id: '/vaccine-consent-form',
+    path: '/vaccine-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
+const MedicalConsentFormsSurgeryConsentFormRoute =
+  MedicalConsentFormsSurgeryConsentFormRouteImport.update({
+    id: '/surgery-consent-form',
+    path: '/surgery-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
+const MedicalConsentFormsGeneralMedicalConsentFormRoute =
+  MedicalConsentFormsGeneralMedicalConsentFormRouteImport.update({
+    id: '/general-medical-consent-form',
+    path: '/general-medical-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
+const MedicalConsentFormsDentalTreatmentConsentFormRoute =
+  MedicalConsentFormsDentalTreatmentConsentFormRouteImport.update({
+    id: '/dental-treatment-consent-form',
+    path: '/dental-treatment-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
+const MedicalConsentFormsBloodTransfusionConsentFormRoute =
+  MedicalConsentFormsBloodTransfusionConsentFormRouteImport.update({
+    id: '/blood-transfusion-consent-form',
+    path: '/blood-transfusion-consent-form',
+    getParentRoute: () => MedicalConsentFormsRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -200,6 +248,7 @@ export interface FileRoutesByFullPath {
   '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
   '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
   '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/medical-consent-forms': typeof MedicalConsentFormsRouteWithChildren
   '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
   '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
   '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
@@ -212,6 +261,12 @@ export interface FileRoutesByFullPath {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -228,6 +283,7 @@ export interface FileRoutesByTo {
   '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
   '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
   '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/medical-consent-forms': typeof MedicalConsentFormsRouteWithChildren
   '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
   '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
   '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
@@ -240,6 +296,12 @@ export interface FileRoutesByTo {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -257,6 +319,7 @@ export interface FileRoutesById {
   '/irb-interview-consent-form': typeof IrbInterviewConsentFormRoute
   '/journalism-interview-consent-form': typeof JournalismInterviewConsentFormRoute
   '/media-interview-consent-form': typeof MediaInterviewConsentFormRoute
+  '/medical-consent-forms': typeof MedicalConsentFormsRouteWithChildren
   '/online-interview-consent-form': typeof OnlineInterviewConsentFormRoute
   '/participant-interview-consent-form': typeof ParticipantInterviewConsentFormRoute
   '/podcast-interview-consent-form': typeof PodcastInterviewConsentFormRoute
@@ -269,6 +332,12 @@ export interface FileRoutesById {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -287,6 +356,7 @@ export interface FileRouteTypes {
     | '/irb-interview-consent-form'
     | '/journalism-interview-consent-form'
     | '/media-interview-consent-form'
+    | '/medical-consent-forms'
     | '/online-interview-consent-form'
     | '/participant-interview-consent-form'
     | '/podcast-interview-consent-form'
@@ -299,6 +369,12 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/surgery-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -315,6 +391,7 @@ export interface FileRouteTypes {
     | '/irb-interview-consent-form'
     | '/journalism-interview-consent-form'
     | '/media-interview-consent-form'
+    | '/medical-consent-forms'
     | '/online-interview-consent-form'
     | '/participant-interview-consent-form'
     | '/podcast-interview-consent-form'
@@ -327,6 +404,12 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/surgery-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   id:
     | '__root__'
     | '/'
@@ -343,6 +426,7 @@ export interface FileRouteTypes {
     | '/irb-interview-consent-form'
     | '/journalism-interview-consent-form'
     | '/media-interview-consent-form'
+    | '/medical-consent-forms'
     | '/online-interview-consent-form'
     | '/participant-interview-consent-form'
     | '/podcast-interview-consent-form'
@@ -355,6 +439,12 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/surgery-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -372,6 +462,7 @@ export interface RootRouteChildren {
   IrbInterviewConsentFormRoute: typeof IrbInterviewConsentFormRoute
   JournalismInterviewConsentFormRoute: typeof JournalismInterviewConsentFormRoute
   MediaInterviewConsentFormRoute: typeof MediaInterviewConsentFormRoute
+  MedicalConsentFormsRoute: typeof MedicalConsentFormsRouteWithChildren
   OnlineInterviewConsentFormRoute: typeof OnlineInterviewConsentFormRoute
   ParticipantInterviewConsentFormRoute: typeof ParticipantInterviewConsentFormRoute
   PodcastInterviewConsentFormRoute: typeof PodcastInterviewConsentFormRoute
@@ -472,6 +563,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OnlineInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/medical-consent-forms': {
+      id: '/medical-consent-forms'
+      path: '/medical-consent-forms'
+      fullPath: '/medical-consent-forms'
+      preLoaderRoute: typeof MedicalConsentFormsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/media-interview-consent-form': {
       id: '/media-interview-consent-form'
       path: '/media-interview-consent-form'
@@ -570,8 +668,77 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/medical-consent-forms/x-ray-consent-form': {
+      id: '/medical-consent-forms/x-ray-consent-form'
+      path: '/x-ray-consent-form'
+      fullPath: '/medical-consent-forms/x-ray-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsXRayConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
+    '/medical-consent-forms/vaccine-consent-form': {
+      id: '/medical-consent-forms/vaccine-consent-form'
+      path: '/vaccine-consent-form'
+      fullPath: '/medical-consent-forms/vaccine-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsVaccineConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
+    '/medical-consent-forms/surgery-consent-form': {
+      id: '/medical-consent-forms/surgery-consent-form'
+      path: '/surgery-consent-form'
+      fullPath: '/medical-consent-forms/surgery-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsSurgeryConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
+    '/medical-consent-forms/general-medical-consent-form': {
+      id: '/medical-consent-forms/general-medical-consent-form'
+      path: '/general-medical-consent-form'
+      fullPath: '/medical-consent-forms/general-medical-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
+    '/medical-consent-forms/dental-treatment-consent-form': {
+      id: '/medical-consent-forms/dental-treatment-consent-form'
+      path: '/dental-treatment-consent-form'
+      fullPath: '/medical-consent-forms/dental-treatment-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
+    '/medical-consent-forms/blood-transfusion-consent-form': {
+      id: '/medical-consent-forms/blood-transfusion-consent-form'
+      path: '/blood-transfusion-consent-form'
+      fullPath: '/medical-consent-forms/blood-transfusion-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRouteImport
+      parentRoute: typeof MedicalConsentFormsRoute
+    }
   }
 }
+
+interface MedicalConsentFormsRouteChildren {
+  MedicalConsentFormsBloodTransfusionConsentFormRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  MedicalConsentFormsDentalTreatmentConsentFormRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  MedicalConsentFormsGeneralMedicalConsentFormRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  MedicalConsentFormsSurgeryConsentFormRoute: typeof MedicalConsentFormsSurgeryConsentFormRoute
+  MedicalConsentFormsVaccineConsentFormRoute: typeof MedicalConsentFormsVaccineConsentFormRoute
+  MedicalConsentFormsXRayConsentFormRoute: typeof MedicalConsentFormsXRayConsentFormRoute
+}
+
+const MedicalConsentFormsRouteChildren: MedicalConsentFormsRouteChildren = {
+  MedicalConsentFormsBloodTransfusionConsentFormRoute:
+    MedicalConsentFormsBloodTransfusionConsentFormRoute,
+  MedicalConsentFormsDentalTreatmentConsentFormRoute:
+    MedicalConsentFormsDentalTreatmentConsentFormRoute,
+  MedicalConsentFormsGeneralMedicalConsentFormRoute:
+    MedicalConsentFormsGeneralMedicalConsentFormRoute,
+  MedicalConsentFormsSurgeryConsentFormRoute:
+    MedicalConsentFormsSurgeryConsentFormRoute,
+  MedicalConsentFormsVaccineConsentFormRoute:
+    MedicalConsentFormsVaccineConsentFormRoute,
+  MedicalConsentFormsXRayConsentFormRoute:
+    MedicalConsentFormsXRayConsentFormRoute,
+}
+
+const MedicalConsentFormsRouteWithChildren =
+  MedicalConsentFormsRoute._addFileChildren(MedicalConsentFormsRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -588,6 +755,7 @@ const rootRouteChildren: RootRouteChildren = {
   IrbInterviewConsentFormRoute: IrbInterviewConsentFormRoute,
   JournalismInterviewConsentFormRoute: JournalismInterviewConsentFormRoute,
   MediaInterviewConsentFormRoute: MediaInterviewConsentFormRoute,
+  MedicalConsentFormsRoute: MedicalConsentFormsRouteWithChildren,
   OnlineInterviewConsentFormRoute: OnlineInterviewConsentFormRoute,
   ParticipantInterviewConsentFormRoute: ParticipantInterviewConsentFormRoute,
   PodcastInterviewConsentFormRoute: PodcastInterviewConsentFormRoute,

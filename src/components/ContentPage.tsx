@@ -36,7 +36,7 @@ export function ContentPage({ content }: { content: PageContent }) {
       <div className="relative overflow-hidden bg-hero text-ink-foreground">
         <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
         <div className="relative mx-auto max-w-3xl px-4 pt-8 pb-14">
-          <Breadcrumbs trail={crumbsFor(content)} />
+          <Breadcrumbs trail={crumbsFor(content)} tone="dark" />
           <p className="text-xs font-semibold tracking-[0.18em] text-ink-muted uppercase">
             {siloById[content.siloId].navLabel}
           </p>

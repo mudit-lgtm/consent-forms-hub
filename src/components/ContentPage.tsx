@@ -87,9 +87,11 @@ export function ContentPage({ content }: { content: PageContent }) {
         ))}
       </article>
 
-      <FaqSection faqs={content.faqs} />
-      <RelatedForms path={content.path} siloId={content.siloId} />
-      <Disclaimer />
+        <FaqSection faqs={content.faqs} />
+        <RelatedForms path={content.path} siloId={content.siloId} />
+        <Disclaimer />
+      </div>
     </div>
+
   );
 }

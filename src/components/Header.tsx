@@ -7,7 +7,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   const links = [
-    ...silos.map((s) => ({ to: s.pillarPath, label: s.navLabel })),
+    ...silos.map((s) => ({ to: s.pillarPath, label: s.navLabel.replace(/ Consent Forms$/, "") })),
     { to: "/all-consent-forms/", label: "Browse all" },
   ];
 

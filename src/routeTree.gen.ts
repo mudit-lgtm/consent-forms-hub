@@ -35,6 +35,9 @@ import { Route as DissertationInterviewConsentFormRouteImport } from './routes/d
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
+import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
+import { Route as MedicalConsentFormsBloodTransfusionConsentFormRouteImport } from './routes/medical-consent-forms.blood-transfusion-consent-form'
 
 const WhatIsAnInterviewConsentFormRoute =
   WhatIsAnInterviewConsentFormRouteImport.update({
@@ -184,6 +187,24 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MedicalConsentFormsXRayConsentFormRoute =
+  MedicalConsentFormsXRayConsentFormRouteImport.update({
+    id: '/medical-consent-forms/x-ray-consent-form',
+    path: '/medical-consent-forms/x-ray-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsVaccineConsentFormRoute =
+  MedicalConsentFormsVaccineConsentFormRouteImport.update({
+    id: '/medical-consent-forms/vaccine-consent-form',
+    path: '/medical-consent-forms/vaccine-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsBloodTransfusionConsentFormRoute =
+  MedicalConsentFormsBloodTransfusionConsentFormRouteImport.update({
+    id: '/medical-consent-forms/blood-transfusion-consent-form',
+    path: '/medical-consent-forms/blood-transfusion-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -212,6 +233,9 @@ export interface FileRoutesByFullPath {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -240,6 +264,9 @@ export interface FileRoutesByTo {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -269,6 +296,9 @@ export interface FileRoutesById {
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
+  '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
+  '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -299,6 +329,9 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -327,6 +360,9 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   id:
     | '__root__'
     | '/'
@@ -355,6 +391,9 @@ export interface FileRouteTypes {
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
+    | '/medical-consent-forms/blood-transfusion-consent-form'
+    | '/medical-consent-forms/vaccine-consent-form'
+    | '/medical-consent-forms/x-ray-consent-form'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -384,6 +423,9 @@ export interface RootRouteChildren {
   UxInterviewConsentFormRoute: typeof UxInterviewConsentFormRoute
   VideoInterviewConsentFormRoute: typeof VideoInterviewConsentFormRoute
   WhatIsAnInterviewConsentFormRoute: typeof WhatIsAnInterviewConsentFormRoute
+  MedicalConsentFormsBloodTransfusionConsentFormRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  MedicalConsentFormsVaccineConsentFormRoute: typeof MedicalConsentFormsVaccineConsentFormRoute
+  MedicalConsentFormsXRayConsentFormRoute: typeof MedicalConsentFormsXRayConsentFormRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -570,6 +612,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/medical-consent-forms/x-ray-consent-form': {
+      id: '/medical-consent-forms/x-ray-consent-form'
+      path: '/medical-consent-forms/x-ray-consent-form'
+      fullPath: '/medical-consent-forms/x-ray-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsXRayConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/vaccine-consent-form': {
+      id: '/medical-consent-forms/vaccine-consent-form'
+      path: '/medical-consent-forms/vaccine-consent-form'
+      fullPath: '/medical-consent-forms/vaccine-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsVaccineConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/blood-transfusion-consent-form': {
+      id: '/medical-consent-forms/blood-transfusion-consent-form'
+      path: '/medical-consent-forms/blood-transfusion-consent-form'
+      fullPath: '/medical-consent-forms/blood-transfusion-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -600,7 +663,23 @@ const rootRouteChildren: RootRouteChildren = {
   UxInterviewConsentFormRoute: UxInterviewConsentFormRoute,
   VideoInterviewConsentFormRoute: VideoInterviewConsentFormRoute,
   WhatIsAnInterviewConsentFormRoute: WhatIsAnInterviewConsentFormRoute,
+  MedicalConsentFormsBloodTransfusionConsentFormRoute:
+    MedicalConsentFormsBloodTransfusionConsentFormRoute,
+  MedicalConsentFormsVaccineConsentFormRoute:
+    MedicalConsentFormsVaccineConsentFormRoute,
+  MedicalConsentFormsXRayConsentFormRoute:
+    MedicalConsentFormsXRayConsentFormRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

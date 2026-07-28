@@ -96,7 +96,6 @@ export const content: PageContent = {
       ],
     },
     {
-      q_placeholder: "",
       h2: "Naming who will actually perform the surgery",
       body: [
         "Patients are entitled to know who will be carrying out the operation, particularly in a teaching hospital where a senior surgeon may supervise while a trainee performs some or all of the procedure. If the person performing the surgery is likely to differ from the consultant named in clinic, this should be discussed and, where practical, recorded on the form.",

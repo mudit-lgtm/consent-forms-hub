@@ -32,20 +32,28 @@ export function headFor(content: PageContent) {
 
 export function ContentPage({ content }: { content: PageContent }) {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
-      <Breadcrumbs trail={crumbsFor(content)} />
-
-      <h1 className="font-display text-4xl leading-tight sm:text-5xl">{content.h1}</h1>
-
-      <div className="prose-cf mt-5">
-        {content.lede.map((p, i) => (
-          <p key={i} className={i === 0 ? "text-lg" : undefined}>
-            {p}
+    <div>
+      <div className="relative overflow-hidden bg-hero text-ink-foreground">
+        <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
+        <div className="relative mx-auto max-w-3xl px-4 pt-8 pb-14">
+          <Breadcrumbs trail={crumbsFor(content)} />
+          <p className="text-xs font-semibold tracking-[0.18em] text-ink-muted uppercase">
+            {siloById[content.siloId].navLabel}
           </p>
-        ))}
+          <h1 className="mt-3 font-display text-4xl leading-[1.08] sm:text-5xl">{content.h1}</h1>
+          <p className="mt-5 text-lg leading-relaxed text-ink-muted">{content.lede[0]}</p>
+        </div>
       </div>
 
-      {content.templates?.map((t) => <DownloadCard key={t.fileStem} template={t} />)}
+      <div className="mx-auto max-w-3xl px-4 py-10">
+        <div className="prose-cf">
+          {content.lede.slice(1).map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+        </div>
+
+        {content.templates?.map((t) => <DownloadCard key={t.fileStem} template={t} />)}
+
 
       <article className="prose-cf mt-10">
         {content.sections.map((s) => (

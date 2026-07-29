@@ -121,7 +121,7 @@ export function ContentPage({ content }: { content: PageContent }) {
       {/* ---------- Body + sticky TOC ---------- */}
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0">
-          <TableOfContents items={toc} />
+          <TableOfContents items={toc} variant="mobile" />
 
           <div className="prose-cf">
             {content.lede.slice(1).map((p, i) => (
@@ -203,14 +203,9 @@ export function ContentPage({ content }: { content: PageContent }) {
         </div>
 
         <div className="hidden lg:block">
-          <TocDesktopSlot items={toc} />
+          <TableOfContents items={toc} variant="desktop" />
         </div>
       </div>
     </div>
   );
-}
-
-/** Desktop-only sticky TOC column (mobile version renders inline in the body). */
-function TocDesktopSlot({ items }: { items: TocItem[] }) {
-  return <TableOfContents items={items} />;
 }

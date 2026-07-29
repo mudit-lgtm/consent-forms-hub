@@ -6,7 +6,13 @@ export interface TocItem {
 }
 
 /** Sticky desktop sidebar TOC + collapsible mobile version. */
-export function TableOfContents({ items }: { items: TocItem[] }) {
+export function TableOfContents({
+  items,
+  variant,
+}: {
+  items: TocItem[];
+  variant: "mobile" | "desktop";
+}) {
   if (items.length === 0) return null;
 
   const links = (
@@ -27,9 +33,8 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
     </ol>
   );
 
-  return (
-    <>
-      {/* Mobile: collapsible */}
+  if (variant === "mobile")
+    return (
       <details className="mb-8 rounded-xl border border-border bg-card p-4 shadow-card lg:hidden">
         <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-semibold [&::-webkit-details-marker]:hidden">
           <List className="size-4 text-primary" />
@@ -37,9 +42,10 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
         </summary>
         <div className="mt-4">{links}</div>
       </details>
+    );
 
-      {/* Desktop: sticky sidebar */}
-      <aside className="hidden lg:block">
+  return (
+    <aside>
         <nav
           aria-label="Table of contents"
           className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto rounded-xl border border-border bg-card p-5 shadow-card"
@@ -50,7 +56,6 @@ export function TableOfContents({ items }: { items: TocItem[] }) {
           </p>
           {links}
         </nav>
-      </aside>
-    </>
+    </aside>
   );
 }

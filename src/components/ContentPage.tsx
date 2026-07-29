@@ -1,11 +1,14 @@
 import type { PageContent } from "@/lib/page-content";
 import { buildHead } from "@/lib/seo";
 import { siloById } from "@/data/forms";
+import { Star, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DownloadCard } from "./DownloadCard";
-import { FaqSection } from "./FaqSection";
 import { RelatedForms } from "./RelatedForms";
 import { Disclaimer } from "./Disclaimer";
+import { DocPreview } from "./DocPreview";
+import { HowItWorks } from "./HowItWorks";
+import { TableOfContents, type TocItem } from "./TableOfContents";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];
@@ -29,69 +32,180 @@ export function headFor(content: PageContent) {
   });
 }
 
+const slug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+    .slice(0, 60);
+
+const BADGES = [
+  { icon: PencilLine, label: "Editable" },
+  { icon: Printer, label: "Print & export" },
+  { icon: ScrollText, label: "Professionally drafted" },
+];
 
 export function ContentPage({ content }: { content: PageContent }) {
+  const template = content.templates?.[0];
+  const toc: TocItem[] = [
+    ...(template ? [{ id: "download", label: "Download the template" }] : []),
+    ...content.sections.map((s) => ({ id: slug(s.h2), label: s.h2 })),
+    ...(template ? [{ id: "sample-document", label: `Sample ${template.title}` }] : []),
+    ...content.faqs.map((f) => ({ id: slug(f.q), label: f.q })),
+  ];
+
   return (
     <div>
+      {/* ---------- Hero ---------- */}
       <div className="relative overflow-hidden bg-hero text-ink-foreground">
         <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
-        <div className="relative mx-auto max-w-3xl px-4 pt-8 pb-14">
+        <div className="relative mx-auto max-w-6xl px-4 pt-8 pb-14">
           <Breadcrumbs trail={crumbsFor(content)} tone="dark" />
-          <p className="text-xs font-semibold tracking-[0.18em] text-ink-muted uppercase">
-            {siloById[content.siloId].navLabel}
-          </p>
-          <h1 className="mt-3 font-display text-4xl leading-[1.08] sm:text-5xl">{content.h1}</h1>
-          <p className="mt-5 text-lg leading-relaxed text-ink-muted">{content.lede[0]}</p>
+
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start">
+            <div className="min-w-0">
+              <p className="text-xs font-semibold tracking-[0.18em] text-ink-muted uppercase">
+                {siloById[content.siloId].navLabel}
+              </p>
+              <h1 className="mt-3 font-display text-4xl leading-[1.08] sm:text-5xl">{content.h1}</h1>
+              <p className="mt-5 text-lg leading-relaxed text-ink-muted">{content.lede[0]}</p>
+
+              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
+                <span className="flex items-center gap-1.5">
+                  <span className="flex" aria-hidden>
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="size-4 fill-accent text-accent" />
+                    ))}
+                  </span>
+                  <span className="text-ink-foreground">Rated for clarity by our readers</span>
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Users className="size-4" />
+                  Free to download — no signup or email
+                </span>
+              </div>
+
+              {template && (
+                <a
+                  href="#download"
+                  className="mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground transition-opacity hover:opacity-90"
+                >
+                  Get this template
+                </a>
+              )}
+            </div>
+
+            {template && (
+              <div className="min-w-0">
+                <div className="rounded-2xl border border-ink-border bg-ink-border/20 p-3 backdrop-blur-sm">
+                  <div className="max-h-[26rem] overflow-hidden rounded-lg">
+                    <DocPreview template={template} variant="thumb" />
+                  </div>
+                </div>
+                <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-ink-muted">
+                  {BADGES.map((b) => (
+                    <li key={b.label} className="flex items-center gap-1.5">
+                      <b.icon className="size-3.5" />
+                      {b.label}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
         </div>
       </div>
 
-      <div className="mx-auto max-w-3xl px-4 py-10">
-        <div className="prose-cf">
-          {content.lede.slice(1).map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-        </div>
+      <HowItWorks />
 
-        {content.templates?.map((t) => <DownloadCard key={t.fileStem} template={t} />)}
+      {/* ---------- Body + sticky TOC ---------- */}
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
+        <div className="min-w-0">
+          <TableOfContents items={toc} variant="mobile" />
 
+          <div className="prose-cf">
+            {content.lede.slice(1).map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </div>
 
-      <article className="prose-cf mt-10">
-        {content.sections.map((s) => (
-          <section key={s.h2} className="mt-8">
-            <h2>{s.h2}</h2>
-            {s.body?.map((p, i) => <p key={i}>{p}</p>)}
-            {s.list && (
-              <ul>
-                {s.list.map((li) => (
-                  <li key={li}>{li}</li>
-                ))}
-              </ul>
-            )}
-            {s.after?.map((p, i) => <p key={i}>{p}</p>)}
-            {s.subs?.map((sub) => (
-              <div key={sub.h3}>
-                <h3>{sub.h3}</h3>
-                {sub.body.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-                {sub.list && (
+          {content.templates?.map((t) => <DownloadCard key={t.fileStem} template={t} />)}
+
+          <article className="prose-cf mt-10">
+            {content.sections.map((s, si) => (
+              <section key={s.h2} id={slug(s.h2)} className="mt-10 scroll-mt-24">
+                <h2>{s.h2}</h2>
+                {s.body?.map((p, i) =>
+                  si === 0 && i === 0 ? (
+                    <div
+                      key={i}
+                      className="not-prose my-4 flex gap-3 rounded-xl border border-border bg-secondary p-4"
+                    >
+                      <Info className="mt-0.5 size-4 shrink-0 text-primary" />
+                      <p className="text-sm leading-relaxed text-secondary-foreground">{p}</p>
+                    </div>
+                  ) : (
+                    <p key={i}>{p}</p>
+                  ),
+                )}
+                {s.list && (
                   <ul>
-                    {sub.list.map((li) => (
+                    {s.list.map((li) => (
                       <li key={li}>{li}</li>
                     ))}
                   </ul>
                 )}
-              </div>
+                {s.after?.map((p, i) => <p key={i}>{p}</p>)}
+                {s.subs?.map((sub) => (
+                  <div key={sub.h3}>
+                    <h3>{sub.h3}</h3>
+                    {sub.body.map((p, i) => (
+                      <p key={i}>{p}</p>
+                    ))}
+                    {sub.list && (
+                      <ul>
+                        {sub.list.map((li) => (
+                          <li key={li}>{li}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </section>
             ))}
-          </section>
-        ))}
-      </article>
+          </article>
 
-        <FaqSection faqs={content.faqs} />
-        <RelatedForms path={content.path} siloId={content.siloId} />
-        <Disclaimer />
+          {/* ---------- Sample document ---------- */}
+          {template && (
+            <section id="sample-document" className="mt-14 scroll-mt-24">
+              <h2 className="font-display text-3xl">Sample {template.title}</h2>
+              <p className="mt-2 text-sm text-muted-foreground">
+                This is the exact layout you get in the PDF and Word downloads.
+              </p>
+              <div className="mt-6 rounded-2xl border border-border bg-surface p-4 sm:p-8">
+                <div className="mx-auto max-w-2xl shadow-lift">
+                  <DocPreview template={template} />
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* ---------- FAQs as individual H2 sections ---------- */}
+          {content.faqs.map((f) => (
+            <section key={f.q} id={slug(f.q)} className="mt-12 scroll-mt-24">
+              <h2 className="font-display text-2xl leading-snug sm:text-3xl">{f.q}</h2>
+              <p className="mt-3 leading-relaxed text-muted-foreground">{f.a}</p>
+            </section>
+          ))}
+
+          <Disclaimer />
+          <RelatedForms path={content.path} siloId={content.siloId} />
+        </div>
+
+        <div className="hidden lg:block">
+          <TableOfContents items={toc} variant="desktop" />
+        </div>
       </div>
     </div>
-
   );
 }

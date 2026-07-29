@@ -1,30 +1,30 @@
 import { ArrowRight } from "lucide-react";
 import { AppLink } from "./AppLink";
+import { PaperThumb } from "./DocPreview";
 import { relatedFor, siloById, type SiloId } from "@/data/forms";
 
 export function RelatedForms({ path, siloId }: { path: string; siloId: SiloId }) {
-  const related = relatedFor(path, siloId);
+  const related = relatedFor(path, siloId).slice(0, 3);
 
   return (
-    <section className="mt-12">
+    <section className="mt-14">
       <h2 className="font-display text-3xl">Related Consent Forms</h2>
-      <div className="mt-5 grid gap-3 sm:grid-cols-2">
+      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {related.map((f) => (
           <AppLink
             key={f.path}
             to={f.path}
-            className="group flex items-start justify-between gap-3 rounded-xl border border-border bg-card p-4 shadow-card transition-shadow hover:shadow-lift"
+            className="group flex flex-col rounded-xl border border-border bg-card p-4 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lift"
           >
-            <span>
-              <span className="block text-sm font-semibold">{f.name}</span>
-              <span className="mt-1 block text-xs text-muted-foreground">{f.blurb}</span>
-              {f.siloId !== siloId && (
-                <span className="mt-2 inline-block rounded-full bg-secondary px-2 py-0.5 text-[11px] text-secondary-foreground">
-                  {siloById[f.siloId].navLabel}
-                </span>
-              )}
+            <PaperThumb label={f.name} />
+            <span className="mt-4 block text-sm font-semibold">{f.name}</span>
+            <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">
+              {f.blurb}
             </span>
-            <ArrowRight className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
+            <span className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
+              {f.siloId !== siloId ? siloById[f.siloId].navLabel : "View template"}
+              <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+            </span>
           </AppLink>
         ))}
       </div>

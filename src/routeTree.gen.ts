@@ -199,39 +199,39 @@ const MedicalConsentFormsIndexRoute =
   } as any)
 const MedicalConsentFormsXRayConsentFormRoute =
   MedicalConsentFormsXRayConsentFormRouteImport.update({
-    id: '/x-ray-consent-form',
-    path: '/x-ray-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/x-ray-consent-form',
+    path: '/medical-consent-forms/x-ray-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsVaccineConsentFormRoute =
   MedicalConsentFormsVaccineConsentFormRouteImport.update({
-    id: '/vaccine-consent-form',
-    path: '/vaccine-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/vaccine-consent-form',
+    path: '/medical-consent-forms/vaccine-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsSurgeryConsentFormRoute =
   MedicalConsentFormsSurgeryConsentFormRouteImport.update({
-    id: '/surgery-consent-form',
-    path: '/surgery-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/surgery-consent-form',
+    path: '/medical-consent-forms/surgery-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsGeneralMedicalConsentFormRoute =
   MedicalConsentFormsGeneralMedicalConsentFormRouteImport.update({
-    id: '/general-medical-consent-form',
-    path: '/general-medical-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/general-medical-consent-form',
+    path: '/medical-consent-forms/general-medical-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsDentalTreatmentConsentFormRoute =
   MedicalConsentFormsDentalTreatmentConsentFormRouteImport.update({
-    id: '/dental-treatment-consent-form',
-    path: '/dental-treatment-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/dental-treatment-consent-form',
+    path: '/medical-consent-forms/dental-treatment-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsBloodTransfusionConsentFormRoute =
   MedicalConsentFormsBloodTransfusionConsentFormRouteImport.update({
-    id: '/blood-transfusion-consent-form',
-    path: '/blood-transfusion-consent-form',
-    getParentRoute: () => MedicalConsentFormsRoute,
+    id: '/medical-consent-forms/blood-transfusion-consent-form',
+    path: '/medical-consent-forms/blood-transfusion-consent-form',
+    getParentRoute: () => rootRouteImport,
   } as any)
 
 export interface FileRoutesByFullPath {
@@ -475,6 +475,12 @@ export interface RootRouteChildren {
   UxInterviewConsentFormRoute: typeof UxInterviewConsentFormRoute
   VideoInterviewConsentFormRoute: typeof VideoInterviewConsentFormRoute
   WhatIsAnInterviewConsentFormRoute: typeof WhatIsAnInterviewConsentFormRoute
+  MedicalConsentFormsBloodTransfusionConsentFormRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
+  MedicalConsentFormsDentalTreatmentConsentFormRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  MedicalConsentFormsGeneralMedicalConsentFormRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  MedicalConsentFormsSurgeryConsentFormRoute: typeof MedicalConsentFormsSurgeryConsentFormRoute
+  MedicalConsentFormsVaccineConsentFormRoute: typeof MedicalConsentFormsVaccineConsentFormRoute
+  MedicalConsentFormsXRayConsentFormRoute: typeof MedicalConsentFormsXRayConsentFormRoute
   MedicalConsentFormsIndexRoute: typeof MedicalConsentFormsIndexRoute
 }
 
@@ -671,45 +677,45 @@ declare module '@tanstack/react-router' {
     }
     '/medical-consent-forms/x-ray-consent-form': {
       id: '/medical-consent-forms/x-ray-consent-form'
-      path: '/x-ray-consent-form'
+      path: '/medical-consent-forms/x-ray-consent-form'
       fullPath: '/medical-consent-forms/x-ray-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsXRayConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/vaccine-consent-form': {
       id: '/medical-consent-forms/vaccine-consent-form'
-      path: '/vaccine-consent-form'
+      path: '/medical-consent-forms/vaccine-consent-form'
       fullPath: '/medical-consent-forms/vaccine-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsVaccineConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/surgery-consent-form': {
       id: '/medical-consent-forms/surgery-consent-form'
-      path: '/surgery-consent-form'
+      path: '/medical-consent-forms/surgery-consent-form'
       fullPath: '/medical-consent-forms/surgery-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsSurgeryConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/general-medical-consent-form': {
       id: '/medical-consent-forms/general-medical-consent-form'
-      path: '/general-medical-consent-form'
+      path: '/medical-consent-forms/general-medical-consent-form'
       fullPath: '/medical-consent-forms/general-medical-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/dental-treatment-consent-form': {
       id: '/medical-consent-forms/dental-treatment-consent-form'
-      path: '/dental-treatment-consent-form'
+      path: '/medical-consent-forms/dental-treatment-consent-form'
       fullPath: '/medical-consent-forms/dental-treatment-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/blood-transfusion-consent-form': {
       id: '/medical-consent-forms/blood-transfusion-consent-form'
-      path: '/blood-transfusion-consent-form'
+      path: '/medical-consent-forms/blood-transfusion-consent-form'
       fullPath: '/medical-consent-forms/blood-transfusion-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRouteImport
-      parentRoute: typeof MedicalConsentFormsRoute
+      parentRoute: typeof rootRouteImport
     }
   }
 }
@@ -741,18 +747,20 @@ const rootRouteChildren: RootRouteChildren = {
   UxInterviewConsentFormRoute: UxInterviewConsentFormRoute,
   VideoInterviewConsentFormRoute: VideoInterviewConsentFormRoute,
   WhatIsAnInterviewConsentFormRoute: WhatIsAnInterviewConsentFormRoute,
+  MedicalConsentFormsBloodTransfusionConsentFormRoute:
+    MedicalConsentFormsBloodTransfusionConsentFormRoute,
+  MedicalConsentFormsDentalTreatmentConsentFormRoute:
+    MedicalConsentFormsDentalTreatmentConsentFormRoute,
+  MedicalConsentFormsGeneralMedicalConsentFormRoute:
+    MedicalConsentFormsGeneralMedicalConsentFormRoute,
+  MedicalConsentFormsSurgeryConsentFormRoute:
+    MedicalConsentFormsSurgeryConsentFormRoute,
+  MedicalConsentFormsVaccineConsentFormRoute:
+    MedicalConsentFormsVaccineConsentFormRoute,
+  MedicalConsentFormsXRayConsentFormRoute:
+    MedicalConsentFormsXRayConsentFormRoute,
   MedicalConsentFormsIndexRoute: MedicalConsentFormsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

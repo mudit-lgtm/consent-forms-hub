@@ -99,7 +99,11 @@ export function ContentPage({ content }: { content: PageContent }) {
 
             {template && (
               <div className="min-w-0">
-                <div className="rounded-2xl border border-ink-border bg-ink-border/20 p-3 backdrop-blur-sm">
+                <div
+                  className="rounded-2xl border border-ink-border bg-ink-border/20 p-3 backdrop-blur-sm"
+                  role="img"
+                  aria-label={content.imageAlt ?? `${template.title} template preview`}
+                >
                   <div className="max-h-[26rem] overflow-hidden rounded-lg">
                     <DocPreview template={template} variant="thumb" />
                   </div>

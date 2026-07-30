@@ -64,81 +64,88 @@ export const content: PageContent = {
     {
       h2: "On the record, background, off the record and deep background",
       body: [
-        "These four terms are used loosely in everyday speech but mean specific things in journalism, and confusion between them is the single biggest source of complaints after publication. Agree the basis before the conversation starts, not afterwards.",
+        "These four terms are used loosely in everyday speech but mean specific things in journalism. Confusion between them is the single biggest source of complaints after publication. Always agree the basis before the conversation starts.",
+        "A standard [interview consent form](/interview-consent-form/) might focus on recording, but in journalism, the status of information is paramount. If you are also producing audio, you might need a [podcast interview consent form](/podcast-interview-consent-form/) to cover distribution rights effectively.",
       ],
       list: [
         "On the record: everything said can be published and attributed to the speaker by name.",
-        "On background: the information can be used and described, but the source cannot be named or directly quoted — often rendered as \"a person familiar with the matter\".",
-        "Off the record: the material is shared purely to help the journalist understand the story and must not appear in the piece in any form, attributed or not.",
-        "Deep background: similar to background but stricter — the journalist may use the information to guide further reporting but cannot attribute it to any source, even an anonymous one.",
+        "On background: the information can be used, but the source cannot be named — often called \"a person familiar with the matter\".",
+        "Off the record: material is for the journalist's understanding only and must not appear in the piece.",
+        "Deep background: the journalist may use information to guide reporting but cannot attribute it to any source.",
       ],
       after: [
-        "Because these terms carry different meanings across outlets and countries, write the agreed definition on the form itself rather than assuming both parties share the same understanding.",
+        "These terms carry different meanings across outlets. Write the agreed definition on the form itself. Do not assume both parties share the same understanding of journalistic jargon.",
       ],
     },
     {
       h2: "Attribution and how names appear in print",
       body: [
-        "Attribution is not all-or-nothing. An interviewee might agree to be named but ask for their job title omitted, or agree to a partial identifier such as \"a former employee of the company\" rather than their name. Record the exact wording that will be used, because a journalist working from memory weeks later may render it differently from what was agreed.",
-        "If the interview covers a sensitive personal matter, consider agreeing the attribution wording in writing even for an otherwise on-the-record conversation, so there is no ambiguity about how identifying the description is.",
+        "Attribution is not all-or-nothing. An interviewee might agree to be named but ask to omit their job title. They might prefer a partial identifier like \"a former employee\" instead.",
+        "Record the exact wording that will be used. A journalist working weeks later may render it differently from what was agreed. If your story involves international movement, you might also look at [travel consent forms](/travel-consent-forms/) for related documentation needs.",
+        "If the interview covers a sensitive personal matter, get attribution wording in writing. Even for on-the-record talks, this removes any ambiguity about how identifying the description will be in the final piece.",
       ],
     },
     {
       h2: "The right to quote and the absence of copy approval",
       body: [
-        "Reputable outlets do not offer interviewees the right to review or approve a story before publication, and a consent form should say this plainly rather than let the interviewee assume otherwise. What can be offered, and is worth stating on the form, is a commitment that direct quotes will not be altered in meaning, even if they are trimmed for length or lightly tidied for readability.",
-        "Some journalists offer to read back quoted material to the source for accuracy checking only, without extending that to the surrounding article. If that is the practice being followed, say so explicitly and distinguish it clearly from copy approval.",
+        "Reputable outlets do not offer interviewees the right to review stories before publication. A consent form should say this plainly. This prevents the interviewee from assuming they have editorial control.",
+        "You can offer a commitment that direct quotes will not be altered in meaning. They might be trimmed for length or tidied for readability. This is different from the extensive releases used for a [media interview consent form](/media-interview-consent-form/) where b-roll is involved.",
+        "Some journalists offer to read back quoted material for accuracy checking only. This does not extend to the surrounding article. Say so explicitly and distinguish it clearly from copy approval on your form.",
       ],
     },
     {
       h2: "Source protection",
       body: [
-        "Where any part of the interview is conducted on background or off the record, the interviewee is trusting the journalist and the outlet to protect their identity, sometimes under legal pressure. A written note of the outlet's source protection commitments — whether notes are anonymised, how contact details are stored, and whether the outlet would resist a court order to disclose a source — gives the interviewee a realistic picture rather than a vague assurance.",
+        "Interviewees trust journalists to protect their identity on background or off the record. This sometimes happens under legal pressure. Include a written note of the outlet's source protection commitments.",
+        "Detail whether notes are anonymised and how contact details are stored. State if the outlet would resist a court order to disclose a source. This gives the interviewee a realistic picture of the risks.",
       ],
     },
     {
       h2: "Embargoes and publication timing",
       body: [
-        "An embargo is an agreement that information will not be published before a stated time, often used for announcements, reports or advance briefings. It only works if both sides agree it explicitly and in writing, including the exact date and time zone. A consent form is a convenient place to record that agreement alongside the interview itself, particularly for interviews tied to a product launch, report release or court judgment.",
+        "An embargo is an agreement that information will not be published before a stated time. It is common for announcements or reports. It only works if both sides agree it explicitly in writing.",
+        "Include the exact date and time zone. A consent form is a convenient place to record this agreement. This is especially useful for interviews tied to product launches or court judgments. For filmed content, see the [video interview consent form](/video-interview-consent-form/) for visual embargo details.",
       ],
     },
     {
       h2: "Corrections after publication",
       body: [
-        "Once a piece is published, the interviewee's recourse for a factual error is the outlet's corrections process, not a request to alter a quote they later regret giving. Stating the corrections process on the consent form — who to contact and what counts as a factual correction versus a disagreement with editorial framing — sets realistic expectations from the outset and reduces post-publication friction.",
+        "Once a piece is published, the interviewee's recourse for a factual error is the outlet's corrections process. They cannot simply request to alter a quote they later regret giving. Stating the process on the form sets realistic expectations.",
+        "Explain who to contact and what counts as a factual correction. Distinguish this from a disagreement with editorial framing. This reduces post-publication friction and legal threats from sources.",
       ],
     },
     {
       h2: "When freelancers and student journalists should use a written form",
       body: [
-        "Staff reporters at established outlets often rely on verbal agreement and house style rather than paperwork, backed by an editorial team and legal department. Freelancers, student journalists and independent podcasters carrying out journalistic interviews do not have that backing, and a written form protects them as much as the interviewee by creating a clear record of what was agreed if a dispute arises later.",
+        "Staff reporters often rely on verbal agreement and house style. They are backed by an editorial team and legal department. Freelancers and independent podcasters do not have that corporate backing.",
+        "A written form protects them as much as the interviewee. It creates a clear record of what was agreed if a dispute arises later. It is a vital tool for anyone working without a large legal team behind them.",
       ],
     },
   ],
   faqs: [
     {
       q: "Do newspapers normally use a written consent form for interviews?",
-      a: "Not routinely. Most on-the-record interviews proceed on a verbal agreement about attribution, backed by the outlet's own editorial standards. A written form is more common for sensitive stories, first-time interviewees, freelance journalists without an in-house legal team, or interviews involving under-18s.",
+      a: "Not routinely. Most proceed on verbal agreement. Forms are used for sensitive stories, minors, or when freelancers are involved.",
     },
     {
       q: "Can an interviewee change from on the record to off the record partway through?",
-      a: "Only if the journalist agrees at the time. The convention is that the basis of the conversation must be agreed before the relevant remarks are made, not retroactively after something has already been said. A journalist is not obliged to accept a request to reclassify comments after the fact.",
+      a: "Only if the journalist agrees. Convention says the basis must be agreed before the remarks are made, not retroactively.",
     },
     {
       q: "Is a quote as recorded always accurate to what was published?",
-      a: "Reputable outlets trim quotes for length and remove filler words without changing meaning, which is standard practice rather than a breach of consent. If a quote is edited in a way that changes its meaning or context, that is a legitimate matter for the corrections process.",
+      a: "Outlets trim quotes for length and remove filler words. This is standard practice, provided the meaning and context remain the same.",
     },
     {
       q: "What does \"deep background\" actually restrict that background does not?",
-      a: "Background allows the information to appear in the piece without naming the source. Deep background restricts it further: the journalist may use it only to inform their own understanding or to guide further reporting elsewhere, and must not attribute it to any source, named or anonymous, in the published text.",
+      a: "Deep background prevents even anonymous attribution. The information informs the journalist's understanding but never appears as a sourced claim.",
     },
     {
       q: "Can I request an embargo after the interview has already happened?",
-      a: "You can ask, but the journalist and outlet are not obliged to agree once the interview is complete, particularly if no embargo was discussed beforehand. Embargoes work because both sides commit to them in advance; requesting one after the fact is a courtesy request, not an enforceable term.",
+      a: "You can ask, but the outlet is not obliged to agree. Embargoes work when both sides commit to them in advance of the talk.",
     },
     {
       q: "Does source protection mean the journalist will never reveal my identity?",
-      a: "It means the outlet will normally take steps to keep an agreed anonymous source confidential, including resisting disclosure requests where legally possible. It is not an absolute guarantee — a court order in some jurisdictions can compel disclosure, and the form should not promise more protection than the outlet can actually deliver.",
+      a: "It means they will take steps to keep you confidential, including resisting disclosure. It is not an absolute guarantee against court orders.",
     },
   ],
 };

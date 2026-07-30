@@ -55,70 +55,77 @@ export const content: PageContent = {
     {
       h2: "Why broadcast needs its own release form",
       body: [
-        "Print and audio interviews are usually published once, in one place. Broadcast footage behaves differently: a single interview clip can appear in the original bulletin, get repeated later the same day, be pulled into a different regional feed, sit in an archive for a decade, and then resurface in a retrospective documentary. A contributor release exists to establish, at the point of filming, how far that reuse is allowed to go.",
+        "Print and audio interviews are usually published once. A standard [interview consent form](/interview-consent-form/) covers basic usage, but broadcast footage behaves differently. A clip can appear in the original bulletin and get repeated later.",
+        "It might be pulled into a regional feed or sit in an archive for a decade. A contributor release establishes how far this reuse goes. Similar to [medical consent forms](/medical-consent-forms/), these documents require clear terms for long-term data usage and storage.",
       ],
     },
     {
       h2: "Likeness in footage, including b-roll and cutaways",
       body: [
-        "A contributor's direct, on-camera interview answers are only part of what gets filmed. Crews often also shoot general b-roll — walking shots, establishing shots, reaction cutaways — that may include the contributor without them speaking on camera at all. This footage is used to cover edits and pace the story, and it still shows the contributor's likeness, so it needs its own line of consent rather than being assumed to be covered by consent to the sit-down interview.",
+        "An interview is only part of what gets filmed. Crews shoot general b-roll, such as walking shots or reaction cutaways. This may include the contributor without them speaking on camera.",
+        "This footage is used to cover edits and pace the story. It shows the contributor's likeness, so it needs its own line of consent. Do not assume it is covered by the sit-down [video interview consent form](/video-interview-consent-form/) terms.",
       ],
     },
     {
       h2: "Editing and no right of approval",
       body: [
-        "Broadcast contributions are routinely cut down from many minutes of conversation to a handful of usable seconds, reordered, and placed alongside other contributors and narration the interviewee never saw. A consent form should state clearly that there is no right of approval over the finished edit, and that trimming, reordering and juxtaposition with other material are normal parts of broadcast production rather than something requiring separate sign-off.",
+        "Broadcast contributions are routinely cut down. Minutes of conversation become a handful of seconds. The content is reordered and placed alongside other contributors and narration.",
+        "Your form should state clearly that there is no right of approval. Trimming and reordering are normal parts of production. They do not require separate sign-off. This is standard in [journalism interview consent forms](/journalism-interview-consent-form/) as well.",
       ],
     },
     {
       h2: "Syndication and reuse across the broadcaster's network",
       body: [
-        "Many broadcasters operate more than one channel, regional opt-out, or affiliated outlet, and a single piece of footage is often shared across all of them rather than staying with the programme that originally commissioned it. Consent given for \"this interview\" can, unless limited, extend to every channel and platform in that broadcaster's network. Where a contributor wants to limit broadcast to a specific programme, region or platform, that limit needs to be written into the release, not assumed.",
+        "Many broadcasters operate multiple channels or affiliated outlets. A single piece of footage is often shared across all of them. Consent for 'this interview' can extend to every channel in that network.",
+        "Contributors may want to limit broadcast to a specific programme or region. Any such limit needs to be written into the release. If your project is purely audio, consider a [podcast interview consent form](/podcast-interview-consent-form/) for more tailored terms.",
       ],
     },
     {
       h2: "Archive reuse and repeats",
       body: [
-        "Broadcast footage is typically retained in an archive long after first transmission and can resurface years later in anniversary programming, retrospectives, or as background material for an unrelated story on the same topic. A contributor should understand that agreeing to be filmed usually means agreeing to this long-tail archive use as well as the original broadcast, unless the release specifically limits reuse to a single transmission window.",
+        "Footage is typically kept in an archive long after transmission. It can resurface years later in anniversary programming or retrospectives. It may also serve as background material for unrelated stories.",
+        "A contributor should understand that filming usually means long-tail archive use. This is standard unless the release specifically limits reuse to a single window. Being clear about this up front prevents future disputes.",
       ],
     },
     {
       h2: "Clearance for trailers and on-air promotion",
       body: [
-        "Broadcasters commonly cut short promotional trailers ahead of a programme's transmission, and these trailers draw on the most striking moments of a contributor's footage — sometimes taken out of the context the interview was originally given in. Getting explicit clearance for promotional use, separate from clearance for the programme itself, avoids a contributor being surprised to see themselves in an advert for a show before it has even aired.",
+        "Broadcasters cut short promotional trailers ahead of transmission. These draw on the most striking moments of a contributor's footage. Clips are often taken out of their original context.",
+        "Explicit clearance for promotional use is vital. It avoids a contributor being surprised to see themselves in an advert. This should be a separate tick box rather than folded into general broadcast consent.",
       ],
     },
     {
       h2: "Fees, expenses and the limits of the release",
       body: [
-        "A contributor release documents rights to use the footage; it is not the place to negotiate a full appearance fee agreement, though it is reasonable to note any agreed fee or expenses on the form for the record. Contributors providing expert commentary for news, as opposed to paid talent appearances, are typically not compensated, and the form should reflect whatever has actually been agreed rather than staying silent on the point.",
+        "A contributor release documents rights to use footage. It is not for negotiating a full appearance fee. However, it is reasonable to note any agreed fee or expenses on the form.",
+        "Expert commentators for news are typically not compensated. The form should reflect whatever has actually been agreed. Don't leave these points silent, as it can lead to confusion later about financial arrangements.",
       ],
     },
   ],
   faqs: [
     {
-      q: "Does signing a broadcast release mean I can never be shown again after the first transmission?",
-      a: "No — most broadcast releases explicitly permit repeats, syndication within the broadcaster's network, and future archive use unless the form states a specific limit. If you want your appearance restricted to a single transmission, that condition needs to be agreed and written into the release before filming.",
+      q: "Does signing a broadcast release mean I can never be shown again?",
+      a: "No. Most permit repeats and archive use unless you write in a specific limit. Check the wording carefully before you sign.",
     },
     {
       q: "What is b-roll and why does it need separate consent?",
-      a: "B-roll is supplementary footage — walking shots, establishing shots, general activity — filmed to give editors material to cut away to during a story. It often includes the contributor even when they are not speaking, so it is a distinct filming activity from the sit-down interview and should be covered by its own line on the release.",
+      a: "B-roll is supplementary footage like walking shots. It is a distinct filming activity from the interview and needs its own permission.",
     },
     {
       q: "Can I ask to see the finished piece before it airs?",
-      a: "You can ask, but broadcasters generally do not offer contributors editorial approval over the final cut, for the same reasons print outlets do not offer copy approval. A producer may agree informally to flag factual inaccuracies for correction, but that is different from a right to approve the edit.",
+      a: "You can ask, but broadcasters rarely offer editorial approval. They may agree to flag factual inaccuracies, but the final edit is theirs.",
     },
     {
-      q: "What does syndication across a broadcaster's network actually mean in practice?",
-      a: "It means your contribution can be shared with sister channels, regional variants, affiliated stations or partner platforms owned or contracted by the same broadcaster, not just the single programme you were originally filmed for. This is common practice and, unless the release limits it, is generally covered by standard consent wording.",
+      q: "What does syndication across a broadcaster's network mean?",
+      a: "It means your contribution can be shared with sister channels and partner platforms owned by the same company, not just one show.",
     },
     {
       q: "How long is broadcast footage typically kept in an archive?",
-      a: "There is no universal rule — many broadcasters keep footage indefinitely as part of their historical archive, since it has ongoing editorial and commercial value. If you want a fixed deletion date, that is an unusual request that needs explicit agreement and should be written into the release rather than assumed.",
+      a: "Many broadcasters keep footage indefinitely as part of their historical archive. Requesting a fixed deletion date is very unusual.",
     },
     {
-      q: "Is appearing in a trailer a bigger commitment than appearing in the programme itself?",
-      a: "Not legally bigger, but practically more exposed, because a trailer is designed to be seen by a much wider audience ahead of the programme and often uses a single dramatic clip out of its original context. That is why trailer and promotional use is worth a separate tick box rather than being folded into general broadcast consent.",
+      q: "Is appearing in a trailer a bigger commitment than the programme?",
+      a: "Legally no, but you are more exposed. Trailers reach a wider audience, which is why promotional use usually needs a separate tick.",
     },
   ],
 };

@@ -57,13 +57,16 @@ export const content: PageContent = {
     {
       h2: "Why IRB forms look different from a general consent form",
       body: [
-        "A general interview consent form only has to satisfy the participant. An IRB form also has to satisfy an administrative reviewer checking the document against a checklist, and it has to survive being read months or years later by an auditor who has no other context. That is why protocol numbers, review categories and named contacts matter here in a way they do not for, say, a podcast interview.",
+        "A general [interview consent form](/interview-consent-form/) only has to satisfy the participant. An IRB form also has to satisfy an administrative reviewer checking the document against a checklist.",
+        "It must survive being read months or years later by an auditor who has no other context. This is why protocol numbers and named contacts matter here. They are less critical for a podcast but vital for research. This level of documentation is similar to [medical consent forms](/medical-consent-forms/) used in clinical trials.",
       ],
     },
     {
       h2: "Protocol number and review category",
       body: [
-        "Every IRB-approved study is assigned a protocol number once submitted, and that number should appear on the consent form used in the field — it is how the form is traced back to its approved version if a question arises later. The review category (exempt, expedited or full board) affects what the form needs to contain: exempt studies typically carry lighter documentation requirements, while full board review usually means a more detailed risk and benefit discussion is expected on the form itself.",
+        "Every IRB-approved study is assigned a protocol number once submitted. That number should appear on the consent form used in the field. It is how the form is traced back to its approved version.",
+        "The review category (exempt, expedited or full board) affects what the form needs to contain. Exempt studies typically carry lighter documentation requirements. Full board review usually means a more detailed risk discussion is expected.",
+        "If you are conducting a [qualitative interview](/qualitative-interview-consent-form/), ensure your category matches your data collection method. Using the wrong category can lead to delays in your approval process.",
       ],
       list: [
         "Exempt: minimal risk, limited procedural detail usually required on the form",
@@ -74,7 +77,8 @@ export const content: PageContent = {
     {
       h2: "The Common Rule elements",
       body: [
-        "The US federal policy for the protection of human subjects, commonly known as the Common Rule, sets out the basic elements a consent document should contain. Your IRB's template will reflect these, and this form's checklist follows the same structure.",
+        "The US federal policy for the protection of human subjects is known as the Common Rule. It sets out the basic elements a consent document should contain. Your IRB's template will reflect these requirements.",
+        "This is particularly important for [student interview consent forms](/student-interview-consent-form/) where the researcher is still learning compliance. This form's checklist follows the same federal structure used by most institutions.",
       ],
       list: [
         "A statement that the study involves research and an explanation of its purposes",
@@ -89,40 +93,42 @@ export const content: PageContent = {
     {
       h2: "Naming the IRB office, not just the research team",
       body: [
-        "One requirement specific to this context is that participants must be given a way to contact the IRB office directly — separate from the research team — if they have questions about their rights or want to raise a concern about the study. Leaving this off the form, or only giving the researcher's own contact details, is one of the more common reasons boards send applications back for revision.",
+        "Participants must be given a way to contact the IRB office directly. This must be separate from the research team. This allows them to raise concerns about their rights independently.",
+        "Leaving this off the form is a common mistake. Boards often send applications back for revision for this reason. Provide the participant with a [participant interview consent form](/participant-interview-consent-form/) guide so they understand these rights.",
       ],
     },
     {
       h2: "Common Rule compliance is a floor, not a ceiling",
       body: [
-        "Meeting the Common Rule elements satisfies the federal minimum, but individual IRBs often add institution-specific requirements: a particular header format, mandatory statements about data storage location, or specific wording for studies involving audio recording. Always check your board's current template language before finalising a form, since wording that was acceptable last year may have been updated.",
+        "Meeting the Common Rule elements satisfies the federal minimum. However, individual IRBs often add institution-specific requirements. This might include mandatory statements about data storage location or specific audio recording wording.",
+        "Always check your board's current template language before finalising a form. Wording that was acceptable last year may have been updated. Compliance requires staying current with local institutional policy changes.",
       ],
     },
   ],
   faqs: [
     {
       q: "Does every interview study need IRB approval?",
-      a: "In the United States, most research involving human subjects conducted by an institution receiving federal funding needs some level of IRB review, even if the outcome is a determination that the study is exempt. Check with your institution's IRB before collecting any data, since retroactive approval is often not possible.",
+      a: "Most research involving human subjects at federally funded institutions needs IRB review. Check with your board before starting.",
     },
     {
       q: "What is the difference between exempt and expedited review?",
-      a: "Exempt review applies to categories of minimal-risk research defined in federal regulations, such as certain educational or survey research, and involves lighter oversight. Expedited review applies to minimal-risk research that does not fit an exempt category and is reviewed by one or a small number of board members rather than the full board.",
+      a: "Exempt review applies to minimal-risk research like certain surveys. Expedited review applies to minimal-risk research reviewed by one member.",
     },
     {
       q: "Can I use a general consent form instead of an IRB-specific one?",
-      a: "No. Most boards require the protocol number, IRB contact details and specific Common Rule language to appear on the document participants sign, and will not approve a study using a generic form that omits them.",
+      a: "No. Boards require specific protocol numbers and contact details that generic forms omit. Always use the board-approved version.",
     },
     {
       q: "Who signs as the person obtaining consent?",
-      a: "Whoever actually explains the study and answers the participant's questions in that session, which is not always the principal investigator. This person's signature confirms the explanation happened as described, separately from the participant's own signature.",
+      a: "Whoever explains the study and answers questions in that session. Their signature confirms the explanation happened as described.",
     },
     {
       q: "Does the participant need to keep a copy?",
-      a: "Yes. Common Rule guidance expects participants to be given a copy of the signed consent form to keep, which is why the template includes a statement confirming this was done.",
+      a: "Yes. Common Rule guidance expects participants to be given a copy of the signed form for their own records.",
     },
     {
       q: "What happens if I change the interview questions after approval?",
-      a: "Material changes to procedures, recording methods or data uses usually require an amendment submitted to the IRB before you continue, since the approved consent form is tied to the approved protocol. Minor wording tweaks to open-ended interview questions are often not material, but check with your board rather than assuming.",
+      a: "Material changes usually require an amendment submitted to the IRB. Minor wording tweaks in open-ended interviews may not require this.",
     },
   ],
 };

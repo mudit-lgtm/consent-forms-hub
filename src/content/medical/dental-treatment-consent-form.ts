@@ -57,81 +57,87 @@ export const content: PageContent = {
     {
       h2: "What makes dental consent distinctive",
       body: [
-        "Three things separate dental consent from general medical consent, and a good form should reflect all three rather than borrowing generic medical wording.",
+        "Three things separate dental consent from [general medical consent](/medical-consent-forms/general-medical-consent-form/). A good form should reflect all three rather than borrowing generic medical wording.",
       ],
       list: [
-        "Cost is almost always part of the consent decision, since most dental treatment is charged directly to the patient, whether privately or through NHS banding — a patient agreeing to treatment is very often also agreeing to a price",
-        "A meaningful share of dental work is elective rather than clinically necessary, particularly cosmetic procedures, which changes the risk-benefit conversation entirely",
-        "Certain routine-seeming procedures, especially extractions of lower molars and root canal treatment, carry specific and well-recognised risks such as nerve damage or altered sensation that must be named individually, not folded into a general risk statement",
+        "Cost is almost always part of the consent decision, since most dental treatment is charged directly to the patient",
+        "A meaningful share of dental work is elective rather than clinically necessary, particularly cosmetic procedures",
+        "Certain procedures, especially extractions and root canal treatment, carry specific and well-recognised risks such as nerve damage",
       ],
     },
     {
       h2: "Extractions: the risks that must be named",
       body: [
-        "Tooth extraction is often treated as a minor procedure, but specific extractions carry risks that patients are entitled to hear named individually rather than generically. Lower wisdom tooth extraction, in particular, carries a recognised risk of temporary or permanent altered sensation in the lip, chin or tongue due to proximity to the inferior alveolar or lingual nerve.",
+        "Tooth extraction is often treated as a minor procedure. However, specific extractions carry risks that patients are entitled to hear named individually. This is a core part of the [medical consent forms](/medical-consent-forms/) process.",
+        "Lower wisdom tooth extraction carries a recognised risk of altered sensation. This can affect the lip, chin or tongue. It occurs due to proximity to the inferior alveolar or lingual nerve. Such risks should be discussed as thoroughly as [surgery consent form](/medical-consent-forms/surgery-consent-form/) risks.",
       ],
       list: [
-        "Pain, swelling and bruising, expected to some degree after most extractions",
+        "Pain, swelling and bruising, expected after most extractions",
         "Dry socket, a common complication requiring further treatment",
         "Infection requiring antibiotics or further intervention",
-        "Nerve damage causing temporary or, less commonly, permanent numbness or altered sensation — this should be discussed explicitly for lower molar and wisdom tooth extractions",
+        "Nerve damage causing temporary or permanent numbness",
         "Damage to adjacent teeth or restorations",
       ],
     },
     {
-      h2: "Root canal treatment",
+      h2: "Root canal treatment and alternatives",
       body: [
-        "Root canal treatment should be consented to with a clear explanation of the alternative — usually extraction — since patients often assume root canal is the only option to save a tooth rather than one choice among several. The possibility that treatment may need more than one visit, and that it may still ultimately fail, requiring extraction anyway, should be discussed rather than left as a surprise.",
+        "Root canal treatment should include an explanation of the alternatives. Usually, the alternative is extraction. Patients often assume root canal is the only option to save a tooth. This [informed consent](/medical-consent-forms/) ensures they choose wisely.",
+        "The possibility that treatment may need multiple visits should be discussed. It may still ultimately fail, requiring extraction anyway. These outcomes should be shared early to avoid surprises for the patient later.",
       ],
     },
     {
       h2: "Cosmetic and elective dental treatment",
       body: [
-        "Where treatment is cosmetic and not clinically necessary — teeth whitening, veneers, some orthodontic work in adults — the consent conversation should be more, not less, thorough than for necessary treatment, because there is no underlying clinical problem to weigh the risks against. A patient should understand clearly that the procedure is elective, what result can realistically be expected, and that a natural degree of variation in outcome is normal even with skilled treatment.",
+        "Where treatment is cosmetic, the conversation should be more thorough. This includes teeth whitening, veneers, or elective orthodontic work. There is no underlying clinical problem to weigh the risks against, making transparency vital.",
+        "A patient should understand that the procedure is elective. They should know what results can realistically be expected. A natural degree of variation in outcome is normal, even with highly skilled clinical treatment.",
+        "Like a [podcast interview consent form](/podcast-interview-consent-form/), clear expectations about the final result are necessary. This prevents dissatisfaction when the cosmetic outcome differs from the patient\'s original vision.",
       ],
       list: [
-        "State plainly on the form whether the treatment is cosmetic or clinically necessary",
-        "Include realistic expectation-setting, especially for whitening and veneers, where patients commonly expect a more dramatic or permanent result than is realistic",
-        "Record the cost and any finance arrangement separately from the clinical consent, so the two are not confused",
+        "State plainly whether the treatment is cosmetic or clinically necessary",
+        "Include realistic expectation-setting for whitening and veneers",
+        "Record the cost and finance arrangement separately from clinical consent",
       ],
     },
     {
       h2: "Sedation and anaesthesia in dental settings",
       body: [
-        "Most dental treatment uses local anaesthetic administered by the treating dentist, and this can be discussed as part of the main consent conversation. Where conscious sedation or general anaesthesia is used — more common for anxious patients, complex extractions, or paediatric dentistry — this should be consented to separately, with its own risks explained, in the same way as surgical anaesthesia.",
+        "Most dental treatment uses local anaesthetic administered by the dentist. This is discussed as part of the main conversation. Where conscious sedation or general anaesthesia is used, a separate discussion is required.",
+        "This is common for anxious patients or complex extractions. It should be consented to separately, with its own risks explained. This mirrors the high standard of [surgical consent](/medical-consent-forms/surgery-consent-form/) used in hospital settings.",
       ],
     },
     {
       h2: "Children and dental consent",
       body: [
-        "For children under 16, a person with parental responsibility signs, unless the young person is judged Gillick competent for that specific treatment decision. In practice, most routine paediatric dental care — check-ups, fillings, fluoride treatment — is straightforward, but any extraction, sedation or general anaesthesia for a child should be discussed as thoroughly as it would be for an adult, with the parent given the same level of detail about risk.",
+        "For children under 16, a person with parental responsibility signs. This applies unless the young person is judged Gillick competent. Most routine paediatric dental care, like check-ups or fillings, is straightforward and low-risk.",
+        "Any extraction or sedation for a child should be discussed thoroughly. Parents must be given the same level of detail about risk as they would for an adult. This ensures [informed medical consent](/medical-consent-forms/) for the minor.",
       ],
     },
   ],
   faqs: [
     {
       q: "Does a dental consent form need to mention the cost of treatment?",
-      a: "It should, or the cost should be confirmed in writing alongside it. Most dental treatment is charged to the patient directly, whether privately or via NHS banding, and agreeing to a price is very often bound up with agreeing to the treatment itself, so keeping the two separate risks confusion later.",
+      a: "It should, or the cost should be confirmed in writing. Agreeing to a price is often bound up with agreeing to the treatment itself in a dental setting.",
     },
     {
       q: "Is a signed consent form needed for a routine filling?",
-      a: "Not always in written form — many practices rely on verbal consent for routine, low-risk restorative work, confirmed in the clinical notes. A written form becomes more important as the procedure becomes more invasive, more expensive, or involves sedation or a realistic risk of significant complications.",
+      a: "Not always. Many practices rely on verbal consent for low-risk restorative work. A written [medical consent form](/medical-consent-forms/) is important for more invasive or expensive procedures.",
     },
     {
       q: "What risks must be discussed before a wisdom tooth extraction specifically?",
-      a: "Beyond the general risks of any extraction, wisdom tooth removal — particularly lower wisdom teeth — carries a recognised risk of temporary or, less commonly, permanent altered sensation in the lip, chin or tongue, due to the proximity of nearby nerves. This should be named explicitly rather than covered by a generic risk statement.",
+      a: "Beyond general risks, lower wisdom tooth removal carries a risk of altered sensation in the lip, chin or tongue. This should be named explicitly rather than covered by a generic statement.",
     },
     {
       q: "Can a patient consent to a course of orthodontic treatment as a single decision?",
-      a: "Generally yes, since orthodontic treatment is planned as a course from the outset, but the patient should still be told about the expected duration, the possibility that the plan may need to change part-way through, and any interim risks such as discomfort or difficulty eating, rather than only being given information at the first appointment.",
+      a: "Generally yes, but they should be told about the expected duration. They should also understand that the plan may change and know the interim risks like discomfort.",
     },
     {
       q: "How is consent for cosmetic dental work different from consent for necessary treatment?",
-      a: "Because there is no underlying clinical need driving the decision, the conversation should focus more heavily on realistic expectations, alternatives (including doing nothing), and the fact that results vary between patients even with the same procedure — arguably a higher bar than for treatment addressing a clear clinical problem.",
+      a: "The conversation should focus more heavily on realistic expectations and alternatives. Since there is no clinical need, the bar for [informed consent](/medical-consent-forms/) is arguably higher.",
     },
     {
-      q: "Who signs for a nervous adult patient who wants a parent or partner present during treatment?",
-      a: "The patient signs for themselves, as an adult with capacity — a supporting person present in the room does not change who consents. Their presence and their relationship to the patient can be noted on the form for the record, but only the patient's own agreement is the actual consent being given.",
+      q: "Who signs for a nervous adult patient who wants a parent present?",
+      a: "The patient signs for themselves as an adult with capacity. A supporting person\'s presence does not change who gives the actual legal consent for the treatment.",
     },
   ],
 };

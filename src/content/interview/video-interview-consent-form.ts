@@ -51,77 +51,84 @@ export const content: PageContent = {
     "Free video interview consent form covering facial likeness, on-camera appearance, editing and re-cutting, subtitles, thumbnails, still images and blurring options.",
   lede: [
     "A video interview consent form deals with the specific fact that video shows a person, not just quotes them. It covers facial likeness, what appears in the background behind the interviewee, how footage can be re-cut, and the secondary uses that come from having a moving image — thumbnails, still frames, subtitles and highlight clips.",
-    "This page is about the visual and editing dimension of video specifically. It does not cover broadcast syndication across a TV network, which is dealt with on the media interview consent page, or podcast distribution and monetisation, which has its own page.",
+    "This guide covers the visual dimension of recording. It is distinct from [podcast interview consent form](/podcast-interview-consent-form/) needs. Use this to ensure your project has the right permissions.",
   ],
   templates: [template],
   sections: [
     {
       h2: "Facial likeness is the core permission",
       body: [
-        "Consenting to a video interview means consenting to your face, expressions and body language being captured and shown to viewers — a different and more exposing permission than consenting to your words being quoted in text or heard as audio. Some interviewees are comfortable with the latter but not the former. A video-specific consent form should make this the first and most explicit line, rather than treating it as an unstated assumption that comes bundled with agreeing to be interviewed at all.",
+        "Consenting to video means consenting to your face and body language being shown. This is more exposing than just audio.",
+        "A [video interview consent form](/video-interview-consent-form/) should make this the first line. It should not be an unstated assumption. Ensure your [interview consent form](/interview-consent-form/) clearly defines visual rights.",
       ],
     },
     {
       h2: "What is visible in the background",
       body: [
-        "A video interview also shows whatever is behind and around the interviewee — their home, office, or a location that may reveal more than intended, such as identifying documents, other people, or a recognisable address. Part of getting proper consent is checking the framing and background with the interviewee before recording, and, where useful, offering a plain backdrop or blurred background option rather than only asking about their face.",
+        "Video shows whatever is behind the interviewee. This might include their home or office. It could reveal identifying documents or other people.",
+        "Check the framing before recording. Offer a plain backdrop or blurred option. This is essential for maintaining privacy in professional settings.",
       ],
     },
     {
       h2: "Blurring and anonymised appearance",
       body: [
-        "Where an interviewee wants to contribute on camera but not be visually identifiable, blurring the face (or using shadow, silhouette, or voice-only with a static image) is a standard technique, but it needs to be agreed and applied consistently across every published version of the footage, including clips and reuploads. State on the form whether blurring is a firm requirement or a preference, since a firm requirement should be treated as non-negotiable by the editor at every stage of production.",
+        "Some interviewees want to contribute but not be identifiable. Blurring the face or using silhouette are standard techniques. These must be applied consistently.",
+        "State on the form if blurring is a firm requirement. It should be treated as non-negotiable by the editor. This is common in sensitive [media interview consent form](/media-interview-consent-form/) situations.",
       ],
     },
     {
       h2: "Editing and re-cutting footage",
       body: [
-        "Video is edited more heavily than most other interview formats: cutting between takes, reordering answers, inserting cutaway shots, and adjusting pacing for a final video that may bear little structural resemblance to the order the conversation actually happened in. A consent form should state plainly that this kind of re-cutting is expected and does not require separate approval, while reserving the interviewee's ability to flag concerns about meaning being changed rather than merely reordered.",
+        "Video is edited heavily. This involves cutting between takes and reordering answers. The final video may not follow the original conversation order.",
+        "The form should state that re-cutting is expected. It shouldn\'t require separate approval for every cut. However, reserve the interviewee\'s ability to flag concerns about meaning changes.",
       ],
     },
     {
       h2: "Subtitles, captions and thumbnails",
       body: [
-        "Subtitles and captions are near-universal on published video today, generated automatically or manually from the spoken interview, and they create a searchable, quotable text layer similar to a transcript. Thumbnails are a related but separate concern: platforms like YouTube typically use a single still frame, often showing a mid-word facial expression, as the default preview image, and this image is what most viewers see before deciding whether to watch at all. Both are worth their own tick boxes rather than being assumed as part of general video consent.",
+        "Subtitles are near-universal today. They create a searchable text layer. Thumbnails are another concern as they are the first thing viewers see.",
+        "Both should have their own tick boxes. This is a best practice found in any [recording interview consent form](/recording-interview-consent-form/). It ensures the participant knows exactly how they will be represented.",
       ],
     },
     {
-      h2: "Reuse of still images pulled from footage",
+      h2: "Reuse of still images",
       body: [
-        "Beyond thumbnails, a frame grab from video footage can be reused as an article image, a social media post, or a promotional still, and this is a form of image use distinct from publishing the moving footage itself. An interviewee who is comfortable appearing in a moving, contextualised video clip may feel differently about a single still image being used out of context. State clearly whether stills may be extracted and reused, and for what purposes.",
+        "Frame grabs can be reused as social media posts or promotional stills. This is distinct from publishing the moving footage itself. Someone comfortable with video might dislike stills.",
+        "State clearly if stills may be extracted. Define the purposes for these images. This provides a similar level of protection to a [passport consent form for minor](/travel-consent-forms/passport-consent-form-for-minor/) regarding identification.",
       ],
     },
     {
       h2: "Clips and highlight reels",
       body: [
-        "Longer video interviews are frequently cut into short clips for social media or combined into highlight reels alongside other interviewees, and a clip taken out of the full conversation's context can read very differently from the original answer. Getting agreement for this secondary use, separate from consent to the full video, gives the interviewee a fair chance to weigh in before a fifteen-second excerpt of their answer starts circulating independently of the context they gave it in.",
+        "Long interviews are often cut into short clips. These can read differently without context. Getting agreement for this secondary use is vital.",
+        "This gives the interviewee a fair chance to weigh in. It prevents fifteen-second excerpts from circulating independently without their permission or the original context they provided.",
       ],
     },
   ],
   faqs: [
     {
       q: "Is consenting to a video interview the same as consenting to be photographed?",
-      a: "They overlap but are not identical. Video consent covers moving footage, including expressions and movement over time, and often extends to still frames pulled from that footage as thumbnails or images. If stills will be used separately and prominently, it is worth confirming that use explicitly rather than assuming video consent automatically covers it.",
+      a: "They overlap but are distinct. Video covers movement; still frames are often used for thumbnails. Confirm both uses explicitly.",
     },
     {
       q: "Can I ask for my face to be blurred after filming has already happened?",
-      a: "You can ask, and many producers will accommodate it if the footage has not yet been published, but blurring after wide publication is far harder to guarantee across every copy, reupload and cached version. It is far more reliable to agree blurring before recording so it can be built into the edit from the start.",
+      a: "You can ask, but it is harder to guarantee after publication. It is better to agree on blurring before recording starts.",
     },
     {
       q: "Does agreeing to the video mean I have also agreed to subtitles?",
-      a: "Not automatically — treat subtitles and captions as a separate line item, since they create a searchable text record of everything said, similar in effect to a transcript. Some interviewees are comfortable being seen and heard but less comfortable with a permanently searchable text version of their words.",
+      a: "No. Treat subtitles as a separate item. They create a searchable record that some people may want to avoid.",
     },
     {
       q: "Who chooses the thumbnail image, and can I have input?",
-      a: "The publisher or editor typically chooses the thumbnail, often an automatically suggested frame, but there is no reason you cannot ask to review or suggest thumbnail options as part of the consent discussion, particularly if you are concerned about an unflattering mid-expression frame being used by default.",
+      a: "The publisher usually chooses, but you can ask to review it. This avoids unflattering frames being used as the main preview.",
     },
     {
       q: "Can a short clip of my interview be used without my separate agreement?",
-      a: "It depends on what the consent form covers. If the form only mentions publication of the full video, using a standalone clip elsewhere is a separate use that arguably needs its own consent. Well-drafted video consent forms address clips and highlight reels explicitly to avoid this ambiguity.",
+      a: "It depends on the form. A well-drafted form addresses clips explicitly to avoid any ambiguity regarding secondary usage.",
     },
     {
       q: "What happens to my footage if I withdraw consent after the video is published?",
-      a: "The publisher can normally remove or re-edit the version they control, but they cannot guarantee removal from copies already downloaded, reuploaded, cached or shared elsewhere online. This is why the withdrawal deadline on the form matters — after publication, full removal is best-effort rather than guaranteed.",
+      a: "The publisher can re-edit their version, but they cannot recall downloaded copies. This is why withdrawal deadlines are so important.",
     },
   ],
 };

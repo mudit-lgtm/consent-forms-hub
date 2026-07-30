@@ -68,93 +68,89 @@ export const content: PageContent = {
     "Free focus group interview consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
   lede: [
     "A focus group is not a one-to-one interview, and its consent form has to say so plainly. Once a discussion involves several participants, the facilitator can promise confidentiality on their own behalf but cannot promise it on behalf of everyone else in the room.",
-    "The template below is built around that difference. It asks participants to make a mutual pledge to each other, sets out ground rules for the session, and explains what happens to an individual's contribution if one person in the group later wants to withdraw.",
+    "The template below is built around that difference. It asks participants to make a mutual pledge to each other, sets out ground rules for the session, and explains what happens to an individual\'s contribution if one person in the group later wants to withdraw.",
   ],
   templates: [template],
   sections: [
     {
       h2: "Why group confidentiality is different",
       body: [
-        "In a one-to-one interview, only two people know what was said: the participant and the interviewer, both of whom sign a form setting out the rules. In a focus group, every participant hears everyone else's contribution. The facilitator can control what they do with the recording, but they cannot control what a participant repeats to a colleague after leaving the room.",
-        "A consent form that glosses over this is misleading. It should say clearly that the facilitator will keep the discussion confidential to the extent they control it, and separately, that participants are being asked — not guaranteed — to do the same for each other.",
+        "In a one-to-one interview, only two people know what was said. The participant and the interviewer both sign an [interview consent form](/interview-consent-form/) setting out the rules. In a focus group, every participant hears everyone else\'s contribution.",
+        "The facilitator can control what they do with the recording. However, they cannot control what a participant repeats to a colleague after leaving the room. A [recording interview consent form](/recording-interview-consent-form/) for a group must reflect this shared environment.",
       ],
     },
     {
       h2: "The mutual confidentiality pledge",
       body: [
-        "Rather than a single confidentiality clause aimed at the researcher, a focus group form needs a second clause aimed at the participants themselves: an agreement that whatever is said by others in the group stays in the group. This is sometimes called a mutual non-disclosure understanding, though it is a moral commitment rather than an enforceable contract.",
-        "Have every participant tick this statement separately from the recording consent, so that it is unmistakably their own promise rather than something the facilitator is offering on their behalf.",
+        "A focus group form needs a clause aimed at the participants themselves. This is an agreement that whatever is said by others in the group stays in the group. This is often called a mutual non-disclosure understanding.",
+        "This is a moral commitment rather than an enforceable contract. Have every participant tick this statement separately. This ensures it is unmistakably their own promise rather than something the facilitator offers on their behalf. See [how to write an interview consent form](/how-to-write-an-interview-consent-form/) for more on specific clauses.",
       ],
     },
     {
       h2: "Recording multiple voices",
       body: [
-        "Audio recording a group is technically harder than recording a single voice, and the consent form should reflect that reality rather than pretend it is identical to a one-to-one recording.",
+        "Audio recording a group is technically harder than recording a single voice. The consent form should reflect this reality. It is not identical to a one-to-one recording where only one microphone is used.",
+        "If you are conducting this session remotely, you may need an [online interview consent form](/online-interview-consent-form/) that covers digital privacy. For in-person groups, specify the hardware used to capture the discussion and how voices are attributed.",
       ],
       list: [
         "State whether one microphone will capture the whole room or each participant will be recorded individually",
         "Note that overlapping speech may make some contributions hard to attribute precisely",
-        "Confirm video recording separately from audio, since video makes every participant visually identifiable to anyone who later views the footage",
-        "Explain who besides the facilitator will hear the raw recording, such as a second coder or transcriber",
+        "Confirm video recording separately from audio if applicable",
+        "Explain who besides the facilitator will hear the raw recording",
       ],
     },
     {
       h2: "Identifying speakers in a transcript",
       body: [
-        "Decide in advance how speakers will be labelled once the recording is transcribed, and say so on the form. Common approaches are anonymous letters (Participant A, B, C), role-based labels (Nurse 1, Manager 2), or first names only, retained in a separate key kept apart from the transcript.",
-        "Whichever method you choose, tell participants that their voice itself may still be recognisable to the other people who were in the room, even if the written transcript uses a neutral label. That is a limitation of group settings that cannot be fully removed by careful labelling.",
+        "Decide in advance how speakers will be labelled once the recording is transcribed. Common approaches are anonymous letters like Participant A or B. You might also use role-based labels such as Nurse 1 or Manager 2.",
+        "Whichever method you choose, tell participants that their voice may still be recognisable. Other people in the room might identify them even if the written transcript uses a neutral label. This is a common risk in [qualitative interview consent form](/qualitative-interview-consent-form/) scenarios.",
       ],
     },
     {
       h2: "When one participant wants to withdraw",
       body: [
-        "Individual withdrawal from a group recording is more complicated than withdrawal from a one-to-one interview, because the recording contains other people's contributions as well as the withdrawing participant's own. You typically cannot delete one voice from a shared audio file without affecting the rest of the session.",
-        "The practical compromise, and the one reflected in the template, is to promise that a withdrawing participant's own comments will be excluded from analysis and any quotations wherever this is feasible, while being honest that the raw recording as a whole may need to be retained.",
+        "Individual withdrawal from a group recording is complicated. The recording contains other people\'s contributions as well as the withdrawing participant\'s own. You typically cannot delete one voice from a shared audio file without affecting the rest.",
+        "The practical compromise is to promise that their comments will be excluded from analysis. Be honest that the raw recording as a whole may need to be retained for context. This differs from [travel consent forms](/travel-consent-forms/) where individual permissions are usually binary.",
       ],
     },
     {
       h2: "Setting ground rules before recording starts",
       body: [
-        "A short set of ground rules, read aloud immediately before recording, does more to protect confidentiality than any clause on the form. Ask participants to speak one at a time, to avoid naming third parties who are not present, and to treat anything personal shared by another participant as private.",
+        "A short set of ground rules does more to protect confidentiality than any clause. Read them aloud immediately before recording. Ask participants to speak one at a time and to avoid naming third parties who are not present.",
+        "Encourage respect for disagreement and personal privacy. These rules reinforce the [informed interview consent form](/informed-interview-consent-form/) process. They transform the written agreement into a shared social contract for the duration of the session.",
       ],
       list: [
-        "One person speaks at a time, to keep the recording usable",
+        "One person speaks at a time to keep the recording usable",
         "No naming of people outside the group who have not consented",
         "Disagreement is fine; personal attacks are not",
         "What is shared in the room stays in the room",
-      ],
-    },
-    {
-      h2: "Group size and logistics on the form",
-      body: [
-        "Note the expected number of participants on the form itself. This is a small detail but it sets expectations correctly: a participant agreeing to a group of six is agreeing to a different level of exposure than one agreeing to a group of fourteen, and both differ from a one-to-one interview.",
       ],
     },
   ],
   faqs: [
     {
       q: "Can a facilitator guarantee confidentiality in a focus group?",
-      a: "Only partly. The facilitator can promise to keep the recording, transcript and their own notes confidential. They cannot guarantee that another participant will not repeat something said in the room. The form should separate these two promises rather than blur them into one confidentiality clause.",
+      a: "Only partly. The facilitator can promise to keep the recording and transcript confidential, but they cannot guarantee that another participant will not repeat something said in the room.",
     },
     {
       q: "What happens if one participant refuses to be recorded but others agree?",
-      a: "In practice a focus group needs a single recording decision, since it is not possible to record some voices and not others in the same conversation. If one person declines, either run the session without recording and rely on note-taking, or invite that person to a separate one-to-one interview instead.",
+      a: "In practice, a focus group needs a single recording decision. If one person declines, either run the session without recording or invite that person to a separate interview.",
     },
     {
       q: "How should I label speakers if I promised anonymity?",
-      a: "Use neutral labels such as Participant A, B and C, or role-based labels agreed in advance, and keep any key linking labels to real names in a separate, restricted file. Tell participants on the form that this protects the written transcript, but their voice may still be recognisable to others who attended.",
+      a: "Use neutral labels such as Participant A and B. Keep any key linking labels to real names in a separate, restricted file to maintain anonymity in the final report.",
     },
     {
       q: "Can one participant withdraw their comments from a group recording?",
-      a: "Their individual comments can usually be excluded from analysis, quotations and the final report. The raw audio or video of the full session is harder to edit cleanly and may need to be retained, since removing one voice can distort or damage the rest of the recording.",
+      a: "Their individual comments can be excluded from analysis and quotations. However, the raw audio of the full session is harder to edit and may need to be retained.",
     },
     {
       q: "Should participants sign a mutual confidentiality pledge?",
-      a: "Yes. It is good practice to have every participant separately agree, in writing, to keep what other people say in the group private. This is a personal undertaking between participants rather than something the researcher or facilitator can enforce, so it should be presented as its own tick box.",
+      a: "Yes. It is good practice to have every participant agree in writing to keep what others say private. This is a personal undertaking between participants.",
     },
     {
       q: "Do ground rules need to be part of the signed form?",
-      a: "The core rules — one speaker at a time, no naming outsiders, treat others' contributions as private — should appear on the form so participants have agreed to them in writing. Reading them aloud immediately before recording starts reinforces the written commitment and reminds everyone in the room.",
+      a: "Yes. The core rules should appear on the form so participants agree to them in writing. Reading them aloud reinforces the written commitment.",
     },
   ],
 };

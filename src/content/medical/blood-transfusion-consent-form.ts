@@ -64,67 +64,73 @@ export const content: PageContent = {
     {
       h2: "Why 'blood products' needs to be broken down, not treated as one thing",
       body: [
-        "Whole blood is rarely transfused these days; patients more commonly receive one or more separated components — red cells, platelets, plasma or cryoprecipitate — each with a different clinical purpose and a different risk profile. A consent form that only says 'blood transfusion' without naming the specific product obscures exactly what is being agreed to, and matters enormously for patients with religious or personal objections to specific fractions but not others.",
-        "List the product or products proposed explicitly, and where a patient has product-specific preferences (for example, willing to accept plasma-derived clotting factors but not whole blood), record those preferences by product rather than as a single blanket yes or no.",
+        "Whole blood is rarely transfused these days. Patients more commonly receive separated components. These include red cells, platelets, plasma or cryoprecipitate. Each has a different clinical purpose and risk profile.",
+        "A [medical consent form](/medical-consent-forms/) that only says 'blood transfusion' without naming the specific product obscures exactly what is being agreed to. This matters enormously for patients with religious or personal objections to specific fractions.",
+        "List the product or products proposed explicitly. Where a patient has specific preferences, record those by product. This is better than a single blanket yes or no. Proper documentation ensures [informed interview consent](/informed-interview-consent-form/) principles are followed.",
       ],
     },
     {
       h2: "Risks and alternatives that should always be discussed",
       body: [
-        "The common risks of transfusion — mild allergic reactions, fever, and rarer but more serious events such as transfusion-related acute lung injury or, very rarely, transmission of infection — should be discussed in terms the patient can weigh against the risk of not being transfused, which is often the more significant risk in urgent clinical situations. The form should record that both sides of that balance were discussed, not just the risks of proceeding.",
-        "Alternatives worth raising where clinically relevant include iron replacement therapy for anaemia, other blood-conserving surgical techniques, and cell salvage. Not every alternative will be appropriate for every patient, but the discussion — and its outcome — should be documented rather than assumed.",
+        "The common risks of transfusion include mild allergic reactions or fever. Rarer but serious events such as lung injury or infection transmission should also be discussed. Patients must weigh these against the risk of not being transfused.",
+        "The form should record that both sides of that balance were discussed. In many cases, the risk of declining is the more significant clinical concern. This is especially true during a [surgery consent form](/medical-consent-forms/surgery-consent-form/) discussion for urgent procedures.",
+        "Alternatives worth raising include iron replacement therapy for anaemia or other blood-conserving surgical techniques. Cell salvage is another option. Not every alternative will be appropriate for every patient, but the discussion and outcome must be documented.",
       ],
     },
     {
       h2: "Cell salvage as a distinct decision",
       body: [
-        "Intra-operative cell salvage, where a patient's own blood lost during surgery is collected, filtered and returned to them, is clinically and ethically distinct from receiving donor blood, and many patients who decline donor transfusion are willing to accept cell salvage. Because of this, cell salvage deserves its own separate consent line rather than being bundled into a general transfusion consent or refusal — conflating the two can lead to a patient's own blood being needlessly discarded during surgery when they would have accepted it back.",
+        "Intra-operative cell salvage involves collecting a patient\'s own blood lost during surgery. It is then filtered and returned to them. This is clinically and ethically distinct from receiving donor blood. Many patients decline donor transfusion but accept cell salvage.",
+        "Because of this, cell salvage deserves its own separate consent line. It should not be bundled into a general transfusion consent or refusal. Conflating the two can lead to a patient\'s own blood being needlessly discarded during surgery.",
       ],
     },
     {
       h2: "Advance refusal: getting the specificity right",
       body: [
-        "An advance refusal of blood products is only useful in an emergency if it is specific enough to act on quickly, under pressure, without the patient available to clarify. Vague wording such as 'I do not want a transfusion' leaves clinicians guessing whether that extends to plasma-derived medicines, cell salvage, or emergency situations where the alternative is death. A properly specific advance refusal names the exact products declined, records anything the patient is willing to accept (many patients accept cell salvage or certain plasma fractions while declining whole blood, red cells, platelets or plasma), and states clearly whether the refusal is intended to hold even in a life-threatening emergency.",
-        "This section should be dated, signed, and — where your policy requires it — witnessed, since it may need to be relied upon at a point when the patient cannot be asked to confirm it again. Review and re-date it periodically, and immediately if the patient's circumstances or wishes change, since an outdated refusal can cause real harm if acted on without question.",
+        "An advance refusal of blood products is only useful in an emergency if it is specific. It must be clear enough to act on quickly under pressure. Vague wording such as 'I do not want a transfusion' leaves clinicians guessing about specifics.",
+        "A properly specific refusal names the exact products declined. It records anything the patient is willing to accept. Many patients accept cell salvage or certain plasma fractions while declining whole blood or platelets. It should state if the refusal holds in life-threatening emergencies.",
+        "This section should be dated, signed, and witnessed if required. It may be relied upon when the patient cannot be asked to confirm. Review it periodically. Update it immediately if circumstances change, much like a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) for routine care.",
       ],
     },
     {
       h2: "Emergencies and consent obtained under time pressure",
       body: [
-        "Where a transfusion is needed urgently and a full consent conversation is not possible beforehand, clinical teams generally proceed on the basis of the patient's best interests, informed by any advance refusal already on record. This is exactly why an advance refusal needs to be lodged and easily findable in a patient's records before an emergency arises, rather than something discussed for the first time as an emergency unfolds.",
+        "Where a transfusion is needed urgently, a full conversation may not be possible. Clinical teams generally proceed based on the patient\'s best interests. This is informed by any advance refusal already on record in their [medical records](/medical-consent-forms/).",
+        "This is exactly why an advance refusal needs to be easily findable. It should be lodged before an emergency arises. Discussing these preferences for the first time during an emergency is far from ideal. Proper documentation prevents confusion when every second counts.",
       ],
     },
     {
       h2: "Capacity and who can refuse on a patient's behalf",
       body: [
-        "An advance refusal is only valid if made by a patient with capacity to make that decision at the time it was recorded. Where a patient later loses capacity — for example, becomes unconscious in surgery — a properly made prior refusal generally still applies. Refusal by a parent on behalf of a child is treated differently and more cautiously by clinical teams and, in some cases, may be subject to legal review if it conflicts with the child's best interests; this form is not designed for that situation and specialist guidance should be sought.",
+        "An advance refusal is only valid if made by a patient with capacity. This refers to their ability to make that decision at the time it was recorded. If a patient later loses capacity, a properly made prior refusal still applies.",
+        "Refusal by a parent on behalf of a child is treated differently. Clinical teams and courts may review these decisions if they conflict with the child\'s best interests. This form is not for that situation. Seek specialist guidance for paediatric cases involving [X-ray consent](/medical-consent-forms/x-ray-consent-form/) or other treatments.",
       ],
     },
   ],
   faqs: [
     {
       q: "Can I refuse a blood transfusion but still accept cell salvage?",
-      a: "Yes. Cell salvage returns your own blood rather than donor blood, and many patients who decline donor transfusion are willing to accept it. Record this as a separate decision on the form rather than assuming a refusal of donor blood also covers cell salvage.",
+      a: "Yes. Cell salvage returns your own blood rather than donor blood. Record this as a separate decision on the form rather than assuming a refusal of donor blood also covers cell salvage.",
     },
     {
       q: "Is an advance refusal of blood legally binding in an emergency?",
-      a: "A clear, specific advance refusal made by a patient with capacity is generally respected by clinical teams, including in emergencies, provided it is available and unambiguous. This is why specificity, dating, and keeping the document accessible in the patient's records all matter so much.",
+      a: "A clear, specific advance refusal made by a patient with capacity is generally respected by clinical teams, provided it is available and unambiguous. Specificity and dating are critical.",
     },
     {
       q: "What blood products do Jehovah's Witness patients typically decline?",
-      a: "Most decline whole blood, red cells, white cells, platelets and plasma, but individual practice varies on fractions such as albumin, clotting factors and cell salvage, some of which are accepted by many Jehovah's Witness patients. The form should always record the individual's specific choices rather than assuming a single standard position.",
+      a: "Most decline whole blood and major components, but individual practice varies on fractions. The form should always record the individual\'s specific choices rather than assuming a standard position.",
     },
     {
       q: "Does this form apply to children needing a transfusion?",
-      a: "Not directly. Refusal of blood products on behalf of a child raises separate legal and clinical considerations, and decisions may be subject to review where a refusal conflicts with a child's best interests. Specialist paediatric and legal guidance should be sought rather than relying on a standard adult consent or refusal form.",
+      a: "Not directly. Refusal of blood products on behalf of a child raises separate legal and clinical considerations. Specialist paediatric and legal guidance should be sought for [informed consent](/medical-consent-forms/) in these cases.",
     },
     {
       q: "How often should an advance refusal be reviewed?",
-      a: "Periodically, and immediately whenever a patient's views, health situation or upcoming treatment changes. An old, unreviewed refusal risks being acted on in circumstances the patient never actually considered when they signed it.",
+      a: "Periodically, and immediately whenever a patient\'s views or health situation changes. An old, unreviewed refusal risks being acted on in circumstances the patient never actually considered when they signed.",
     },
     {
       q: "What happens if there isn't time to complete this form before an emergency transfusion?",
-      a: "Clinical teams will generally act in the patient's best interests, taking into account any advance refusal already documented in their records. This is exactly why the refusal section is designed to be completed and filed well before an emergency, not during one.",
+      a: "Clinical teams will generally act in the patient\'s best interests, taking into account any advance refusal documented. Filing the refusal well before an emergency is the best way to ensure wishes are honoured.",
     },
   ],
 };

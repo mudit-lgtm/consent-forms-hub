@@ -51,78 +51,85 @@ export const content: PageContent = {
     "Free consent form template for semi-structured and in-depth qualitative interviews, covering emergent questions, member checking, long quotations and iterative consent.",
   lede: [
     "Qualitative interviews are rarely scripted, and the consent process has to reflect that. A semi-structured or in-depth interview can wander into territory neither you nor the participant anticipated when the form was signed, so the form needs to prepare people for that, not pretend the conversation will follow a fixed list of questions.",
-    "This template is built for that reality: it explains the emergent nature of the interview up front, includes an explicit member-checking option, and asks separately about long-quotation use, since qualitative work often relies on extended passages rather than short soundbites.",
+    "This template is built for academic and professional research. It explains the emergent nature of the interview, includes member-checking, and asks about long-quotation use. You can also review our [interview consent form for research](/interview-consent-form-for-research/) for additional context.",
   ],
   templates: [template],
   sections: [
     {
       h2: "Consent for a conversation that cannot be fully scripted",
       body: [
-        "A structured questionnaire can be shown to a participant in full before they agree to it. A semi-structured or in-depth interview cannot, by design — the questions develop from what the participant says. The consent form has to be honest about this rather than listing exact questions it cannot guarantee will be asked in that order or asked at all.",
-        "The way round this is to describe the topic areas rather than the questions, state clearly that the conversation may go into related territory, and give the participant a standing right to decline to follow any particular thread. That combination gives genuine informed consent without pretending the interview is more predictable than it is.",
+        "A structured questionnaire can be shown to a participant in full. A semi-structured interview cannot, by design. The questions develop from what the participant says.",
+        "The [interview consent form](/interview-consent-form/) must be honest about this. Instead of listing exact questions, describe the broad topic areas. State clearly that the conversation may go into related territory.",
+        "Give the participant a standing right to decline any thread. This provides genuine informed consent without pretending the interview is more predictable than it really is.",
       ],
     },
     {
       h2: "Iterative consent through the interview",
       body: [
-        "Because qualitative interviews can surface sensitive material unexpectedly, it helps to treat consent as something checked in, not just signed once at the start. Build in a habit of asking, before moving into a new or more personal area, whether the participant is comfortable continuing — and make clear on the form itself that the recorder can be paused or stopped on request at any time, no explanation required.",
+        "Qualitative interviews often surface sensitive material unexpectedly. It helps to treat consent as something checked in, not just signed once. This is common in [focus group interview consent form](/focus-group-interview-consent-form/) scenarios where dynamics change.",
+        "Build a habit of asking before moving into a new or more personal area. Make clear on the form that the recorder can be paused or stopped at any time, with no explanation required.",
       ],
     },
     {
       h2: "Member checking: showing the transcript back",
       body: [
-        "Many qualitative methodologies use member checking — sending the participant their transcript, or a summary of how it will be used, before analysis or publication — as a way of confirming the account is accurate and the participant is still comfortable with it. This should be an explicit, separate agreement on the form, since it commits you to extra work and the participant to a further interaction, not something assumed by default.",
+        "Many qualitative methodologies use member checking. This involves sending the participant their transcript before analysis. It confirms the account is accurate and the participant is still comfortable.",
+        "This should be an explicit agreement on the form. It commits the researcher to extra work and the participant to a further interaction. Ensure this is noted on your [recording interview consent form](/recording-interview-consent-form/) as well.",
       ],
       list: [
         "State whether you will send the full transcript or a written summary",
         "Give a realistic timeframe for the participant to respond",
         "Be clear about what happens if they do not respond within that window",
-        "Distinguish factual correction from the participant asking you to change your interpretation",
+        "Distinguish factual correction from requesting interpretation changes",
       ],
     },
     {
       h2: "Rich, identifiable detail versus anonymity",
       body: [
-        "Qualitative interviews often produce detailed, textured accounts that are hard to anonymise without losing what makes them valuable. A participant's specific job history, family situation or life event may be central to their account and also be what identifies them to people who know them. Be upfront on the form that some identifying details may need to be lightly altered to protect anonymity, and equally upfront that you will not change the substance of what they said.",
+        "Qualitative accounts are often hard to anonymise. A participant\'s specific job history or life events may be central to their account. This could identify them to those who know them.",
+        "Be upfront on the form. Explain that identifying details may need to be lightly altered. Ensure they understand that you will not change the substance of what they said.",
+        "If you are collecting data for travel research, you might cross-reference [travel consent forms](/travel-consent-forms/) for how personal data is handled in other sectors.",
       ],
     },
     {
       h2: "Quoting long passages, not just extracts",
       body: [
-        "Journalism and short-form interviews typically use brief quotes. Qualitative research frequently reproduces long, verbatim passages to preserve a participant's voice and reasoning. Consent for a two-sentence quote is a different decision from consent for half a page of continuous transcript, so treat it as a separate tick box rather than folding it into a general 'quotes may be used' statement.",
+        "Journalism typically uses brief quotes. Qualitative research frequently reproduces long, verbatim passages. This preserves a participant\'s voice and reasoning.",
+        "Consent for a two-sentence quote is a different decision from consent for half a page of transcript. Treat it as a separate tick box rather than folding it into a general statement.",
       ],
     },
     {
-      h2: "Using quotes in teaching and presentations, not only publications",
+      h2: "Using quotes in teaching and presentations",
       body: [
-        "Qualitative material is commonly reused beyond the original journal article — in teaching seminars, conference talks, or methods training. If you expect to do this, say so on the form rather than assuming that consent to 'publication' covers it.",
+        "Qualitative material is commonly reused beyond the original article. This includes teaching seminars, conference talks, or methods training.",
+        "If you expect to do this, say so on the form. Do not assume that consent to \'publication\' covers all educational uses.",
       ],
     },
   ],
   faqs: [
     {
       q: "How can I get informed consent if I do not know the exact questions in advance?",
-      a: "Describe the broad topic areas rather than exact questions, and be explicit on the form that the conversation may develop into related areas. Combine this with a standing right for the participant to decline any question or line of discussion, and check in periodically during longer interviews.",
+      a: "Describe the broad topic areas and be explicit that the conversation may develop. Combine this with a standing right for the participant to decline any question.",
     },
     {
       q: "What is member checking and is it required?",
-      a: "Member checking means showing a participant their transcript or a summary before you use it, so they can confirm it reflects what they meant. It is not universally required but is common practice in qualitative research and should be offered explicitly, with a clear yes or no answer recorded on the consent form.",
+      a: "Member checking means showing a participant their transcript before use. It is common practice in research and should be offered explicitly on the consent form.",
     },
     {
       q: "Can I alter details to protect anonymity without asking again?",
-      a: "Minor changes to non-substantive identifying details, agreed to in advance on the consent form, are usually fine. Anything that changes the meaning or substance of what someone said needs their agreement, ideally through member checking rather than a unilateral edit.",
+      a: "Minor changes to non-substantive details agreed to in advance are fine. Anything that changes the substance needs their agreement through member checking.",
     },
     {
       q: "Do I need separate consent for short quotes and long quotes?",
-      a: "It is good practice to ask separately, since agreeing to a brief anonymised quote is a smaller commitment than agreeing to a lengthy verbatim passage that reveals more about how someone speaks and thinks. This form includes both as distinct tick boxes.",
+      a: "Yes. Agreeing to a brief anonymised quote is a smaller commitment than agreeing to a lengthy verbatim passage that reveals more about a person\'s speech.",
     },
     {
       q: "What if the participant discloses something sensitive that was not planned for?",
-      a: "Pause and check whether they want that part included at all, off the record, or covered by extra anonymisation, rather than treating it as automatically covered by the general consent already given. Note the decision in your own records alongside the transcript.",
+      a: "Pause and check whether they want that part included. It could be off the record or covered by extra anonymisation, rather than treating it as automatically covered.",
     },
     {
       q: "Can I reuse the interview material in a later publication?",
-      a: "Only if the original consent form's description of uses reasonably covers it. Qualitative material is often reused for secondary analysis, and if that is a realistic possibility, mention it explicitly on the original form rather than seeking retrospective agreement later.",
+      a: "Only if the original consent form\'s description of uses covers it. If secondary analysis is a possibility, mention it explicitly on the original form.",
     },
   ],
 };

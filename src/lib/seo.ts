@@ -30,6 +30,7 @@ export function buildHead({
   faqs,
   breadcrumbs,
   type = "website",
+  hreflang = false,
 }: HeadOptions) {
   const url = canonical(path);
 

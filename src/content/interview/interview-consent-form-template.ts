@@ -57,22 +57,24 @@ export const content: PageContent = {
   path: "/interview-consent-form-template/",
   crumb: "Template",
   siloId: "interview",
-  h1: "Interview Consent Form Template: Blank, Editable and Ready to Adapt",
-  metaTitle: "Interview Consent Form Template (Editable) | ConsentForms.xyz",
+  h1: "Consent Form Template for Research: Blank, Editable Interview Form",
+  metaTitle: "Consent Form Template for Research (Editable) | ConsentForms.xyz",
   metaDescription:
     "Download a blank, adaptable interview consent form template in PDF and Word, with guidance on what to customise, what to delete, and how to version it across a team.",
+  primaryKeyword: "consent form template for research",
+  imageAlt: "Blank consent form template for research ready to customise before an interview",
   lede: [
-    "This is a master template, not a finished form. It is deliberately built with more clauses than most interviews need, so that you can delete rows rather than write new ones from scratch. Treat it as a starting document you will edit once per project, not a form you fill in as it stands.",
+    "This consent form template for research is a master document, not a finished form. It has more clauses than most interviews need, so you delete rows rather than writing new ones from scratch, keeping the process quick.",
     "Below the download you will find guidance on which sections to keep, which to cut, how to format the same template differently for print and for digital sign-off, and how to manage versions once more than one person on your team is using it.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Why start from a template rather than a blank page",
+      h2: "Why a research consent form template beats a blank page",
       body: [
         "Every defensible [interview consent form](/interview-consent-form/) contains the same handful of elements. You must define who is asking and what recording will happen. You also need to explain what happens to the material and how someone withdraws.",
         "Writing that from scratch each time invites you to forget one of them. Usually, this is the withdrawal deadline or the storage period. Using a template ensures all elements are present and grouped under clear headings.",
-        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing. Like [medical consent forms](/medical-consent-forms/), these documents require precision and standard clauses to be effective.",
+        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing, and it works just as well as a starting point for a general [research consent form](/interview-consent-form-for-research/) or a [participant consent form](/participant-interview-consent-form/).",
       ],
     },
     {
@@ -89,7 +91,7 @@ export const content: PageContent = {
       h2: "What you can safely delete",
       body: [
         "Most interviews do not need every clause in the master template. Deleting rows that do not apply makes the form shorter. It also removes any ambiguity about permissions you never intended to ask for.",
-        "If you find this template too long, you might prefer a [simple interview consent form](/simple-interview-consent-form/) for low-risk projects. Trimming the master is usually the safest approach for most users.",
+        "If you find this template too long, you might prefer a [simple interview consent form](/simple-interview-consent-form/) for low-risk projects, or the shorter [interviewee consent form](/participant-interview-consent-form/) wording. Trimming the master is usually the safest approach for most users.",
       ],
       list: [
         "Video recording permission, if you are only ever recording audio",

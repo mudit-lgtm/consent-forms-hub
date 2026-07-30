@@ -71,8 +71,8 @@ export const content: PageContent = {
     },
     {
       h2: "The two-stage consent process",
-      body: 
-        "Most surgical pathways use two distinct consent conversations. The [consent template reflects both stages rather than treating consent as a single event.",
+      body: [
+        "Most surgical pathways use two distinct consent conversations. The [consent template](/medical-consent-forms/) reflects both stages rather than treating consent as a single event.",
       ],
       list: [
         "Consent for planning — taken in clinic well before the day of surgery to allow for reflection",
@@ -84,9 +84,9 @@ export const content: PageContent = {
     },
     {
       h2: "Anaesthesia is a separate consent decision",
-      body: 
+      body: [
         "Consent to surgery is not automatically consent to anaesthesia. The anaesthetist must explain the technique and risks separately. This discussion covers general, regional, or significant sedation options.",
-        "For local anaesthesia, the surgical team may handle the discussion. It should still be recorded as its own line on the form. This maintains the standard of [medical consent forms documentation for complex procedures.",
+        "For local anaesthesia, the surgical team may handle the discussion. It should still be recorded as its own line on the form. This maintains the standard of [medical consent forms](/medical-consent-forms/) documentation for complex procedures.",
       ],
     },
     {
@@ -99,9 +99,9 @@ export const content: PageContent = {
     },
     {
       h2: "Naming who will actually perform the surgery",
-      body: 
+      body: [
         "Patients are entitled to know who will perform the operation. This is important in teaching hospitals where trainees may be involved. Senior surgeons supervise, but the trainee may perform parts of the procedure.",
-        "If the surgeon differs from the consultant named in clinic, this must be shared. Record this on the form where practical. Transparency is a cornerstone of [informed consent in modern healthcare.",
+        "If the surgeon differs from the consultant named in clinic, this must be shared. Record this on the form where practical. Transparency is a cornerstone of [informed consent](/medical-consent-forms/) in modern healthcare.",
       ],
     },
     {
@@ -112,14 +112,14 @@ export const content: PageContent = {
       ],
     },
   ],
-  faqs: 
+  faqs: [
     {
       q: "Can I withdraw consent after signing the surgical consent form?",
       a: "Yes. Signing is not irreversible. You can withdraw consent until the procedure begins. The surgical team must stop and discuss your concerns immediately.",
     },
     {
       q: "Why confirm consent again on the day of surgery?",
-      a: "The initial form confirms your decision in principle. The day-of-surgery check ensures nothing has changed. It is a vital safety step for the [medical consent forms process.",
+      a: "The initial form confirms your decision in principle. The day-of-surgery check ensures nothing has changed. It is a vital safety step for the [medical consent forms](/medical-consent-forms/) process.",
     },
     {
       q: "What if I am not told who will perform the operation?",
@@ -135,7 +135,7 @@ export const content: PageContent = {
     },
     {
       q: "Do I need a separate form for the anaesthetic?",
-      a: "Not always a separate document, but a separate discussion. Many hospitals combine them into one informed consent form with distinct sections for the surgery and the anaesthetic.",
+      a: "Not always a separate document, but a separate discussion. Many hospitals combine them into one [informed consent](/medical-consent-forms/) form with distinct sections for the surgery and the anaesthetic.",
     },
   ],
 };

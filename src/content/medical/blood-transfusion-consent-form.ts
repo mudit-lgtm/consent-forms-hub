@@ -94,8 +94,8 @@ export const content: PageContent = {
     },
     {
       h2: "Emergencies and consent obtained under time pressure",
-      body: 
-        "Where a transfusion is needed urgently, a full conversation may not be possible. Clinical teams generally proceed based on the patient\'s best interests. This is informed by any advance refusal already on record in their [medical records.",
+      body: [
+        "Where a transfusion is needed urgently, a full conversation may not be possible. Clinical teams generally proceed based on the patient\'s best interests. This is informed by any advance refusal already on record in their [medical records](/medical-consent-forms/).",
         "This is exactly why an advance refusal needs to be easily findable. It should be lodged before an emergency arises. Discussing these preferences for the first time during an emergency is far from ideal. Proper documentation prevents confusion when every second counts.",
       ],
     },
@@ -107,7 +107,7 @@ export const content: PageContent = {
       ],
     },
   ],
-  faqs: 
+  faqs: [
     {
       q: "Can I refuse a blood transfusion but still accept cell salvage?",
       a: "Yes. Cell salvage returns your own blood rather than donor blood. Record this as a separate decision on the form rather than assuming a refusal of donor blood also covers cell salvage.",
@@ -122,7 +122,7 @@ export const content: PageContent = {
     },
     {
       q: "Does this form apply to children needing a transfusion?",
-      a: "Not directly. Refusal of blood products on behalf of a child raises separate legal and clinical considerations. Specialist paediatric and legal guidance should be sought for [informed consent in these cases.",
+      a: "Not directly. Refusal of blood products on behalf of a child raises separate legal and clinical considerations. Specialist paediatric and legal guidance should be sought for [informed consent](/medical-consent-forms/) in these cases.",
     },
     {
       q: "How often should an advance refusal be reviewed?",

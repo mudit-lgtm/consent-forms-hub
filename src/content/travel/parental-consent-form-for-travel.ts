@@ -71,8 +71,8 @@ export const content: PageContent = {
     },
     {
       h2: "Emergency medical authorisation: the core requirement",
-      body: 
-        "The most important section authorises staff to consent to emergency treatment. Without this, trip leaders may face delays at hospitals abroad. Staff may be unwilling to proceed without documented parental authorisation from the [consent template.",
+      body: [
+        "The most important section authorises staff to consent to emergency treatment. Without this, trip leaders may face delays at hospitals abroad. Staff may be unwilling to proceed without documented parental authorisation from the [consent template](/travel-consent-forms/).",
         "This is as critical as a [medical consent form](/medical-consent-forms/) in a clinical setting. It ensures the child receives necessary care when parents cannot be reached. It protects the child by avoiding treatment delays at the hospital.",
         "Authorise emergency treatment clearly on the form. State that reasonable attempts will be made to reach parents first. This respects the parent\'s role while ensuring medical safety during the trip is never compromised.",
       ],
@@ -94,27 +94,27 @@ export const content: PageContent = {
     },
     {
       h2: "Photography and safeguarding policies",
-      body: 
-        "Many schools film group trips for newsletters or promotional use. Capture this permission separately from the core [travel consent for the trip. Some parents may consent to the trip but decline photography.",
+      body: [
+        "Many schools film group trips for newsletters or promotional use. Capture this permission separately from the core [travel consent](/travel-consent-forms/) for the trip. Some parents may consent to the trip but decline photography.",
         "Keep this as its own checkbox on the form. This allows parents to decide on each point individually. The organisation\'s safeguarding policy must still govern how images are used and stored long-term.",
       ],
     },
     {
       h2: "When to use a different travel letter",
-      body: 
-        "This form is not for single-parent or independent travel. If the concern is primarily border crossing or an airline policy, use a dedicated letter. See our [minor travel consent form pages for those scenarios.",
-        "This organised-travel form is for multi-day group responsibilities. It covers the full set of risks an organisation takes on. Use the correct travel consent forms to ensure border officials are satisfied with the paperwork.",
+      body: [
+        "This form is not for single-parent or independent travel. If the concern is primarily border crossing or an airline policy, use a dedicated letter. See our [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) pages for those scenarios.",
+        "This organised-travel form is for multi-day group responsibilities. It covers the full set of risks an organisation takes on. Use the correct [travel consent forms](/travel-consent-forms/) to ensure border officials are satisfied with the paperwork.",
       ],
     },
   ],
-  faqs: 
+  faqs: [
     {
       q: "Does this form replace the need for a passport or visa consent?",
-      a: "No. This form covers the organiser\'s responsibilities during the trip. It doesn\'t replace separate documentation for passports or visas, which you must handle separately with the [relevant authorities.",
+      a: "No. This form covers the organiser\'s responsibilities during the trip. It doesn\'t replace separate documentation for passports or visas, which you must handle separately with the [relevant authorities](/travel-consent-forms/).",
     },
     {
       q: "Can a trip leader really authorise medical treatment?",
-      a: "Yes, when a parent has signed a form giving that authorisation. Leaders still try to contact parents first, but it prevents delays when a parent genuinely cannot be reached for a medical emergency.",
+      a: "Yes, when a parent has signed a form giving that authorisation. Leaders still try to contact parents first, but it prevents delays when a parent genuinely cannot be reached for a [medical emergency](/medical-consent-forms/).",
     },
     {
       q: "What if my child has a condition not listed on the form?",
@@ -126,11 +126,11 @@ export const content: PageContent = {
     },
     {
       q: "Can I decline photography but still let my child go?",
-      a: "Generally yes. Photography consent is usually a separate checkbox on the parental consent form so it can be declined independently of the trip permission.",
+      a: "Generally yes. Photography consent is usually a separate checkbox on the [parental consent form](/travel-consent-forms/parental-consent-form-for-travel/) so it can be declined independently of the trip permission.",
     },
     {
       q: "What happens if only one parent signs this form?",
-      a: "Most organisations only require one signature for group trips. If a court order affects travel, tell the organiser directly. This is simpler than some international travel letters which may require both signatures.",
+      a: "Most organisations only require one signature for group trips. If a court order affects travel, tell the organiser directly. This is simpler than some [international travel letters](/travel-consent-forms/) which may require both signatures.",
     },
   ],
 };

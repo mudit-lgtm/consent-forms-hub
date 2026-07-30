@@ -23,11 +23,11 @@ export const content: PageContent = {
     },
     {
       h2: "The four situations covered in this silo",
-      body: 
-        "Each page addresses a different scenario. Start with the one that matches your trip rather than trying to adapt a generic form. This ensures your [informed consent documentation is accurate and effective.",
+      body: [
+        "Each page addresses a different scenario. Start with the one that matches your trip rather than trying to adapt a generic form. This ensures your [informed consent](/travel-consent-forms/) documentation is accurate and effective.",
       ],
-      list: 
-        "Child Travel Consent — [standard letter of permission",
+      list: [
+        "Child Travel Consent — [standard letter of permission](/travel-consent-forms/child-travel-consent-form/)",
         "Minor Travel Consent — [travelling with one or neither parent](/travel-consent-forms/minor-travel-consent-form/)",
         "Parental Consent for Group Travel — [school trips and sports tours](/travel-consent-forms/parental-consent-form-for-travel/)",
         "Passport Consent — [consent for minor passport applications](/travel-consent-forms/passport-consent-form-for-minor/)",
@@ -38,7 +38,7 @@ export const content: PageContent = {
       body: [
         "Notarisation is not always required but is strongly recommended. Many countries and airlines treat a notarised letter as more credible. A notary confirms the identity of the signer and verifies the signature was voluntary.",
         "This gives border officials more confidence that the letter is genuine. Higher risk profiles usually demand notarisation. This includes solo travel or trips with non-relatives. This is as important as getting [medical consent forms](/medical-consent-forms/) right for treatment abroad.",
-        "Check requirements for the departure, transit, and destination countries. Airlines may also have their own standards. None of these bodies necessarily apply the same rules for travel consent verification.",
+        "Check requirements for the departure, transit, and destination countries. Airlines may also have their own standards. None of these bodies necessarily apply the same rules for [travel consent](/travel-consent-forms/) verification.",
       ],
     },
     {
@@ -57,36 +57,36 @@ export const content: PageContent = {
     },
     {
       h2: "Custody arrangements and travel consent",
-      body: 
+      body: [
         "For separated parents, travel consent sits alongside existing custody orders. It does not replace parenting agreements that govern travel. Some orders explicitly require the other parent\'s written consent for any international trip.",
-        "A [child travel consent form should be consistent with these orders. If there is a dispute, a consent letter cannot substitute for a legal resolution. Border officials cannot adjudicate custody disagreements at the point of travel.",
+        "A [child travel consent form](/travel-consent-forms/child-travel-consent-form/) should be consistent with these orders. If there is a dispute, a consent letter cannot substitute for a legal resolution. Border officials cannot adjudicate custody disagreements at the point of travel.",
       ],
     },
   ],
-  faqs: 
+  faqs: [
     {
       q: "Is a travel consent letter legally required to fly with a child?",
-      a: "There is no universal law, but many authorities request one for children travelling with only one parent or non-parents. It is strongly recommended for most [international travel to avoid delays.",
+      a: "There is no universal law, but many authorities request one for children travelling with only one parent or non-parents. It is strongly recommended for most [international travel](/travel-consent-forms/) to avoid delays.",
     },
     {
       q: "Which of the four travel consent pages should I use?",
-      a: "Use Child Travel Consent for standard letters; Minor Travel Consent for single parent trips; Parental Consent for school trips; and Passport Consent for passport applications.",
+      a: "Use [Child Travel Consent](/travel-consent-forms/child-travel-consent-form/) for standard letters; [Minor Travel Consent](/travel-consent-forms/minor-travel-consent-form/) for single parent trips; [Parental Consent](/travel-consent-forms/parental-consent-form-for-travel/) for school trips; and [Passport Consent](/travel-consent-forms/passport-consent-form-for-minor/) for passport applications.",
     },
     {
       q: "Does the consent letter need to be notarised?",
-      a: "Not always, but it is recommended for international travel and unaccompanied minors. Check the specific travel consent forms rules for your destination and airline before you depart.",
+      a: "Not always, but it is recommended for international travel and unaccompanied minors. Check the specific [travel consent forms](/travel-consent-forms/child-travel-consent-form/) rules for your destination and airline before you depart.",
     },
     {
       q: "Can one parent refuse to give consent for a trip?",
-      a: "Yes. Both parents with legal responsibility generally need to agree to international travel. Disputes should be resolved through discussion or the family court.",
+      a: "Yes. Both parents with legal responsibility generally need to agree to international travel. Disputes should be resolved through discussion or the [family court](/travel-consent-forms/).",
     },
     {
       q: "Do older teenagers travelling alone still need a consent letter?",
-      a: "Often yes. Thresholds vary by airline and country. Some destinations expect written parental consent for anyone under 18. Check your airline\'s unaccompanied minor policy.",
+      a: "Often yes. Thresholds vary by airline and country. Some destinations expect written parental consent for anyone under 18. Check your airline\'s [unaccompanied minor](/travel-consent-forms/) policy.",
     },
     {
       q: "How long before travel should the consent letter be signed?",
-      a: "Sign it as close to the travel date as possible. It should state the specific dates of the trip. Reissue the travel consent if your itinerary changes significantly.",
+      a: "Sign it as close to the travel date as possible. It should state the specific dates of the trip. Reissue the [travel consent](/travel-consent-forms/) if your itinerary changes significantly.",
     },
   ],
 };

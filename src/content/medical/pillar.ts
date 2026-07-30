@@ -127,17 +127,17 @@ export const content: PageContent = {
       body: [
         "The general template covers routine examination and treatment. Each specialised page below adjusts the wording for a particular context. Start from the closest match rather than heavily rewriting the general form.",
       ],
-      list: 
+      list: [
         "General Medical Consent — routine examination and everyday clinical contact",
         "Surgery Consent Form — operative procedures and anaesthesia disclosure",
-        "Dental Treatment — [extractions and fillings",
-        "Vaccine Consent — immunisation and dose recording",
+        "Dental Treatment — [extractions and fillings](/medical-consent-forms/dental-treatment-consent-form/)",
+        "Vaccine Consent — [immunisation and dose recording](/medical-consent-forms/vaccine-consent-form/)",
         "Blood Transfusion — [blood products and refusal](/medical-consent-forms/blood-transfusion-consent-form/)",
         "X-Ray Consent — [radiographic imaging and pregnancy checks](/medical-consent-forms/x-ray-consent-form/)",
       ],
     },
   ],
-  faqs: 
+  faqs: [
     {
       q: "Is a signed consent form legally required for every medical procedure?",
       a: "No. UK law requires valid consent — informed, voluntary, and given by someone with capacity. A written form is the best way to evidence this as risk and complexity increase.",
@@ -156,7 +156,7 @@ export const content: PageContent = {
     },
     {
       q: "Does consent given before a procedure last forever?",
-      a: "No. Consent relates to specific treatment. If there is a significant delay or the patient\'s condition changes, [informed consent should be confirmed again.",
+      a: "No. Consent relates to specific treatment. If there is a significant delay or the patient\'s condition changes, [informed consent](/medical-consent-forms/general-medical-consent-form/) should be confirmed again.",
     },
     {
       q: "What should happen if a patient cannot read or write?",

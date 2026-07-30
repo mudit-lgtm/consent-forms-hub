@@ -30,6 +30,7 @@ export function headFor(content: PageContent) {
     faqs: content.faqs,
     breadcrumbs: crumbsFor(content),
     type: "article",
+    hreflang: content.hreflang,
   });
 }
 

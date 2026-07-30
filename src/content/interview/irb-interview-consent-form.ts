@@ -44,21 +44,23 @@ export const content: PageContent = {
   path: "/irb-interview-consent-form/",
   crumb: "IRB consent form",
   siloId: "interview",
-  h1: "IRB Interview Consent Form: Template and Compliance Guide",
-  metaTitle: "IRB Interview Consent Form — Free Template | ConsentForms.xyz",
+  h1: "IRB Research Consent Form: Template and Compliance Guide",
+  metaTitle: "IRB Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
     "Free IRB-ready interview consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
+  primaryKeyword: "research consent form",
+  imageAlt: "IRB research consent form with protocol number and review category fields",
   lede: [
-    "An IRB interview consent form has to satisfy a reviewer as well as a participant. That means it needs specific administrative fields — a protocol number, a review category, contact details for the IRB office itself — on top of the plain-English explanation any participant needs to understand what they are agreeing to.",
+    "An IRB research consent form has to satisfy a reviewer as well as a participant. That means it needs specific administrative fields — a protocol number, a review category, contact details for the IRB office itself — on top of the plain-English explanation any participant needs to understand what they are agreeing to.",
     "This template is built around the elements US Institutional Review Boards commonly require under the Common Rule, so you can adapt it to your institution's exact wording rather than starting from a blank page.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Why IRB forms look different from a general consent form",
+      h2: "Why an IRB research consent form differs from a general consent form",
       body: [
         "A general [interview consent form](/interview-consent-form/) only has to satisfy the participant. An IRB form also has to satisfy an administrative reviewer checking the document against a checklist.",
-        "It must survive being read months or years later by an auditor who has no other context. This is why protocol numbers and named contacts matter here. They are less critical for a podcast but vital for research. This level of documentation is similar to [medical consent forms](/medical-consent-forms/) used in clinical trials.",
+        "It must survive being read months or years later by an auditor who has no other context. This is why protocol numbers and named contacts matter here. A [consent form for research](/dissertation-interview-consent-form/) needs this rigour more than a podcast does, similar to [medical consent forms](/medical-consent-forms/) used in clinical trials.",
       ],
     },
     {

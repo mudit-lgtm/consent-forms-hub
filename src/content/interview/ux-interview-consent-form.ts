@@ -46,18 +46,20 @@ export const content: PageContent = {
   path: "/ux-interview-consent-form/",
   crumb: "UX interview consent",
   siloId: "interview",
-  h1: "UX Interview Consent Form: Templates for Usability and Product Research",
-  metaTitle: "UX Interview Consent Form — Usability Research | ConsentForms.xyz",
+  h1: "User Research Participant Consent Form for UX Interviews",
+  metaTitle: "User Research Participant Consent Form | ConsentForms.xyz",
   metaDescription:
-    "Free consent form for UX and usability interviews, covering screen and voice capture, think-aloud, observers, NDAs, session replay tools and anonymised clips.",
+    "Free user research participant consent form for UX interviews, covering screen/voice capture, think-aloud, observers, NDAs and session replay tools.",
+  primaryKeyword: "user research participant consent form",
+  imageAlt: "User research participant consent form for UX interviews and usability testing",
   lede: [
-    "UX research sessions raise questions a standard interview form does not cover: you are usually recording a screen as well as a voice, other people may be watching live, the product itself might be confidential, and clips of the session often end up in front of people who were never in the room.",
+    "A user research participant consent form for UX interviews raises questions a standard interview form does not cover: you record a screen as well as a voice, other people may watch live, and the product may be confidential.",
     "This guide covers usability research specifically. Use the template to tailor observer lists and clip permissions. This is more specialised than a [standard interview consent form](/interview-consent-form/).",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Screen capture plus voice",
+      h2: "A user research participant consent form must cover screen capture plus voice",
       body: [
         "Usability sessions record both the screen and spoken commentary. Treat these as separate permissions. Someone might be comfortable narrating thoughts but uneasy about recording their screen.",
         "If a webcam is recording the face, give it a separate tick box. Many studies only need audio. Refer to the [recording interview consent form](/recording-interview-consent-form/) for general file handling guidelines.",

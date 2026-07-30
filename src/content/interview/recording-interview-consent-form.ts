@@ -42,18 +42,20 @@ export const content: PageContent = {
   path: "/recording-interview-consent-form/",
   crumb: "Recording consent",
   siloId: "interview",
-  h1: "Recording Interview Consent Form: Template and Guide",
-  metaTitle: "Recording Interview Consent Form — Free Template | ConsentForms.xyz",
+  h1: "Recording Consent Form for Interviews: Template and Guide",
+  metaTitle: "Recording Consent Form for Interviews | ConsentForms.xyz",
   metaDescription:
-    "Free consent form for recording an interview, covering capture, storage, encryption, access, retention, deletion and transcription. Download PDF or Word.",
+    "Free recording consent form for interviews covering capture, storage, encryption, access, retention and deletion. Download PDF or Word.",
+  primaryKeyword: "recording consent form for interviews",
+  imageAlt: "Recording consent form for interviews covering capture, storage and deletion",
   lede: [
-    "This page deals only with the recording itself: the moment you press capture, the file that results, and everything that happens to that file until it is deleted. It does not cover interview technique or question design — only the mechanics of consent to record and what you owe the participant once the recording exists.",
+    "A recording consent form for interviews deals only with the recording itself: the moment you press capture, the file that results, and what happens to it until deletion. It does not cover interview technique or question design.",
     "Download the template below to manage your digital media. Use the sections underneath to fill in storage and retention details. This is essential for a proper [interview consent form](/interview-consent-form/) process.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Consent to capture is a separate decision",
+      h2: "A recording consent form for interviews starts with a separate decision to capture",
       body: [
         "Someone can agree to talk to you and still decline to be recorded. Treat \'will you speak with me\' and \'may I record this\' as two different questions asked in order.",
         "If the answer to the second is no, you can still take handwritten notes. However, you should confirm that is acceptable. This is a [simple interview consent form](/simple-interview-consent-form/) approach that works for low-risk chats.",

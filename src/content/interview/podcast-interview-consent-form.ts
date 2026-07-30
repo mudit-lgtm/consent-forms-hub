@@ -50,9 +50,11 @@ export const content: PageContent = {
   crumb: "Podcast interview consent forms",
   siloId: "interview",
   h1: "Podcast Interview Consent Form: Free Template and Guide",
-  metaTitle: "Podcast Interview Consent Form — Free Template | ConsentForms.xyz",
+  metaTitle: "Podcast Interview Consent Form | ConsentForms.xyz",
   metaDescription:
-    "Free podcast guest consent form covering episode release, Spotify and Apple distribution, back catalogue availability, editing, sponsorship, transcripts and promo clips.",
+    "Free podcast interview consent form covering episode release, Spotify/Apple distribution, back catalogue availability, editing and sponsorship.",
+  primaryKeyword: "podcast interview consent form",
+  imageAlt: "Podcast interview consent form covering episode release and distribution rights",
   lede: [
     "A podcast interview consent form is a release: it confirms that a guest agrees to have their recorded conversation published as an episode, distributed across podcast platforms, and potentially kept available indefinitely once it is live. It matters more for podcasts than for many other interview formats because episodes are rarely taken down once released and often earn money through sponsorship.",
     "This guide focuses on what is specific to digital audio production. This includes release and distribution rights, back catalogue permanence, editing, monetisation, and transcripts. While you can find a [standard interview consent form](/interview-consent-form/) for general needs, this page assumes identification and public release.",
@@ -60,7 +62,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Why podcasts need a release, not just recording consent",
+      h2: "Why a podcast interview consent form is a release, not just recording consent",
       body: [
         "Agreeing to be recorded and agreeing to have the recording published are two different permissions. A podcast interview consent form should separate these permissions clearly to avoid confusion.",
         "A guest might be comfortable talking into a microphone but assume they will get a chance to hear the episode before it goes out. Stating terms in writing removes that ambiguity.",

@@ -52,9 +52,11 @@ export const content: PageContent = {
   crumb: "Journalism interview consent forms",
   siloId: "interview",
   h1: "Journalism Interview Consent Form: Free Template and Guide",
-  metaTitle: "Journalism Interview Consent Form — Free Template | ConsentForms.xyz",
+  metaTitle: "Journalism Interview Consent Form | ConsentForms.xyz",
   metaDescription:
-    "Free journalism interview consent form covering on-the-record, background and off-the-record terms, attribution, quote approval, source protection and corrections.",
+    "Free journalism interview consent form covering on-the-record, background and off-the-record terms, attribution, quote approval and corrections.",
+  primaryKeyword: "journalism interview consent form",
+  imageAlt: "Journalism interview consent form covering on-the-record and off-the-record terms",
   lede: [
     "A journalism interview consent form is not primarily about permission to record — it is about which words can be published, how they can be attributed, and what happens if the interviewee later disputes a quote. Newsrooms rarely use a form at all for routine reporting, but for sensitive stories, freelance arrangements or first-time interviewees, a short written record of the agreed terms avoids the most common disputes in press coverage.",
     "This page covers the terms specific to publication rights: the different bases a conversation can be conducted on, attribution wording, the absence of copy approval, embargoes, source protection and corrections. It does not cover recording consent generally or broadcast production matters — see the general interview consent form and the media consent form for those.",
@@ -62,7 +64,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "On the record, background, off the record and deep background",
+      h2: "On the record, background and off the record in a journalism interview consent form",
       body: [
         "These four terms are used loosely in everyday speech but mean specific things in journalism. Confusion between them is the single biggest source of complaints after publication. Always agree the basis before the conversation starts.",
         "A standard [interview consent form](/interview-consent-form/) might focus on recording, but in journalism, the status of information is paramount. If you are also producing audio, you might need a [podcast interview consent form](/podcast-interview-consent-form/) to cover distribution rights effectively.",

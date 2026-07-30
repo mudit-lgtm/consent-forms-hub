@@ -41,22 +41,24 @@ export const content: PageContent = {
   path: "/participant-interview-consent-form/",
   crumb: "For participants",
   siloId: "interview",
-  h1: "Interview Consent Form for Participants: A Plain-English Guide",
-  metaTitle: "Interview Consent Form for Participants | ConsentForms.xyz",
+  h1: "Participant Consent Form: A Plain-English Guide for Interviewees",
+  metaTitle: "Participant Consent Form for Interviews | ConsentForms.xyz",
   metaDescription:
     "A plain-English consent form and guide written for the person being interviewed — what you're agreeing to, what happens to your answers, and how to withdraw.",
+  primaryKeyword: "participant consent form",
+  imageAlt: "Participant consent form written in plain language for the person being interviewed",
   lede: [
-    "If someone has asked you to sign an interview consent form, this page is written for you rather than for the researcher or interviewer. It explains, in plain terms, what the form is actually asking you to agree to and what your rights are once you sign it.",
+    "If someone has asked you to sign a participant consent form, this page is written for you rather than for the researcher or interviewer. It explains, in plain terms, what the form is actually asking you to agree to and what your rights are once you sign it.",
     "You can download a plain-language template below to bring to your interview, and read through the sections underneath to understand what each part of a form like this means before you put your name on one.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "What you are actually being asked to agree to",
+      h2: "What a participant consent form is actually asking you to agree to",
       body: [
         "A consent form is not a legal trap. It is not asking you to sign away control of your life story. It is a record that someone explained the [interview consent form](/interview-consent-form/) to you clearly.",
         "You are signing to show you made a real decision freely. If anything on the form is unclear, ask questions. Do not sign anyway and hope for the best. This is just like a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) where clarity is key.",
-        "You are usually agreeing to being recorded and having your words used in a particular way. You also agree to how you are identified. These should be spelled out separately, not bundled into one vague sentence.",
+        "You are usually agreeing to being recorded and having your words used in a particular way, similar to what a [research consent form](/interview-consent-form-for-research/) or [interviewee consent form](/interview-consent-form-sample/) requests. These should be spelled out separately, not bundled into one vague sentence.",
       ],
     },
     {

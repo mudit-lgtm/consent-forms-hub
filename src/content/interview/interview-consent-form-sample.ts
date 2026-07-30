@@ -10,7 +10,7 @@ const template: ConsentTemplate = {
     { t: "p", text: "Project: Independent Café Ownership in Post-Pandemic High Streets, University research project" },
     { t: "p", text: "Interviewer: Priya Anand, Department of Geography, Fenwick University" },
     { t: "p", text: "Contact: p.anand@fenwick-university.ac.uk / 01632 960 555" },
-    { t: "p", text: "Date and location: 14 March, at the participant's café premises" },
+    { t: "p", text: "Date and location: 14 March, at the participant\'s café premises" },
 
     { t: "h", text: "Purpose of the interview" },
     {
@@ -59,82 +59,83 @@ export const content: PageContent = {
     {
       h2: "The scenario behind this sample",
       body: [
-        "Priya is a postgraduate researcher interviewing small business owners for a journal article and a shorter public report. The interview is low risk but not trivial — Marcus is talking about his finances and decisions during a difficult period, and he wants some control over how he is quoted. This is a common, realistic middle ground: not anonymous academic data collection, not a high-profile media interview, but somewhere in between.",
+        "Priya is a researcher interviewing business owners for a journal article. The interview is low risk but Marcus is talking about his finances. He wants control over how he is quoted.",
+        "This is a common middle ground. It is not anonymous academic data collection, nor is it a high-profile media interview. For a general overview of this process, see our [interview consent form](/interview-consent-form/) guide.",
       ],
     },
     {
       h2: "Why the purpose line is written that way",
       body: [
-        "Notice the purpose field names both outputs — the journal article and the public summary report — rather than just 'academic research'. If Priya later wants to use the interview in a conference talk that was not mentioned on the form, she has gone beyond what Marcus agreed to. Naming every intended output at the time of consent avoids that problem and gives Marcus a real basis for deciding whether to take part.",
+        "Notice the purpose field names both outputs: the article and the report. If Priya uses the interview in a conference talk not mentioned, she has gone beyond the agreement.",
+        "Naming every output at the time of consent avoids problems. It gives Marcus a real basis for deciding whether to take part. If you are drafting your own, check [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
       ],
     },
     {
-      h2: "Why attribution is 'first name and business only', not full name",
+      h2: "Why attribution and withdrawal deadlines matter",
       body: [
-        "Marcus agreed to be identified by his first name and the name of his café, not his full legal name. This is a middle option between full anonymity and full attribution, and it is common in local business research: readers can picture a real place without the piece reading like an anonymous composite. Priya wrote the exact wording of what was agreed directly into the tick box rather than leaving 'attribution' vague, which is why the box text names the specific limit.",
+        "Marcus agreed to be identified by his first name and his business. This is a middle option between anonymity and full attribution. It is common in local research to make the piece feel real.",
+        "The form gives a specific withdrawal date. A vague 'any time' would be dishonest because removing a quote after typesetting is not realistic. This specificity is as important as it is in [medical consent forms](/medical-consent-forms/).",
+        "Providing a clear date tied to a production milestone is honest. It ensures the participant knows exactly how long they have to change their mind before the work is published.",
       ],
     },
     {
-      h2: "Why the withdrawal deadline is a specific date",
+      h2: "Storage and access considerations",
       body: [
-        "The form says Marcus can withdraw up to 30 April, the point at which the article moves into production. A vague 'you can withdraw at any time' would have been dishonest, since removing a quote after a journal has typeset the piece is not realistic. Giving a specific date, tied to a real production milestone, is both more honest and more useful to Marcus, who now knows exactly how long he has to change his mind.",
+        "Access is limited to two named people. This makes the commitment checkable. If a participant asks who has heard their recording, a vague team reference is much harder to answer honestly.",
+        "Retention is tied to university policy rather than a guess. This is similar to how a [simple interview consent form](/simple-interview-consent-form/) might handle basic data. The destruction method is also explicitly stated for clarity.",
       ],
-    },
-    {
-      h2: "Field-by-field notes on the storage and access section",
       list: [
-        "Access is limited to two named people — Priya and her supervisor — not a vague 'the research team', so Marcus knows exactly who can hear the recording",
-        "Retention is tied to a university policy figure (five years) rather than an unsupported guess",
-        "Destruction gives both a method (secure deletion from encrypted storage) and a date, so the commitment is checkable rather than aspirational",
+        "Access is limited to two named people — Priya and her supervisor",
+        "Retention is tied to a university policy figure (five years)",
+        "Destruction gives both a method and a date",
       ],
     },
     {
-      h2: "Common mistakes when filling in a form like this",
+      h2: "Common mistakes when filling in a form",
+      body: [
+        "Writing 'confidential' without saying what that means is a frequent error. Ticking the recording box but forgetting the transcription box also causes confusion. These small details can lead to large disputes.",
+        "Leaving the purpose field generic is a major cause of scope disputes. Always update contact details for the new project. If you are capturing video, ensure you use a [video interview consent form](/video-interview-consent-form/) instead.",
+      ],
       list: [
-        "Writing 'confidential' without saying what that means in practice — confidential to whom, and for how long",
-        "Ticking the audio recording box but forgetting to also tick or address the transcription box, leaving it unclear whether written notes are permitted",
-        "Leaving the purpose field generic ('research purposes') instead of naming the actual outputs, which is the single biggest cause of scope disputes later",
-        "Filling in the interviewer's contact details from an old project instead of updating them for the new one",
-        "Forgetting to date both signature lines, which matters if the interview and the signing happen on different days",
+        "Writing 'confidential' without practical definitions",
+        "Forgetting to address transcription separately from recording",
+        "Leaving the purpose field generic ('research purposes')",
+        "Using old contact details from previous projects",
+        "Forgetting to date both signature lines",
       ],
     },
     {
-      h2: "What Priya did not need to include",
+      h2: "What was not needed in this sample",
       body: [
-        "This is a low-risk interview about a business topic, not a sensitive personal one, so the form does not need a distress protocol, a signposting-to-support clause, or a safeguarding contact. Adding those clauses to every form regardless of relevance makes participants take the risk more seriously than it warrants and lengthens a form that should stay quick to read.",
-      ],
-    },
-    {
-      h2: "Adapting this sample to your own interview",
-      body: [
-        "Use this filled-in example as a check against your own drafts rather than copying the wording directly — your project name, outputs, retention period and attribution choice will all differ. The value of the sample is in seeing how specific, dated and checkable good answers look, not in reusing Marcus and Priya's particular details.",
+        "This is a low-risk interview about a business topic. It does not need a distress protocol or a safeguarding contact. Adding irrelevant clauses makes participants take the risk more seriously than it warrants.",
+        "Use this filled-in example as a check against your own drafts. Your project name and attribution choice will differ. The value is in seeing how specific, dated and checkable good answers look.",
       ],
     },
   ],
   faqs: [
     {
       q: "Is this a real interview or a fictional example?",
-      a: "It is entirely fictional, created to illustrate what a well-completed form looks like in practice. Priya, Marcus and Fenwick University do not exist. Use it as a model for wording and structure, not as a source to cite.",
+      a: "It is entirely fictional, created to illustrate what a well-completed form looks like. Priya, Marcus and Fenwick University do not exist.",
     },
     {
-      q: "Why does the sample name a specific supervisor rather than 'the research team'?",
-      a: "Naming individuals rather than teams makes the access commitment checkable. If a participant later asks who has heard their recording, a vague team reference is much harder to answer honestly than a list of two named people who were told about it at the time of consent.",
+      q: "Why does the sample name a specific supervisor?",
+      a: "Naming individuals makes the access commitment checkable. A vague team reference is harder to answer honestly if a participant asks who heard the recording.",
     },
     {
       q: "Could Marcus have agreed to audio recording but refused transcription?",
-      a: "Yes, and that is exactly why the two permissions are separate tick boxes on the form. Some participants are comfortable being recorded but uneasy about a written transcript existing, often because a transcript is easier to search and quote from than an audio file.",
+      a: "Yes, and that is why the two permissions are separate tick boxes. Some participants are comfortable being recorded but uneasy about a written transcript.",
     },
     {
       q: "What would change if Marcus wanted full anonymity instead?",
-      a: "The attribution box would be reworded to something like 'quotations may be used but must not identify me or my business', and the purpose and outputs sections would need review to make sure no other field — such as the café's location — makes him identifiable by implication.",
+      a: "The attribution box would be reworded. The purpose and outputs sections would need review to make sure no other field makes him identifiable by implication.",
     },
     {
       q: "Why is there no payment or incentive field filled in?",
-      a: "Marcus was not offered one. Leaving the field blank on a real form is ambiguous — it should either be deleted or explicitly marked 'none', which is the convention this sample follows implicitly by omitting the field entirely once it does not apply.",
+      a: "Marcus was not offered one. Leaving the field blank is ambiguous, so it should either be deleted or explicitly marked 'none'.",
     },
     {
-      q: "Can I use this exact filled-in form as evidence of best practice for my ethics committee?",
-      a: "You can use it as an illustration of good field-level practice, but most committees will want to see your own project's names, dates and retention periods rather than a fictional example, so treat this as a teaching aid rather than a template to submit directly.",
+      q: "Can I use this sample for my ethics committee?",
+      a: "You can use it as an illustration of good practice. However, most committees will want to see your own project\'s specific details rather than a fictional example.",
     },
   ],
 };

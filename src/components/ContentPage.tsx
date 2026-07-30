@@ -9,6 +9,7 @@ import { Disclaimer } from "./Disclaimer";
 import { DocPreview } from "./DocPreview";
 import { HowItWorks } from "./HowItWorks";
 import { TableOfContents, type TocItem } from "./TableOfContents";
+import { RichText } from "./RichText";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];
@@ -68,7 +69,7 @@ export function ContentPage({ content }: { content: PageContent }) {
                 {siloById[content.siloId].navLabel}
               </p>
               <h1 className="mt-3 font-display text-4xl leading-[1.08] sm:text-5xl">{content.h1}</h1>
-              <p className="mt-5 text-lg leading-relaxed text-ink-muted">{content.lede[0]}</p>
+              <p className="mt-5 text-lg leading-relaxed text-ink-muted">{content.lede[0].replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1")}</p>
 
               <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
                 <span className="flex items-center gap-1.5">
@@ -125,7 +126,7 @@ export function ContentPage({ content }: { content: PageContent }) {
 
           <div className="prose-cf">
             {content.lede.slice(1).map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}><RichText text={p} /></p>
             ))}
           </div>
 
@@ -142,30 +143,30 @@ export function ContentPage({ content }: { content: PageContent }) {
                       className="not-prose my-4 flex gap-3 rounded-xl border border-border bg-secondary p-4"
                     >
                       <Info className="mt-0.5 size-4 shrink-0 text-primary" />
-                      <p className="text-sm leading-relaxed text-secondary-foreground">{p}</p>
+                      <p className="text-sm leading-relaxed text-secondary-foreground"><RichText text={p} /></p>
                     </div>
                   ) : (
-                    <p key={i}>{p}</p>
+                    <p key={i}><RichText text={p} /></p>
                   ),
                 )}
                 {s.list && (
                   <ul>
                     {s.list.map((li) => (
-                      <li key={li}>{li}</li>
+                      <li key={li}><RichText text={li} /></li>
                     ))}
                   </ul>
                 )}
-                {s.after?.map((p, i) => <p key={i}>{p}</p>)}
+                {s.after?.map((p, i) => <p key={i}><RichText text={p} /></p>)}
                 {s.subs?.map((sub) => (
                   <div key={sub.h3}>
                     <h3>{sub.h3}</h3>
                     {sub.body.map((p, i) => (
-                      <p key={i}>{p}</p>
+                      <p key={i}><RichText text={p} /></p>
                     ))}
                     {sub.list && (
                       <ul>
                         {sub.list.map((li) => (
-                          <li key={li}>{li}</li>
+                          <li key={li}><RichText text={li} /></li>
                         ))}
                       </ul>
                     )}
@@ -194,7 +195,7 @@ export function ContentPage({ content }: { content: PageContent }) {
           {content.faqs.map((f) => (
             <section key={f.q} id={slug(f.q)} className="mt-12 scroll-mt-24">
               <h2 className="font-display text-2xl leading-snug sm:text-3xl">{f.q}</h2>
-              <p className="mt-3 leading-relaxed text-muted-foreground">{f.a}</p>
+              <p className="mt-3 leading-relaxed text-muted-foreground"><RichText text={f.a} /></p>
             </section>
           ))}
 

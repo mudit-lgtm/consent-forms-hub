@@ -62,7 +62,7 @@ export const content: PageContent = {
     {
       h2: "Why podcasts need a release, not just recording consent",
       body: [
-        "Agreeing to be recorded and agreeing to have the recording published are two different permissions. A [podcast interview consent form](/podcast-interview-consent-form/) should separate these permissions clearly to avoid confusion.",
+        "Agreeing to be recorded and agreeing to have the recording published are two different permissions. A podcast interview consent form should separate these permissions clearly to avoid confusion.",
         "A guest might be comfortable talking into a microphone but assume they will get a chance to hear the episode before it goes out. Stating terms in writing removes that ambiguity.",
         "This gives the show a clean rights record if the episode is later licensed or compiled into a \'best of\' feature. Unlike many [medical consent forms](/medical-consent-forms/) which focus on privacy, media releases focus on the right to distribute content.",
       ],

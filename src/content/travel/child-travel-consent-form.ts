@@ -80,7 +80,7 @@ export const content: PageContent = {
     {
       h2: "Notarisation and certified translations",
       body: [
-        "Notarising a letter means a notary public confirms the signer\'s identity. They witness the signature, giving the document more weight than a typed letter. This is frequently recommended for international [child travel consent](/travel-consent-forms/) letters.",
+        "Notarising a letter means a notary public confirms the signer\'s identity. They witness the signature, giving the document more weight than a typed letter. This is frequently recommended for international child travel consent letters.",
         "In some cases, it is explicitly required by countries or airlines. If travelling where the primary language differs, consider a certified translation. Officials unable to read the letter may reject it, even if the content is correct.",
       ],
     },
@@ -103,7 +103,7 @@ export const content: PageContent = {
   faqs: [
     {
       q: "Do I need a consent letter for a domestic flight with my child?",
-      a: "Usually not if you are together, but it is useful if the child flies alone or with a relative. Check your airline\'s specific policy for [unaccompanied minors](/travel-consent-forms/).",
+      a: "Usually not if you are together, but it is useful if the child flies alone or with a relative. Check your airline\'s specific policy for unaccompanied minors.",
     },
     {
       q: "Does the consent letter need to be notarised for international trips?",
@@ -111,7 +111,7 @@ export const content: PageContent = {
     },
     {
       q: "What details should the letter include about the trip?",
-      a: "Include specific dates, the destination, transit countries, and the purpose of travel. A vague letter is more likely to be questioned at a [border crossing](/travel-consent-forms/).",
+      a: "Include specific dates, the destination, transit countries, and the purpose of travel. A vague letter is more likely to be questioned at a border crossing.",
     },
     {
       q: "Who counts as a legal guardian for this letter?",
@@ -123,7 +123,7 @@ export const content: PageContent = {
     },
     {
       q: "How long is a child travel consent letter valid for?",
-      a: "It should be valid only for the specific trip and dates named. If plans change or a new trip is taken, issue a fresh [consent form](/travel-consent-forms/) matching the new details.",
+      a: "It should be valid only for the specific trip and dates named. If plans change or a new trip is taken, issue a fresh consent form matching the new details.",
     },
   ],
 };

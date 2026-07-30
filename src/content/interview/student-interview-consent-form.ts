@@ -72,7 +72,7 @@ export const content: PageContent = {
     {
       h2: "Interviewing family members or classmates",
       body: [
-        "Many student assignments involve family or friends. Familiarity can make consent feel like a mere formality, but it should still be documented properly on a [student interview consent form](/student-interview-consent-form/).",
+        "Many student assignments involve family or friends. Familiarity can make consent feel like a mere formality, but it should still be documented properly on a student interview consent form.",
         "A relative reading a specific form and signing it is different from an informal chat. The form protects both parties if the material is shared more widely.",
       ],
     },

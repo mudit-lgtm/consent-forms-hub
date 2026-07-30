@@ -114,7 +114,7 @@ export const content: PageContent = {
       h2: "Unaccompanied minors: a related but separate process",
       body: [
         "Where a child is travelling entirely alone, most airlines require enrolment in a formal unaccompanied minor service. This has its own consent forms, fees, and handover procedures. It is handled directly through the airline.",
-        "The [travel consent](/travel-consent-forms/) letter described on this page is useful supporting documentation. It helps at immigration, but it does not replace the airline\'s own internal process. Always check the airline\'s specific policy before booking travel for a child.",
+        "The travel consent letter described on this page is useful supporting documentation. It helps at immigration, but it does not replace the airline\'s own internal process. Always check the airline\'s specific policy before booking travel for a child.",
       ],
     },
     {
@@ -127,7 +127,7 @@ export const content: PageContent = {
     {
       h2: "Matching the letter to what will actually be checked",
       body: [
-        "Whichever version applies, keep the same practical habits. State specific dates and destinations. Carry the original document, not just a photo. Keep a notarised copy where relevant for international [minor travel consent](/travel-consent-forms/) checks.",
+        "Whichever version applies, keep the same practical habits. State specific dates and destinations. Carry the original document, not just a photo. Keep a notarised copy where relevant for international minor travel consent checks.",
         "Consider carrying photocopies of the consenting parent\'s identification. Some checks compare signatures against a form of ID. This extra step can prevent delays at check-in or border control counters.",
       ],
     },
@@ -139,7 +139,7 @@ export const content: PageContent = {
     },
     {
       q: "Do both parents need to sign the letter for a child travelling with a grandparent?",
-      a: "Generally yes. Since neither parent is present, most guidance recommends both parents sign so consent doesn\'t rest on the word of only one person for the [minor travel consent](/travel-consent-forms/).",
+      a: "Generally yes. Since neither parent is present, most guidance recommends both parents sign so consent doesn\'t rest on the word of only one person for the minor travel consent.",
     },
     {
       q: "What if the non-travelling parent refuses to sign?",
@@ -147,7 +147,7 @@ export const content: PageContent = {
     },
     {
       q: "Is a single-parent consent letter enough, or does it need to be notarised?",
-      a: "A signed letter is a minimum, but notarisation is commonly recommended. Check the [travel consent forms](/travel-consent-forms/) requirements of your destination and airline before you depart.",
+      a: "A signed letter is a minimum, but notarisation is commonly recommended. Check the travel consent forms requirements of your destination and airline before you depart.",
     },
     {
       q: "What is the difference between this and an airline's unaccompanied minor form?",
@@ -155,7 +155,7 @@ export const content: PageContent = {
     },
     {
       q: "How specific should the letter be about dates and destinations?",
-      a: "Very specific. Include exact departure and return dates and the named destination. A vague letter is more likely to be questioned at the [border check](/travel-consent-forms/).",
+      a: "Very specific. Include exact departure and return dates and the named destination. A vague letter is more likely to be questioned at the border check.",
     },
   ],
 };

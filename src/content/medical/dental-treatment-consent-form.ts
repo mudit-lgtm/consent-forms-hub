@@ -82,7 +82,7 @@ export const content: PageContent = {
     {
       h2: "Root canal treatment and alternatives",
       body: [
-        "Root canal treatment should include an explanation of the alternatives. Usually, the alternative is extraction. Patients often assume root canal is the only option to save a tooth. This [informed consent](/medical-consent-forms/) ensures they choose wisely.",
+        "Root canal treatment should include an explanation of the alternatives. Usually, the alternative is extraction. Patients often assume root canal is the only option to save a tooth. This informed consent ensures they choose wisely.",
         "The possibility that treatment may need multiple visits should be discussed. It may still ultimately fail, requiring extraction anyway. These outcomes should be shared early to avoid surprises for the patient later.",
       ],
     },
@@ -103,14 +103,14 @@ export const content: PageContent = {
       h2: "Sedation and anaesthesia in dental settings",
       body: [
         "Most dental treatment uses local anaesthetic administered by the dentist. This is discussed as part of the main conversation. Where conscious sedation or general anaesthesia is used, a separate discussion is required.",
-        "This is common for anxious patients or complex extractions. It should be consented to separately, with its own risks explained. This mirrors the high standard of [surgical consent](/medical-consent-forms/surgery-consent-form/) used in hospital settings.",
+        "This is common for anxious patients or complex extractions. It should be consented to separately, with its own risks explained. This mirrors the high standard of surgical consent used in hospital settings.",
       ],
     },
     {
       h2: "Children and dental consent",
       body: [
         "For children under 16, a person with parental responsibility signs. This applies unless the young person is judged Gillick competent. Most routine paediatric dental care, like check-ups or fillings, is straightforward and low-risk.",
-        "Any extraction or sedation for a child should be discussed thoroughly. Parents must be given the same level of detail about risk as they would for an adult. This ensures [informed medical consent](/medical-consent-forms/) for the minor.",
+        "Any extraction or sedation for a child should be discussed thoroughly. Parents must be given the same level of detail about risk as they would for an adult. This ensures informed medical consent for the minor.",
       ],
     },
   ],
@@ -121,7 +121,7 @@ export const content: PageContent = {
     },
     {
       q: "Is a signed consent form needed for a routine filling?",
-      a: "Not always. Many practices rely on verbal consent for low-risk restorative work. A written [medical consent form](/medical-consent-forms/) is important for more invasive or expensive procedures.",
+      a: "Not always. Many practices rely on verbal consent for low-risk restorative work. A written medical consent form is important for more invasive or expensive procedures.",
     },
     {
       q: "What risks must be discussed before a wisdom tooth extraction specifically?",
@@ -133,7 +133,7 @@ export const content: PageContent = {
     },
     {
       q: "How is consent for cosmetic dental work different from consent for necessary treatment?",
-      a: "The conversation should focus more heavily on realistic expectations and alternatives. Since there is no clinical need, the bar for [informed consent](/medical-consent-forms/) is arguably higher.",
+      a: "The conversation should focus more heavily on realistic expectations and alternatives. Since there is no clinical need, the bar for informed consent is arguably higher.",
     },
     {
       q: "Who signs for a nervous adult patient who wants a parent present?",

@@ -12,7 +12,12 @@ interface HeadOptions {
   faqs?: Faq[];
   breadcrumbs?: { name: string; path: string }[];
   type?: "website" | "article";
+  /** Emit en-us/en-gb/en-ca/en-au hreflang alternates + x-default. */
+  hreflang?: boolean;
 }
+
+/** Tier-1 English markets this site targets. */
+export const TIER1_LOCALES = ["en-us", "en-gb", "en-ca", "en-au", "en-nz"] as const;
 
 /**
  * Builds a complete TanStack `head()` payload: unique meta, self-referencing

@@ -53,81 +53,110 @@ export const content: PageContent = {
   crumb: "Surgery consent form",
   siloId: "medical",
   h1: "Surgery Consent Form: Template and Guide to Operative Consent",
-  metaTitle: "Surgery Consent Form Template — Operative Consent | ConsentForms.xyz",
+  metaTitle: "Surgery Consent Form Template — Operative Consent",
   metaDescription:
-    "Free surgery consent form template covering the procedure, anaesthesia and risk disclosure, with a guide to what makes operative consent valid before surgery.",
+    "Free surgery consent form template covering the procedure, anaesthesia and risk disclosure, with a guide to what makes an operation consent form valid before surgery.",
+  primaryKeyword: "surgery consent form",
+  imageAlt: "Surgery consent form template with procedure, anaesthesia and risk disclosure fields",
+  hreflang: true,
   lede: [
-    "Consent for surgery sits at the highest end of the medical consent scale. The stakes are higher, the range of possible complications is wider, and the decision usually cannot be reversed once the operation has begun — all of which means the standard of information and understanding expected is correspondingly higher than for routine treatment.",
-    "This page sets out a surgery-specific template, explains the two-stage consent process most hospitals use, and covers the areas — anaesthesia, additional procedures, and re-confirmation on the day — that are unique to operative consent.",
+    "Consent for surgery sits at the highest end of the medical consent scale. The stakes are higher, the range of possible complications is wider, and the decision usually cannot be reversed once the operation has begun — all of which means the standard expected of a surgery consent form and the conversation behind it is correspondingly higher than for routine treatment.",
+    "This page sets out a surgery-specific template, sometimes called an operation consent form, explains the two-stage consent process most hospitals use as a consent form before surgery, and covers the areas — anaesthesia, additional procedures, and re-confirmation on the day — that are unique to operative consent.",
   ],
   templates: [template],
   sections: [
     {
       h2: "Why surgical consent is treated differently",
       body: [
-        "Surgery involves anaesthesia and incisions that cannot be undone. Complications can range from minor to life-threatening. Courts and guidance expect a detailed, individualised discussion of risk compared to a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) process.",
-        "The test is whether this particular patient would attach significance to a risk. Surgeons must mention rare risks if relevant to the patient\'s concerns. This ensures true [informed medical consent](/medical-consent-forms/) is reached before the patient enters the operating theatre.",
+        "Surgery involves anaesthesia and incisions that cannot be undone, and complications can range from minor to life-threatening. Guidance across the US, UK, Canada and Australia expects a detailed, individualised risk discussion beyond what a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) requires.",
+        "The test is whether this particular patient would attach significance to a risk. Surgeons must mention rare risks if relevant to the patient's concerns, so that genuine informed consent in healthcare is reached before the patient enters the operating theatre.",
       ],
     },
     {
-      h2: "The two-stage consent process",
+      h2: "The two-stage consent process on an operation consent form",
       body: [
-        "Most surgical pathways use two distinct consent conversations. The consent template reflects both stages rather than treating consent as a single event.",
+        "Most surgical pathways use two distinct consent conversations, and the surgery consent form template reflects both stages rather than treating consent as a single event.",
       ],
       list: [
         "Consent for planning — taken in clinic well before the day of surgery to allow for reflection",
-        "Confirmation on the day — a safety check that the patient still wishes to proceed and site is correct",
+        "Confirmation on the day — a safety check that the patient still wishes to proceed and the site is correct",
       ],
       after: [
-        "If time has passed, the discussion should be repeated. This counts as fresh consent rather than a formality. This is similar to [qualitative interview consent](/qualitative-interview-consent-form/) where participants may change their minds over a long study.",
+        "If time has passed, the discussion should be repeated as fresh consent rather than a formality, similar to how [qualitative interview consent](/qualitative-interview-consent-form/) is re-confirmed when participants may change their minds over a long study.",
       ],
     },
     {
       h2: "Anaesthesia is a separate consent decision",
       body: [
-        "Consent to surgery is not automatically consent to anaesthesia. The anaesthetist must explain the technique and risks separately. This discussion covers general, regional, or significant sedation options.",
-        "For local anaesthesia, the surgical team may handle the discussion. It should still be recorded as its own line on the form. This maintains the standard of medical consent forms documentation for complex procedures.",
+        "Consent to surgery is not automatically consent to anaesthesia. The anaesthetist must explain the technique and risks separately, covering general, regional, or significant sedation options on the consent form before surgery.",
+        "For local anaesthesia, the surgical team may handle the discussion, but it should still be recorded as its own line on the form to maintain a consistent standard across medical consent forms for complex procedures.",
       ],
     },
     {
       h2: "Additional or unplanned procedures",
       body: [
-        "Surgeons may discover an additional procedure is needed during surgery. This should be anticipated and discussed in advance wherever foreseeable. Converting keyhole surgery to an open procedure is a common example.",
-        "A broad phrase like 'anything else considered necessary' is not a substitute for specific discussion. Only genuinely unforeseeable findings should rely on the surgeon\'s judgement. These decisions are made in the patient\'s best interests during the operation.",
-        "Discussion about [blood transfusion consent](/medical-consent-forms/blood-transfusion-consent-form/) should also occur if there is a risk of significant blood loss. This allows the patient to state their preferences while they have the capacity to do so.",
+        "Surgeons may discover an additional procedure is needed during surgery. This should be anticipated and discussed in advance wherever foreseeable — converting keyhole surgery to an open procedure is a common example.",
+        "A broad phrase like 'anything else considered necessary' is not a substitute for specific discussion. Only genuinely unforeseeable findings should rely on the surgeon's judgement, made in the patient's best interests during the operation.",
+        "Discussion about [blood transfusion consent](/medical-consent-forms/blood-transfusion-consent-form/) should also occur if there is a risk of significant blood loss, so the patient can state preferences while they still have capacity.",
       ],
     },
     {
       h2: "Naming who will actually perform the surgery",
       body: [
-        "Patients are entitled to know who will perform the operation. This is important in teaching hospitals where trainees may be involved. Senior surgeons supervise, but the trainee may perform parts of the procedure.",
-        "If the surgeon differs from the consultant named in clinic, this must be shared. Record this on the form where practical. Transparency is a cornerstone of informed consent in modern healthcare.",
+        "Patients are entitled to know who will perform the operation. This matters in teaching hospitals where trainees may be involved and senior surgeons supervise but the trainee performs parts of the procedure.",
+        "If the surgeon differs from the consultant named in clinic, this must be shared and recorded on the form where practical. Transparency is a cornerstone of any informed consent form in healthcare.",
       ],
     },
     {
       h2: "Consent for minors and adults lacking capacity",
       body: [
-        "For children, a person with parental responsibility signs. This applies unless the young person is Gillick competent. Involve the child in age-appropriate explanations for planned surgery. This builds trust and reduces anxiety for the young patient.",
-        "For adults lacking capacity, surgery proceeds in their best interests. Follow a rigorous best-interests process and document it carefully. This mirrors the care taken in [recording interview consent](/recording-interview-consent-form/) for vulnerable participants in research settings.",
+        "For children, a parent or legal guardian signs the surgery consent form unless the young person meets a recognised mature-minor standard. Involve the child in age-appropriate explanations for planned surgery to build trust and reduce anxiety.",
+        "For adults lacking capacity, surgery proceeds in their best interests through a documented, rigorous decision-making process, mirroring the care taken in [recording interview consent](/recording-interview-consent-form/) for vulnerable participants in research settings.",
+      ],
+      subs: [
+        {
+          h3: "United States",
+          body: [
+            "State law typically requires a parent or guardian signature for a minor's surgery consent form, with hospital ethics committees or courts involved for adults who lack a healthcare proxy or advance directive.",
+          ],
+        },
+        {
+          h3: "United Kingdom",
+          body: [
+            "NHS trusts apply the Mental Capacity Act for adults lacking capacity and the Gillick test for competent young people, with best-interests decisions documented by the surgical team.",
+          ],
+        },
+        {
+          h3: "Canada",
+          body: [
+            "Provincial consent legislation governs substitute decision-makers for adults lacking capacity, and hospitals follow provincial rules on mature-minor consent for surgery.",
+          ],
+        },
+        {
+          h3: "Australia",
+          body: [
+            "State guardianship tribunals and the Marion's Case standard guide consent for adults lacking capacity and for minors facing significant surgical decisions.",
+          ],
+        },
       ],
     },
   ],
   faqs: [
     {
       q: "Can I withdraw consent after signing the surgical consent form?",
-      a: "Yes. Signing is not irreversible. You can withdraw consent until the procedure begins. The surgical team must stop and discuss your concerns immediately.",
+      a: "Yes. Signing is not irreversible. You can withdraw consent until the procedure begins, and the surgical team must stop and discuss your concerns immediately.",
     },
     {
       q: "Why confirm consent again on the day of surgery?",
-      a: "The initial form confirms your decision in principle. The day-of-surgery check ensures nothing has changed. It is a vital safety step for the medical consent forms process.",
+      a: "The initial form confirms your decision in principle. The day-of-surgery check ensures nothing has changed and is a vital safety step in the surgery consent form process.",
     },
     {
       q: "What if I am not told who will perform the operation?",
-      a: "You are entitled to ask and be told honestly. If this matters to you, raise it before signing. Do not assume the named consultant will personally carry out every step.",
+      a: "You are entitled to ask and be told honestly. If this matters to you, raise it before signing rather than assuming the named consultant will personally carry out every step.",
     },
     {
       q: "Does the surgeon have to list every possible complication?",
-      a: "No. The standard is materiality. Common and serious risks, or risks specific to your concerns, should be discussed. A focused, relevant list is more useful than an exhaustive one.",
+      a: "No. The standard is materiality. Common and serious risks, or risks specific to your concerns, should be discussed — a focused, relevant list is more useful than an exhaustive one.",
     },
     {
       q: "What if an unexpected finding requires a different procedure?",
@@ -135,7 +164,7 @@ export const content: PageContent = {
     },
     {
       q: "Do I need a separate form for the anaesthetic?",
-      a: "Not always a separate document, but a separate discussion. Many hospitals combine them into one informed consent form with distinct sections for the surgery and the anaesthetic.",
+      a: "Not always a separate document, but a separate discussion. Many hospitals combine them into one operation consent form with distinct sections for the surgery and the anaesthetic.",
     },
   ],
 };

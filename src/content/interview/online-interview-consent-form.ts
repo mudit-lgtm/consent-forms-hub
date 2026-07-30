@@ -42,9 +42,11 @@ export const content: PageContent = {
   crumb: "Online interview consent",
   siloId: "interview",
   h1: "Online Interview Consent Form: Zoom, Teams and Video Call Templates",
-  metaTitle: "Online Interview Consent Form (Zoom/Teams) | ConsentForms.xyz",
+  metaTitle: "Online Interview Consent Form (Zoom) | ConsentForms.xyz",
   metaDescription:
-    "Free consent form for remote video-call interviews on Zoom, Teams or Meet, covering cloud recording, chat logs, auto-transcripts, data transfer and identity.",
+    "Free online interview consent form for Zoom, Teams or Meet calls, covering cloud recording, chat logs, auto-transcripts and data transfer.",
+  primaryKeyword: "online interview consent form",
+  imageAlt: "Online interview consent form for Zoom, Teams and Google Meet video calls",
   lede: [
     "This page covers interviews conducted over a video call — Zoom, Microsoft Teams, Google Meet or a similar platform — rather than an in-person conversation. The considerations are different: the platform itself records and stores data, chat logs and auto-transcripts are generated automatically, and the call may cross borders you would not think about in a face-to-face meeting.",
     "Download the template below, then read the sections underneath for what to check before you send it out ahead of a scheduled call.",
@@ -52,7 +54,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "The host's recording notification is not the same as consent",
+      h2: "Why an online interview consent form is not the same as the host's recording notice",
       body: [
         "Zoom, Teams and Meet all display an on-screen banner when recording starts. This notice tells a participant recording is happening. However, a banner is not a considered [interview consent form](/interview-consent-form/) agreement.",
         "It is a warning that arrives after the call has already begun. Send the form before the call starts. This ensures the participant has decided in advance rather than reacting to a pop-up.",

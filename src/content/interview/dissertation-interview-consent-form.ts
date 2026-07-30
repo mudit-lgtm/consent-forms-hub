@@ -42,21 +42,23 @@ export const content: PageContent = {
   path: "/dissertation-interview-consent-form/",
   crumb: "Dissertation interview consent",
   siloId: "interview",
-  h1: "Dissertation Interview Consent Form: Free Template for Students",
-  metaTitle: "Dissertation Interview Consent Form — Free Template | ConsentForms.xyz",
+  h1: "Consent Form for Research Fieldwork: Free Dissertation Template",
+  metaTitle: "Consent Form for Research Fieldwork (Dissertations) | ConsentForms.xyz",
   metaDescription:
     "Free interview consent form template for masters and PhD fieldwork, covering supervisor sign-off, university ethics approval, thesis repository deposit and data retention.",
+  primaryKeyword: "consent form for research",
+  imageAlt: "Consent form for research fieldwork used in a masters or PhD dissertation",
   lede: [
-    "A dissertation interview consent form has to account for things a general research form does not: the student conducting the interview is supervised, the ethics approval usually comes from a university committee rather than a standalone board, and the eventual output — a thesis — often ends up permanently and publicly archived in an institutional repository.",
+    "A consent form for research fieldwork on a dissertation has to account for things a general form does not: the student conducting the interview is supervised, ethics approval usually comes from a university committee, and the eventual output — a thesis — often ends up permanently and publicly archived in an institutional repository.",
     "This template is built for masters and PhD fieldwork specifically, including the supervisor\'s name, the ethics approval reference, and a clear statement about what happens to participant data once the student has graduated and moved on.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Naming the supervisor on the form",
+      h2: "Naming the supervisor on the consent form for research",
       body: [
         "Participants are agreeing to be interviewed by a student. It is reasonable for them to know who is overseeing that work academically. Naming the supervisor on the [interview consent form](/interview-consent-form/) gives participants a point of accountability beyond the student.",
-        "This transparency is also typically expected by university ethics committees reviewing the application. It ensures that the [informed interview consent form](/informed-interview-consent-form/) meets the rigorous standards required for academic research involving human participants.",
+        "This transparency is also typically expected by university ethics committees reviewing the application. It ensures that the [informed consent form](/informed-interview-consent-form/) meets the rigorous standards required for academic research involving human participants, and it mirrors what a [research consent form](/irb-interview-consent-form/) expects.",
       ],
     },
     {

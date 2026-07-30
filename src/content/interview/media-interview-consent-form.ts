@@ -43,9 +43,11 @@ export const content: PageContent = {
   crumb: "Media interview consent forms",
   siloId: "interview",
   h1: "Media / Broadcast Interview Consent Form: Free Template and Guide",
-  metaTitle: "Media Interview Consent Form — Free Template | ConsentForms.xyz",
+  metaTitle: "Media Interview Consent Form | ConsentForms.xyz",
   metaDescription:
-    "Free broadcast contributor release covering on-camera likeness, b-roll, syndication across a broadcaster's network, archive reuse and trailer clearance.",
+    "Free media interview consent form covering on-camera likeness, b-roll, broadcaster network syndication, archive reuse and trailer clearance.",
+  primaryKeyword: "media interview consent form",
+  imageAlt: "Media interview consent form for broadcast contributor likeness and syndication rights",
   lede: [
     "A media or broadcast interview consent form is a contributor release: the document a TV crew, news team or production company asks a contributor to sign before their footage is broadcast. It is built around production realities that print and podcast forms do not need to address — b-roll, syndication across a broadcaster's network, archive reuse years later, and clearance for trailers and repeats.",
     "This page deals only with broadcast and TV/news production concerns. If you are asking about voice-only recording or transcripts, see the podcast consent page; if you are asking about editing and framing of the footage itself for online video, see the video interview consent page.",
@@ -53,7 +55,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Why broadcast needs its own release form",
+      h2: "Why a media interview consent form needs its own release",
       body: [
         "Print and audio interviews are usually published once. A standard [interview consent form](/interview-consent-form/) covers basic usage, but broadcast footage behaves differently. A clip can appear in the original bulletin and get repeated later.",
         "It might be pulled into a regional feed or sit in an archive for a decade. A contributor release establishes how far this reuse goes. Similar to [medical consent forms](/medical-consent-forms/), these documents require clear terms for long-term data usage and storage.",

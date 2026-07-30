@@ -46,21 +46,23 @@ export const content: PageContent = {
   path: "/interview-consent-form-sample/",
   crumb: "Sample",
   siloId: "interview",
-  h1: "Interview Consent Form Sample: A Fully Completed Worked Example",
-  metaTitle: "Interview Consent Form Sample (Filled-In Example) | ConsentForms.xyz",
+  h1: "Consent Form Example for Research: A Fully Completed Sample",
+  metaTitle: "Consent Form Example for Research (Filled-In) | ConsentForms.xyz",
   metaDescription:
     "See a complete, filled-in interview consent form for a real research scenario, with field-by-field notes on why each entry was written that way and common filling-in mistakes.",
+  primaryKeyword: "consent form example for research",
+  imageAlt: "Completed consent form example for research showing every field filled in",
   lede: [
-    "A blank template shows you what to ask. A filled-in sample shows you what a good answer actually looks like. This page walks through one complete, fictional example: a university researcher, Priya, interviewing an independent café owner, Marcus, for a study on post-pandemic high streets.",
+    "A blank template shows you what to ask. This consent form example for research shows what a good answer actually looks like: a university researcher, Priya, interviewing an independent café owner, Marcus, for a study on post-pandemic high streets.",
     "The download below is the completed form itself, with every field written out. The sections after it explain why each entry was worded the way it was, and where interviewers most often get the wording wrong.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "The scenario behind this sample",
+      h2: "The research consent form example scenario",
       body: [
         "Priya is a researcher interviewing business owners for a journal article. The interview is low risk but Marcus is talking about his finances. He wants control over how he is quoted.",
-        "This is a common middle ground. It is not anonymous academic data collection, nor is it a high-profile media interview. For a general overview of this process, see our [interview consent form](/interview-consent-form/) guide.",
+        "This is a common middle ground between an anonymous [research consent form](/interview-consent-form-for-research/) and a high-profile media interview. For a general overview, see our [interview consent form](/interview-consent-form/) guide.",
       ],
     },
     {
@@ -82,7 +84,7 @@ export const content: PageContent = {
       h2: "Storage and access considerations",
       body: [
         "Access is limited to two named people. This makes the commitment checkable. If a participant asks who has heard their recording, a vague team reference is much harder to answer honestly.",
-        "Retention is tied to university policy rather than a guess. This is similar to how a [simple interview consent form](/simple-interview-consent-form/) might handle basic data. The destruction method is also explicitly stated for clarity.",
+        "Retention is tied to university policy rather than a guess, much like a [participant consent form](/participant-interview-consent-form/) or a [simple interview consent form](/simple-interview-consent-form/) would handle basic data. The destruction method is also explicitly stated for clarity.",
       ],
       list: [
         "Access is limited to two named people — Priya and her supervisor",

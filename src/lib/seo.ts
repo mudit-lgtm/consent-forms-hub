@@ -12,7 +12,12 @@ interface HeadOptions {
   faqs?: Faq[];
   breadcrumbs?: { name: string; path: string }[];
   type?: "website" | "article";
+  /** Emit en-us/en-gb/en-ca/en-au hreflang alternates + x-default. */
+  hreflang?: boolean;
 }
+
+/** Tier-1 English markets this site targets. */
+export const TIER1_LOCALES = ["en-us", "en-gb", "en-ca", "en-au", "en-nz"] as const;
 
 /**
  * Builds a complete TanStack `head()` payload: unique meta, self-referencing
@@ -25,6 +30,7 @@ export function buildHead({
   faqs,
   breadcrumbs,
   type = "website",
+  hreflang = false,
 }: HeadOptions) {
   const url = canonical(path);
 
@@ -84,7 +90,15 @@ export function buildHead({
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
     ],
-    links: [{ rel: "canonical", href: url }],
+    links: [
+      { rel: "canonical", href: url },
+      ...(hreflang
+        ? [
+            ...TIER1_LOCALES.map((l) => ({ rel: "alternate", hrefLang: l, href: url })),
+            { rel: "alternate", hrefLang: "x-default", href: url },
+          ]
+        : []),
+    ],
     scripts: schemas.map((s) => ({
       type: "application/ld+json",
       children: JSON.stringify(s),

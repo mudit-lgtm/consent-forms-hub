@@ -44,22 +44,24 @@ export const content: PageContent = {
   path: "/student-interview-consent-form/",
   crumb: "Student interview consent",
   siloId: "interview",
-  h1: "Student Interview Consent Form: Free Template for Coursework",
-  metaTitle: "Student Interview Consent Form — Free Template | ConsentForms.xyz",
+  h1: "Informed Consent Form Example for Student Coursework Interviews",
+  metaTitle: "Informed Consent Form Example for Coursework | ConsentForms.xyz",
   metaDescription:
     "Free interview consent form for school, college and undergraduate coursework projects, with parental permission for minors, tutor oversight and public display of work.",
+  primaryKeyword: "informed consent form example",
+  imageAlt: "Informed consent form example used for a school or college coursework interview",
   lede: [
-    "Most school and college interview projects are low-risk: a student interviewing a family member, a classmate, or a local contact for a coursework assignment that a tutor will mark. The consent form needed here is much shorter than an academic research form, but it still has to cover two things schools and colleges routinely ask for — tutor oversight and, where the interviewee is under 18, parental permission.",
+    "This informed consent form example fits most school and college interview projects: a student interviewing a family member, a classmate, or a local contact for a coursework assignment a tutor will mark. It is shorter than an academic research form but still covers tutor oversight and, where the interviewee is under 18, parental permission.",
     "This template is written for educational settings. It uses plain language and addresses specific needs like interviewing family or public display of work. For more advanced academic work, you might need a [dissertation interview consent form](/dissertation-interview-consent-form/).",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Why a full research consent form is usually overkill here",
+      h2: "Why a short informed consent form example is usually enough here",
       body: [
         "A funded academic study needs data controllers and ethics committee references. A school or undergraduate assignment does not. The risk profile and audience are different.",
         "Using a heavyweight form for a classroom project confuses everyone. A [simple interview consent form](/simple-interview-consent-form/) that covers the essentials — purpose, recording, and supervision — works much better for students.",
-        "This approach ensures that [informed consent](/informed-interview-consent-form/) is obtained without overwhelming the participant with technical jargon that they don\'t need to know.",
+        "This approach ensures that an [informed consent form](/informed-interview-consent-form/) is obtained without overwhelming the participant with technical jargon that they don\'t need to know, unlike a full [research consent form](/interview-consent-form-for-research/).",
       ],
     },
     {

@@ -7,14 +7,16 @@ export const content: PageContent = {
   h1: "How to Write an Interview Consent Form",
   metaTitle: "How to Write an Interview Consent Form | ConsentForms.xyz",
   metaDescription:
-    "A clause-by-clause walkthrough for writing your own interview consent form, with example wording, layout advice, a pre-flight checklist and notes on version control.",
+    "How to write an interview consent form: a clause-by-clause walkthrough with example wording, layout advice and notes on version control.",
+  primaryKeyword: "how to write an interview consent form",
+  imageAlt: "Step-by-step guide on how to write an interview consent form",
   lede: [
-    "Writing a consent form from scratch is mostly a question of order and precision: say who is asking, what they want to do, what the participant can refuse, and how to prove all of that happened. This guide walks through each clause in the order it should appear, with short example wording you can adapt directly.",
+    "Learning how to write an interview consent form is mostly a question of order and precision: say who is asking, what they want to do, what the participant can refuse, and how to prove it happened. This guide walks through each clause in order, with example wording you can adapt.",
     "It assumes you are building your own form rather than using a ready-made template, perhaps because your project has unusual requirements. If a standard template will do, our other pages cover research, journalism, podcasts and other specific contexts.",
   ],
   sections: [
     {
-      h2: "Start with the identification block",
+      h2: "How to write an interview consent form: start with the identification block",
       body: [
         "Every form opens with who is asking and how to reach them. This is not filler. It is what lets a participant check your credentials or raise a concern later. This is a core part of an [interview consent form](/interview-consent-form/).",
         "Clearly stating your affiliation and contact information builds trust. It ensures that the [participant interview consent form](/participant-interview-consent-form/) feels professional and accountable from the very first line.",

@@ -29,7 +29,9 @@ export const content: PageContent = {
   h1: "Simple Interview Consent Form: A One-Page Version for Low-Risk Interviews",
   metaTitle: "Simple Interview Consent Form (One Page) | ConsentForms.xyz",
   metaDescription:
-    "A stripped-down one-page interview consent form for quick, low-risk situations, with guidance on what can safely be cut, plain-language wording, and when a simple form is not enough.",
+    "A stripped-down one-page simple interview consent form for quick, low-risk interviews, with guidance on plain-language wording and what to cut.",
+  primaryKeyword: "simple interview consent form",
+  imageAlt: "Simple interview consent form, a one-page template for low-risk interviews",
   lede: [
     "Not every interview needs a multi-page form with a dozen tick boxes. A short conversation for a local newsletter, a quick vox pop, or a five-minute chat for an internal case study can often be covered by a single page with three or four lines on it, as long as those lines cover the essentials.",
     "This guide provides a genuinely short template. It explains what is safe to leave out and flags situations where you should step up to a fuller [interview consent form](/interview-consent-form/).",
@@ -37,7 +39,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "When a one-page form is enough",
+      h2: "When a simple interview consent form is enough",
       body: [
         "A simple form is appropriate when the interview is low-risk and brief. The participant should be an adult who can weigh up what they are agreeing to.",
         "The test is the stakes, not just length. A short chat about a sensitive [general medical consent form](/medical-consent-forms/general-medical-consent-form/) topic is never low-risk. Use short forms for non-sensitive topics.",

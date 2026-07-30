@@ -67,6 +67,8 @@ export const content: PageContent = {
   metaTitle: "Interview Consent Form — Free Templates (PDF & Word) | ConsentForms.xyz",
   metaDescription:
     "Free interview consent form templates in PDF and Word, plus a plain-English guide to what the form must contain, who signs it and how to store recordings.",
+  primaryKeyword: "interview consent form",
+  imageAlt: "Interview consent form template signed by a participant before a recorded interview",
   lede: [
     "An interview consent form is the short written record that proves the person you interviewed understood what the conversation was for, agreed to be recorded, and knew what would happen to their words afterwards. It protects the participant first and the interviewer second.",
     "Below you can download a free general-purpose template in PDF and editable Word format, then read the full guide to adapting it — or jump straight to the specialised version for your situation, whether that is academic research, a podcast, a newsroom interview or a UX study.",
@@ -92,7 +94,7 @@ export const content: PageContent = {
         "Any study going through an ethics committee or Institutional Review Board",
         "Journalism where the interviewee may be quoted or named in print",
         "Podcast and video interviews that will be distributed to the public",
-        "Product and UX research sessions where recordings are captured",
+        "Product and UX research sessions where recordings are captured, often using a participant consent form",
         "Oral history, community projects and archival recordings",
       ],
       after: [
@@ -157,7 +159,7 @@ export const content: PageContent = {
         "The general template works for most situations. However, specialised pages adjust wording for specific contexts. Start from the closest match rather than editing the general form heavily.",
       ],
       list: [
-        "Research and academia: research, IRB, qualitative, and student versions",
+        "Research and academia: research consent form, IRB, qualitative research consent form, and student versions",
         "Publishing and media: journalism, podcast, media and video versions",
         "Format and method: recording, online interview and simple one-page versions",
         "Product research: the UX interview version for session recording",

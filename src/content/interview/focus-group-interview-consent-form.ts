@@ -62,21 +62,23 @@ export const content: PageContent = {
   path: "/focus-group-interview-consent-form/",
   crumb: "Focus group consent form",
   siloId: "interview",
-  h1: "Focus Group Interview Consent Form",
-  metaTitle: "Focus Group Consent Form Template (PDF & Word) | ConsentForms.xyz",
+  h1: "Interviewee Consent Form for Focus Group Discussions",
+  metaTitle: "Interviewee Consent Form for Focus Groups | ConsentForms.xyz",
   metaDescription:
     "Free focus group interview consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
+  primaryKeyword: "interviewee consent form",
+  imageAlt: "Interviewee consent form signed before joining a recorded focus group discussion",
   lede: [
-    "A focus group is not a one-to-one interview, and its consent form has to say so plainly. Once a discussion involves several participants, the facilitator can promise confidentiality on their own behalf but cannot promise it on behalf of everyone else in the room.",
+    "A focus group is not a one-to-one interview, and the interviewee consent form has to say so plainly. Once a discussion involves several participants, the facilitator can promise confidentiality on their own behalf but not on behalf of everyone else in the room.",
     "The template below is built around that difference. It asks participants to make a mutual pledge to each other, sets out ground rules for the session, and explains what happens to an individual\'s contribution if one person in the group later wants to withdraw.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Why group confidentiality is different",
+      h2: "Why an interviewee consent form for a group is different",
       body: [
         "In a one-to-one interview, only two people know what was said. The participant and the interviewer both sign an [interview consent form](/interview-consent-form/) setting out the rules. In a focus group, every participant hears everyone else\'s contribution.",
-        "The facilitator can control what they do with the recording. However, they cannot control what a participant repeats to a colleague after leaving the room. A [recording interview consent form](/recording-interview-consent-form/) for a group must reflect this shared environment.",
+        "The facilitator can control what they do with the recording. However, they cannot control what a participant repeats to a colleague after leaving the room. A [recording interview consent form](/recording-interview-consent-form/) or [participant consent form](/participant-interview-consent-form/) for a group must reflect this shared environment.",
       ],
     },
     {

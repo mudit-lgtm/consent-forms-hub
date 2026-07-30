@@ -48,21 +48,23 @@ export const content: PageContent = {
   path: "/interview-consent-form-for-research/",
   crumb: "Research interview consent",
   siloId: "interview",
-  h1: "Interview Consent Form for Research: Free Template and Guide",
-  metaTitle: "Interview Consent Form for Research — Free Template | ConsentForms.xyz",
+  h1: "Informed Consent Form for Research: Free Template and Guide",
+  metaTitle: "Informed Consent Form for Research — Free Template | ConsentForms.xyz",
   metaDescription:
     "Free research interview consent form template covering study aims, funding disclosure, data controller details and research outputs, paired with a participant information sheet.",
+  primaryKeyword: "informed consent form for research",
+  imageAlt: "Informed consent form for research paired with a participant information sheet",
   lede: [
-    "A research interview consent form works alongside a participant information sheet rather than replacing it. The information sheet does the explaining; the consent form is the short, signed record that the explanation was given, understood, and accepted point by point.",
+    "An informed consent form for research works alongside a participant information sheet rather than replacing it. The sheet does the explaining; the consent form is the short, signed record that the explanation was given, understood, and accepted point by point.",
     "This version is built for academic and funded studies where you need to name a data controller, disclose funding, and describe what will come out of the research — a thesis chapter, a journal article, a public report — rather than a one-off recording with no defined output.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Why research consent forms are paired with an information sheet",
+      h2: "Why an informed consent form for research needs an information sheet",
       body: [
         "Most ethics committees expect two documents, not one. The participant information sheet is where you explain the study in full. The [interview consent form](/interview-consent-form/) is deliberately short.",
-        "It consists of a list of statements the participant ticks and signs. This confirms they have read the sheet and agree to specific uses of their data. This approach is standard for an [informed interview consent form](/informed-interview-consent-form/) in academic settings.",
+        "It consists of a list of statements the participant ticks and signs. This confirms they have read the sheet and agree to specific uses of their data. This approach is standard for an [informed interview consent form](/informed-interview-consent-form/) and for any [research consent form](/irb-interview-consent-form/) in academic settings.",
         "Keeping the two separate avoids forms that are too dense to read. A participant who ticks eight short, specific boxes has likely understood the terms better than one reading a two-page wall of text.",
       ],
     },
@@ -70,7 +72,7 @@ export const content: PageContent = {
       h2: "Naming the data controller and disclosing funding",
       body: [
         "Under data protection law, someone must be the party responsible for the participant\'s personal data. This is usually the university or research institution. Name this organisation on the form itself, not just in the sheet.",
-        "If the study is funded by a charity or a commercial sponsor, say so. Funding source can affect how a participant feels about taking part. This level of transparency is often required for a valid [irb interview consent form](/irb-interview-consent-form/) submission.",
+        "If the study is funded by a charity or a commercial sponsor, say so. Funding source can affect how a participant feels about taking part. This level of transparency is often required for a valid [irb interview consent form](/irb-interview-consent-form/) submission, and it strengthens any [consent form for research](/dissertation-interview-consent-form/) reviewed by a committee.",
       ],
       list: [
         "Name the funder or sponsor explicitly",

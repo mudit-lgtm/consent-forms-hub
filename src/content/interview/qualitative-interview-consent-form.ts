@@ -45,22 +45,24 @@ export const content: PageContent = {
   path: "/qualitative-interview-consent-form/",
   crumb: "Qualitative interview consent",
   siloId: "interview",
-  h1: "Qualitative Interview Consent Form: Free Template and Guide",
-  metaTitle: "Qualitative Interview Consent Form — Free Template | ConsentForms.xyz",
+  h1: "Qualitative Research Consent Form: Free Template and Guide",
+  metaTitle: "Qualitative Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
     "Free consent form template for semi-structured and in-depth qualitative interviews, covering emergent questions, member checking, long quotations and iterative consent.",
+  primaryKeyword: "qualitative research consent form",
+  imageAlt: "Qualitative research consent form for a semi-structured interview with member checking",
   lede: [
-    "Qualitative interviews are rarely scripted, and the consent process has to reflect that. A semi-structured or in-depth interview can wander into territory neither you nor the participant anticipated when the form was signed, so the form needs to prepare people for that, not pretend the conversation will follow a fixed list of questions.",
-    "This template is built for academic and professional research. It explains the emergent nature of the interview, includes member-checking, and asks about long-quotation use. You can also review our [interview consent form for research](/interview-consent-form-for-research/) for additional context.",
+    "A qualitative research consent form has to reflect an interview that is rarely scripted. A semi-structured or in-depth interview can wander into territory neither you nor the participant anticipated when the form was signed, so it must prepare people for that.",
+    "This template is built for academic and professional research. It explains the emergent nature of the interview, includes member-checking, and asks about long-quotation use. You can also review our [informed consent form for research](/interview-consent-form-for-research/) for additional context.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "Consent for a conversation that cannot be fully scripted",
+      h2: "A qualitative research consent form for an unscripted conversation",
       body: [
         "A structured questionnaire can be shown to a participant in full. A semi-structured interview cannot, by design. The questions develop from what the participant says.",
         "The [interview consent form](/interview-consent-form/) must be honest about this. Instead of listing exact questions, describe the broad topic areas. State clearly that the conversation may go into related territory.",
-        "Give the participant a standing right to decline any thread. This provides genuine informed consent without pretending the interview is more predictable than it really is.",
+        "Give the participant a standing right to decline any thread. This provides a genuinely [informed consent form](/informed-interview-consent-form/) without pretending the interview is more predictable than it really is.",
       ],
     },
     {

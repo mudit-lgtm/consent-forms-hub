@@ -47,58 +47,97 @@ export const content: PageContent = {
   path: "/travel-consent-forms/passport-consent-form-for-minor/",
   crumb: "Passport consent for a minor",
   siloId: "travel",
-  h1: "Passport Consent Form for a Minor: Non-Applying Parent Consent",
-  metaTitle: "Passport Consent Form for a Minor (Non-Applying Parent) | ConsentForms.xyz",
+  primaryKeyword: "us passport consent form",
+  imageAlt: "US passport consent form signed by a non-applying parent for a child's passport application",
+  hreflang: true,
+  h1: "US Passport Consent Form for a Minor: Non-Applying Parent Consent",
+  metaTitle: "US Passport Consent Form for a Minor | ConsentForms.xyz",
   metaDescription:
-    "A consent form for the non-applying parent or guardian in a child's passport application, covering parental responsibility, UK HMPO and US DS-3053 style requirements, and how to object.",
+    "A us passport consent form for the non-applying parent in a child's passport application, covering DS-3053, UK HMPO, Canadian and Australian rules.",
   lede: [
-    "Applying for a child's first passport, or renewing one, usually requires the consent of everyone who holds parental responsibility for that child — not just the parent filling in the application. This catches many parents by surprise: the parent doing the paperwork assumes their own signature is enough, only to find the passport authority also wants confirmation from the other parent, even where that parent has no plans to travel with the child at all.",
-    "This page is about that second signature — the consent given by a non-applying parent or guardian to a child's passport application. It covers what UK HMPO applications and US DS-3053-style consent typically require, how parental responsibility is established, and what to do if a parent wants to object rather than consent.",
+    "Applying for a child's first passport, or renewing one, usually requires the consent of everyone who holds parental responsibility, not just the parent filling in the application, and a us passport consent form is the document that captures that second signature. This catches many parents by surprise: the parent doing the paperwork assumes their own signature is enough, only to find the passport authority also wants confirmation from the other parent, even where that parent has no plans to travel with the child at all.",
+    "This page is about that second signature — a child passport identity and consent form completed by a non-applying parent or guardian. It covers what UK HMPO applications and US DS-3053-style consent typically require, how parental responsibility is established, and what to do if a parent wants to object rather than consent.",
   ],
   templates: [template],
   sections: [
     {
       h2: "Why passport applications need both parents' consent",
       body: [
-        "A passport gives a child the practical means to travel internationally. This could potentially occur without one parent\'s knowledge. Authorities guard against this by requiring [travel consent forms](/travel-consent-forms/) from both parents.",
-        "This requirement exists independently of the parents\' relationship status. It is about legal parental responsibility. In the UK, HM Passport Office requires consent before issuing or renewing a child\'s passport. They may contact the other parent directly if consent isn\'t provided.",
-        "In the US, an absent parent typically needs to provide notarised consent using Form DS-3053. The applying parent must otherwise show evidence of sole legal custody. This follows the same rigorous standards as [medical consent forms](/medical-consent-forms/) for minors.",
+        "A passport gives a child the practical means to travel internationally, potentially without one parent's knowledge. Authorities guard against this by requiring [travel consent forms](/travel-consent-forms/) from both parents before issuing a document.",
+        "This requirement exists independently of the parents' relationship status; it is about legal parental responsibility. In the UK, HM Passport Office requires consent before issuing or renewing a child's passport and may contact the other parent directly if consent isn't provided.",
+        "In the US, an absent parent typically provides a notarized us passport parent consent form using Form DS-3053, unless the applying parent shows evidence of sole legal custody. This follows the same rigorous standards as [medical consent forms](/medical-consent-forms/) for minors.",
+      ],
+    },
+    {
+      h2: "United States, United Kingdom, Canada and Australia: passport consent compared",
+      body: [
+        "Passport rules are set nationally, so the exact form and process differ even though the underlying goal — confirming both parents agree — is shared across all four countries.",
+      ],
+      subs: [
+        {
+          h3: "United States",
+          body: [
+            "US Department of State rules generally require both parents to appear or provide notarized consent; the absent parent completes Form DS-3053, a notarized us passport consent form, when they cannot attend in person.",
+            "Sole legal custody, a death certificate, or a court order can substitute for the second parent's consent, but the applying parent must supply documentary evidence at the time of application.",
+          ],
+        },
+        {
+          h3: "United Kingdom",
+          body: [
+            "HM Passport Office asks the applying parent to declare that everyone with parental responsibility agrees, and may write to the other parent for confirmation rather than requiring a standalone notarized form.",
+            "Where parents disagree, HMPO can refer the case to the family courts rather than issuing the passport on a disputed application.",
+          ],
+        },
+        {
+          h3: "Canada",
+          body: [
+            "Canadian passport applications for a child under 16 generally require both parents' or guardians' signatures, or a statutory declaration explaining why one signature is unavailable.",
+            "Passport Canada may request supporting court documents where custody is contested, similar to the evidence expected in a US DS-3053 case.",
+          ],
+        },
+        {
+          h3: "Australia and New Zealand",
+          body: [
+            "The Australian Passport Office requires consent from everyone with parental responsibility for a child's passport, with a specific process for cases where the other parent cannot be located or refuses consent.",
+            "New Zealand's passport authority applies a comparable dual-consent rule, so families splitting time between Australia and New Zealand should expect similar paperwork in both countries.",
+          ],
+        },
       ],
     },
     {
       h2: "Establishing parental responsibility",
       body: [
-        "Before signing, confirm what parental responsibility means in your jurisdiction. It is not automatic for every parent. In the UK, a mother automatically has it. A father generally has it if married to the mother at birth.",
-        "Fathers named on the birth certificate after a certain date also have it. Step-parents or guardians need a specific legal basis. This might be a court order or adoption. The consent template includes fields to record this basis clearly.",
-        "Getting this wrong matters. Signing without holding legal responsibility does not create it retroactively. A passport authority may reject an application if the legal basis is disputed. This is similar to [informed interview consent](/informed-interview-consent-form/) where authority must be verified.",
+        "Before signing, confirm what parental responsibility means in your jurisdiction, since it is not automatic for every parent. In the UK, a mother automatically has it; a father generally has it if married to the mother at birth.",
+        "Fathers named on the birth certificate after a certain date also have it. Step-parents or guardians need a specific legal basis, such as a court order or adoption, and the consent template includes fields to record this basis clearly.",
+        "Getting this wrong matters, since signing without holding legal responsibility does not create it retroactively. A passport authority may reject an application if the legal basis is disputed, much like [informed interview consent](/informed-interview-consent-form/) where authority must be verified.",
       ],
     },
     {
       h2: "What the consent actually authorises",
       body: [
-        "By signing, the parent agrees that a specific application can proceed. It is not a blanket agreement to all future travel. Be explicit on the form about what is being consented to for this particular child.",
-        "The parent should understand that a passport is a general travel document. It does not authorise any specific trip by itself. Separate [child travel consent form](/travel-consent-forms/child-travel-consent-form/) documentation may still be expected by border officials for any actual journey.",
+        "By signing, the parent agrees that a specific application can proceed. It is not a blanket agreement to all future travel, so be explicit on the form about what is being consented to for this particular child.",
+        "The parent should understand that a passport is a general travel document and does not authorise any specific trip by itself. Separate [child travel consent form](/travel-consent-forms/child-travel-consent-form/) documentation may still be expected by border officials for any actual journey.",
       ],
     },
     {
       h2: "If a parent does not consent",
       body: [
-        "A parent who refuses consent should not just withhold their signature. The applying parent may still proceed if they have sole custody. A parent with genuine concerns should contact the passport authority directly in writing.",
-        "This applies to fears of international abduction or active custody disputes. In the US, parents can request entry into the Children\'s Passport Issuance Alert Program. This flags a child\'s name if an application is filed. These are legal mechanisms separate from the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) process.",
+        "A parent who refuses consent should not just withhold their signature. The applying parent may still proceed if they have sole custody, so a parent with genuine concerns should contact the passport authority directly in writing.",
+        "This applies to fears of international abduction or active custody disputes. In the US, parents can request entry into the Children's Passport Issuance Alert Program, which flags a child's name if an application is filed — a legal mechanism separate from the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) process.",
       ],
     },
     {
       h2: "Notarization and witnessing requirements",
       body: [
-        "Requirements vary by country and individual passport office. US Form DS-3053 must be notarized. This means the signature is witnessed and certified by a notary public. UK applications commonly accept written confirmation to HM Passport Office.",
-        "Always check current government guidance before relying on a travel consent forms template. Requirements for complex cases can vary significantly. Written proof is almost always better than verbal agreements for these formal applications.",
+        "Requirements vary by country and individual passport office. US Form DS-3053 must be notarized, meaning the signature is witnessed and certified by a notary public. UK applications commonly accept written confirmation to HM Passport Office instead.",
+        "Always check current government guidance before relying on a travel consent forms template, since requirements for complex cases can vary significantly and written proof is almost always better than verbal agreement.",
       ],
     },
     {
       h2: "Passport consent versus travel consent",
       body: [
-        "It is easy to conflate these, but they solve different problems. Passport consent authorises the document itself. A minor travel consent form authorises a specific journey on specific dates. It is produced fresh for each trip.",
-        "A signed passport form is not a substitute for a travel letter. Families travelling internationally with a child should expect to need both at different stages. This ensures compliance with both passport issuance and border control requirements.",
+        "It is easy to conflate these, but they solve different problems. Passport consent authorises the document itself; a minor travel consent form authorises a specific journey on specific dates and is produced fresh for each trip.",
+        "A signed passport form is not a substitute for a travel letter. Families travelling internationally with a child should expect to need both at different stages, ensuring compliance with passport issuance and border control requirements alike.",
       ],
     },
   ],
@@ -109,7 +148,7 @@ export const content: PageContent = {
     },
     {
       q: "What is Form DS-3053 and when is it needed?",
-      a: "DS-3053 is a US form for when only one parent appears in person for a minor\'s passport. The absent parent must notarize this form to provide their consent for the application.",
+      a: "DS-3053 is a US form for when only one parent appears in person for a minor's passport. The absent parent must notarize this form to provide their consent for the application.",
     },
     {
       q: "Does HM Passport Office require a notarized consent form?",

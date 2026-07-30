@@ -30,6 +30,7 @@ export function headFor(content: PageContent) {
     faqs: content.faqs,
     breadcrumbs: crumbsFor(content),
     type: "article",
+    hreflang: content.hreflang,
   });
 }
 
@@ -98,7 +99,11 @@ export function ContentPage({ content }: { content: PageContent }) {
 
             {template && (
               <div className="min-w-0">
-                <div className="rounded-2xl border border-ink-border bg-ink-border/20 p-3 backdrop-blur-sm">
+                <div
+                  className="rounded-2xl border border-ink-border bg-ink-border/20 p-3 backdrop-blur-sm"
+                  role="img"
+                  aria-label={content.imageAlt ?? `${template.title} template preview`}
+                >
                   <div className="max-h-[26rem] overflow-hidden rounded-lg">
                     <DocPreview template={template} variant="thumb" />
                   </div>
@@ -184,7 +189,11 @@ export function ContentPage({ content }: { content: PageContent }) {
                 This is the exact layout you get in the PDF and Word downloads.
               </p>
               <div className="mt-6 rounded-2xl border border-border bg-surface p-4 sm:p-8">
-                <div className="mx-auto max-w-2xl shadow-lift">
+                <div
+                  className="mx-auto max-w-2xl shadow-lift"
+                  role="img"
+                  aria-label={content.imageAlt ?? `Sample ${template.title} document`}
+                >
                   <DocPreview template={template} />
                 </div>
               </div>

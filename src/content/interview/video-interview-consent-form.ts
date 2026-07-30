@@ -46,9 +46,11 @@ export const content: PageContent = {
   crumb: "Video interview consent forms",
   siloId: "interview",
   h1: "Video Interview Consent Form: Free Template and Guide",
-  metaTitle: "Video Interview Consent Form — Free Template | ConsentForms.xyz",
+  metaTitle: "Video Interview Consent Form | ConsentForms.xyz",
   metaDescription:
-    "Free video interview consent form covering facial likeness, on-camera appearance, editing and re-cutting, subtitles, thumbnails, still images and blurring options.",
+    "Free video interview consent form covering facial likeness, on-camera appearance, editing, subtitles, thumbnails and blurring options.",
+  primaryKeyword: "video interview consent form",
+  imageAlt: "Video interview consent form covering on-camera likeness and appearance permissions",
   lede: [
     "A video interview consent form deals with the specific fact that video shows a person, not just quotes them. It covers facial likeness, what appears in the background behind the interviewee, how footage can be re-cut, and the secondary uses that come from having a moving image — thumbnails, still frames, subtitles and highlight clips.",
     "This guide covers the visual dimension of recording. It is distinct from [podcast interview consent form](/podcast-interview-consent-form/) needs. Use this to ensure your project has the right permissions.",
@@ -56,7 +58,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Facial likeness is the core permission",
+      h2: "Facial likeness is the core permission in a video interview consent form",
       body: [
         "Consenting to video means consenting to your face and body language being shown. This is more exposing than just audio.",
         "A video interview consent form should make this the first line. It should not be an unstated assumption. Ensure your [interview consent form](/interview-consent-form/) clearly defines visual rights.",

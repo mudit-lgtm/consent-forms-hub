@@ -50,18 +50,20 @@ export const content: PageContent = {
   path: "/informed-interview-consent-form/",
   crumb: "Informed consent",
   siloId: "interview",
-  h1: "Informed Interview Consent Form: Capacity, Comprehension and Disclosure",
-  metaTitle: "Informed Interview Consent Form Guide | ConsentForms.xyz",
+  h1: "Informed Consent Form: Capacity, Comprehension and Disclosure",
+  metaTitle: "Informed Consent Form Guide for Interviews | ConsentForms.xyz",
   metaDescription:
     "A guide to genuinely informed interview consent — capacity, comprehension, voluntariness and risk disclosure — with a template pairing an information sheet and a comprehension check.",
+  primaryKeyword: "informed consent form",
+  imageAlt: "Informed consent form with a comprehension check completed before an interview",
   lede: [
-    "'Informed consent' is a specific standard, not a synonym for 'signed form'. It means the participant had the capacity to decide, was given the information needed to decide, understood that information, and agreed without pressure. A signature can exist without any of those four conditions being met.",
+    "An informed consent form documents a specific standard, not just a signature. It means the participant had the capacity to decide, was given the information needed, understood it, and agreed without pressure. A signature alone can exist without any of those four conditions.",
     "This page focuses on how to build informed consent into an interview process deliberately, rather than assuming a well-written form guarantees it. The downloadable template pairs a consent form with a short comprehension check and a separate information sheet reference.",
   ],
   templates: [template],
   sections: [
     {
-      h2: "The four conditions of informed consent",
+      h2: "The four conditions behind a valid informed consent form",
       list: [
         "Capacity — the person is able to understand and weigh the decision at the time it is made",
         "Disclosure — they have been given the material information about what will happen and why",
@@ -74,10 +76,10 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "Information sheet versus consent form: two different documents",
+      h2: "Information sheet versus informed consent form: two documents",
       body: [
         "Treat the information sheet and the consent form as separate documents. The information sheet explains what the study involves and the risks. The informed interview consent form is short and confirms that the sheet was read.",
-        "Combining the two often produces a form that people skim without reading. Separating them lets the information sheet be thorough while the consent form stays short. If you need help drafting these, see [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
+        "Combining the two often produces a form that people skim without reading. Separating them lets the information sheet be thorough while the [research consent form](/interview-consent-form-for-research/) stays short. If you need help drafting these, see [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
       ],
     },
     {

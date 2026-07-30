@@ -82,7 +82,7 @@ export const content: PageContent = {
       h2: "School and workplace immunisation clinics",
       body: [
         "Mass immunisation sessions run on tight schedules. The form must be quick to complete while capturing vital screening questions. It needs fields for the setting, such as a school class or workplace department.",
-        "This aids record-keeping and follow-up for the occupational health team. For school sessions, forms are usually sent home in advance. They are returned before the day rather than completed on the spot by the child.",
+        "This aids record-keeping and follow-up for the occupational health team. For school sessions, forms are usually sent home in advance, much like a [student consent form](/student-interview-consent-form/) sent ahead of a session. They are returned before the day rather than completed on the spot by the child.",
         "Build in a clear return deadline on covering letters. Treat a missing form as 'no consent given'. This is easier to manage than chasing permission during travel, much like [travel consent forms](/travel-consent-forms/) requirements.",
       ],
     },

@@ -90,7 +90,15 @@ export function buildHead({
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
     ],
-    links: [{ rel: "canonical", href: url }],
+    links: [
+      { rel: "canonical", href: url },
+      ...(hreflang
+        ? [
+            ...TIER1_LOCALES.map((l) => ({ rel: "alternate", hrefLang: l, href: url })),
+            { rel: "alternate", hrefLang: "x-default", href: url },
+          ]
+        : []),
+    ],
     scripts: schemas.map((s) => ({
       type: "application/ld+json",
       children: JSON.stringify(s),

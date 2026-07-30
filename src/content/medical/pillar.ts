@@ -78,7 +78,7 @@ export const content: PageContent = {
       body: [
         "A signature proves that a document was signed. It does not prove that consent was informed or voluntary. Clinicians sometimes rely on the paperwork as if it were the safeguard for the patient.",
         "The safeguard is actually the conversation that the paperwork summaries. Use the form as a checklist during or after the discussion. Include enough detail that the core of the conversation is captured clearly.",
-        "This practice ensures that [informed consent](/medical-consent-forms/) is achieved. It provides a robust record for both the clinic and the patient if questions about the treatment arise later.",
+        "This practice ensures that [informed consent](/medical-consent-forms/general-medical-consent-form/) is achieved. It provides a robust record for both the clinic and the patient if questions about the treatment arise later.",
       ],
     },
     {
@@ -156,7 +156,7 @@ export const content: PageContent = {
     },
     {
       q: "Does consent given before a procedure last forever?",
-      a: "No. Consent relates to specific treatment. If there is a significant delay or the patient\'s condition changes, [informed consent](/medical-consent-forms/) should be confirmed again.",
+      a: "No. Consent relates to specific treatment. If there is a significant delay or the patient\'s condition changes, [informed consent](/medical-consent-forms/general-medical-consent-form/) should be confirmed again.",
     },
     {
       q: "What should happen if a patient cannot read or write?",

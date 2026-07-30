@@ -25,6 +25,12 @@ export interface PageContent {
   siloId: SiloId;
   /** Intro paragraphs above the download card. */
   lede: string[];
+  /** Primary target keyword phrase for this page. */
+  primaryKeyword?: string;
+  /** Alt text for the document preview image (keyword-bearing). */
+  imageAlt?: string;
+  /** Emit tier-1 hreflang alternates (pages with country-specific variants). */
+  hreflang?: boolean;
   /** Zero, one or more downloadable templates. */
   templates?: ConsentTemplate[];
   sections: Section[];

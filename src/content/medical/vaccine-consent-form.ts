@@ -73,9 +73,9 @@ export const content: PageContent = {
     },
     {
       h2: "Allergy checks deserve their own line",
-      body: [
+      body: 
         "A single 'no allergies' tick box is not specific enough for vaccination. Relevant allergies are often narrow, such as egg protein or specific preservatives. Ask directly about reactions to earlier doses of the same vaccine.",
-        "Leave a free-text field for details. Assuming a blank box means 'no' is risky. Anaphylaxis to any vaccine component is a serious concern. The [consent template](/medical-consent-forms/) must make the seriousness of these questions clear.",
+        "Leave a free-text field for details. Assuming a blank box means 'no' is risky. Anaphylaxis to any vaccine component is a serious concern. The [consent template must make the seriousness of these questions clear.",
       ],
     },
     {
@@ -95,23 +95,23 @@ export const content: PageContent = {
     },
     {
       h2: "Recording dose, batch and site every time",
-      body: [
+      body: 
         "The clinical section at the end is not just paperwork. It tracks the vaccine name, batch number, and injection site. If a batch is recalled, this record is the only way to identify recipients.",
-        "Complete it at the time of vaccination, not from memory later. Never leave the batch number blank. This ensures the [informed consent](/medical-consent-forms/) process includes a complete trail of the specific medical intervention received.",
+        "Complete it at the time of vaccination, not from memory later. Never leave the batch number blank. This ensures the [informed consent process includes a complete trail of the specific medical intervention received.",
       ],
     },
     {
       h2: "What to do about the observation period",
-      body: [
+      body: 
         "Most protocols recommend a short observation period after injection. This is commonly around 15 minutes. It helps catch rare cases of immediate allergic reactions in the clinical setting.",
-        "Include this as a tick box on the consent form. Note the time the patient left the clinic. It demonstrates that the safety step was offered and taken. This is a best practice for [medical consent](/medical-consent-forms/) sessions.",
+        "Include this as a tick box on the consent form. Note the time the patient left the clinic. It demonstrates that the safety step was offered and taken. This is a best practice for [medical consent sessions.",
       ],
     },
   ],
-  faqs: [
+  faqs: 
     {
       q: "Can a vaccine be given if a screening question is answered 'yes'?",
-      a: "Often yes, once discussed. A 'yes' answer should prompt a short conversation with the vaccinator rather than an automatic refusal in the [informed consent](/medical-consent-forms/) process.",
+      a: "Often yes, once discussed. A 'yes' answer should prompt a short conversation with the vaccinator rather than an automatic refusal in the [informed consent process.",
     },
     {
       q: "Does a parent need to be present for a school vaccination?",
@@ -127,11 +127,11 @@ export const content: PageContent = {
     },
     {
       q: "Is a verbal consent enough for a routine flu jab at work?",
-      a: "It is common, but a written [medical consent form](/medical-consent-forms/) is stronger evidence. It ensures screening questions were asked and provides a batch record for your personal health history.",
+      a: "It is common, but a written medical consent form is stronger evidence. It ensures screening questions were asked and provides a batch record for your personal health history.",
     },
     {
       q: "Do the screening questions differ between vaccines?",
-      a: "Yes. Some vaccines have specific extra questions about pregnancy or specific allergies. Adapt the screening section of the [consent template](/medical-consent-forms/) to the vaccine being offered.",
+      a: "Yes. Some vaccines have specific extra questions about pregnancy or specific allergies. Adapt the screening section of the consent template to the vaccine being offered.",
     },
   ],
 };

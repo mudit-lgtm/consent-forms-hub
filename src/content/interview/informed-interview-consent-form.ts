@@ -75,8 +75,8 @@ export const content: PageContent = {
     },
     {
       h2: "Information sheet versus consent form: two different documents",
-      body: [
-        "Treat the information sheet and the consent form as separate documents. The information sheet explains what the study involves and the risks. The [informed interview consent form](/informed-interview-consent-form/) is short and confirms that the sheet was read.",
+      body: 
+        "Treat the information sheet and the consent form as separate documents. The information sheet explains what the study involves and the risks. The [informed interview consent form is short and confirms that the sheet was read.",
         "Combining the two often produces a form that people skim without reading. Separating them lets the information sheet be thorough while the consent form stays short. If you need help drafting these, see [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
       ],
     },

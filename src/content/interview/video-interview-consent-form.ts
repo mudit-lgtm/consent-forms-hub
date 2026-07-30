@@ -54,12 +54,12 @@ export const content: PageContent = {
     "This guide covers the visual dimension of recording. It is distinct from [podcast interview consent form](/podcast-interview-consent-form/) needs. Use this to ensure your project has the right permissions.",
   ],
   templates: [template],
-  sections: [
+  sections: 
     {
       h2: "Facial likeness is the core permission",
       body: [
         "Consenting to video means consenting to your face and body language being shown. This is more exposing than just audio.",
-        "A [video interview consent form](/video-interview-consent-form/) should make this the first line. It should not be an unstated assumption. Ensure your [interview consent form](/interview-consent-form/) clearly defines visual rights.",
+        "A [video interview consent form should make this the first line. It should not be an unstated assumption. Ensure your [interview consent form](/interview-consent-form/) clearly defines visual rights.",
       ],
     },
     {

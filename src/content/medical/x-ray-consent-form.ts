@@ -75,9 +75,9 @@ export const content: PageContent = {
     },
     {
       h2: "Paediatric imaging safeguards",
-      body: [
+      body: 
         "Children are more radiosensitive than adults. Their tissues are still developing, and they have more years for potential risks to manifest. Radiography practice adjusts exposure for a child\'s size. This provides reassurance for parents.",
-        "The [consent template](/medical-consent-forms/) can mention these adjustments. Parents are often invited to stay with the child. They may be asked to wear a protective apron. Include a line for this on the form to document the arrangement.",
+        "The [consent template can mention these adjustments. Parents are often invited to stay with the child. They may be asked to wear a protective apron. Include a line for this on the form to document the arrangement.",
       ],
     },
     {
@@ -89,23 +89,23 @@ export const content: PageContent = {
     },
     {
       h2: "Tracking cumulative exposure over time",
-      body: [
-        "A single X-ray carries negligible risk. However, frequent imaging over years can accumulate a more meaningful dose. Patients should mention recent CT scans or radiotherapy from other providers. This is a vital part of [informed consent](/medical-consent-forms/).",
+      body: 
+        "A single X-ray carries negligible risk. However, frequent imaging over years can accumulate a more meaningful dose. Patients should mention recent CT scans or radiotherapy from other providers. This is a vital part of [informed consent.",
         "Noting these on the form helps the radiographer justify the new scan. Departments cannot always see imaging from other providers. Sharing this history helps maintain a safe lifetime radiation profile for the patient.",
       ],
     },
     {
       h2: "Verbal consent for routine X-rays",
-      body: [
-        "Verbal consent is standard for low-dose examinations. A [medical consent form](/medical-consent-forms/) is often reserved for higher-dose scans or paediatric cases. It is also useful when pregnancy status is uncertain.",
+      body: 
+        "Verbal consent is standard for low-dose examinations. A [medical consent form is often reserved for higher-dose scans or paediatric cases. It is also useful when pregnancy status is uncertain.",
         "Match the formality to the risk involved. Written forms provide a documented record of the safety conversation. This is helpful if questions about radiation exposure arise later in the patient\'s care journey.",
       ],
     },
   ],
-  faqs: [
+  faqs: 
     {
       q: "Do I need to sign a consent form for every X-ray?",
-      a: "No. Most low-dose X-rays are consented to verbally. A written [medical consent form](/medical-consent-forms/) is used for higher-dose exams, children, or cases involving pregnancy checks.",
+      a: "No. Most low-dose X-rays are consented to verbally. A written [medical consent form is used for higher-dose exams, children, or cases involving pregnancy checks.",
     },
     {
       q: "Is it safe to have a chest X-ray if I might be pregnant?",
@@ -113,11 +113,11 @@ export const content: PageContent = {
     },
     {
       q: "Are dental X-rays as risky as medical X-rays?",
-      a: "No. Dental X-rays involve a much smaller dose. Dental practices often fold this into a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) rather than using standalone documents.",
+      a: "No. Dental X-rays involve a much smaller dose. Dental practices often fold this into a general medical consent form rather than using standalone documents.",
     },
     {
       q: "Can a parent stay in the room during a child's X-ray?",
-      a: "Usually yes. Parents are encouraged to stay for reassurance. They will be asked to wear lead aprons for protection. This should be recorded on the [consent template](/medical-consent-forms/).",
+      a: "Usually yes. Parents are encouraged to stay for reassurance. They will be asked to wear lead aprons for protection. This should be recorded on the consent template.",
     },
     {
       q: "Why does the form ask about recent scans elsewhere?",
@@ -125,7 +125,7 @@ export const content: PageContent = {
     },
     {
       q: "What happens if I decline an X-ray recommended by my doctor?",
-      a: "You are entitled to decline. The clinician will discuss alternatives and the implications of not having the scan. This is a key part of your [informed consent](/medical-consent-forms/) rights.",
+      a: "You are entitled to decline. The clinician will discuss alternatives and the implications of not having the scan. This is a key part of your informed consent rights.",
     },
   ],
 };

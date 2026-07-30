@@ -67,8 +67,8 @@ export const content: PageContent = {
         "Screening tests such as blood pressure or standard blood tests",
         "Straightforward minor procedures under local anaesthetic",
       ],
-      after: [
-        "The common thread is that none of these carries a realistic chance of significant harm. As soon as a procedure moves outside that description, this [informed consent](/medical-consent-forms/) tool is wrong.",
+      after: 
+        "The common thread is that none of these carries a realistic chance of significant harm. As soon as a procedure moves outside that description, this [informed consent tool is wrong.",
       ],
     },
     {
@@ -110,16 +110,16 @@ export const content: PageContent = {
     },
     {
       h2: "Keeping the form current",
-      body: [
+      body: 
         "A form signed at registration does not stay valid indefinitely. Treat it as a baseline understanding of routine care. Confirm consent afresh, verbally and in notes, for anything new or unusual.",
-        "This is true if the patient\'s circumstances have changed. It is also important if the proposed care carries new risks. Regular updates ensure the [medical consent forms](/medical-consent-forms/) on file remain accurate and legally sound.",
+        "This is true if the patient\'s circumstances have changed. It is also important if the proposed care carries new risks. Regular updates ensure the [medical consent forms on file remain accurate and legally sound.",
       ],
     },
   ],
-  faqs: [
+  faqs: 
     {
       q: "Can a general medical consent form cover an entire course of treatment?",
-      a: "It can cover similar, low-risk appointments, but each new problem or change in plan should prompt a fresh confirmation of [informed consent](/medical-consent-forms/).",
+      a: "It can cover similar, low-risk appointments, but each new problem or change in plan should prompt a fresh confirmation of [informed consent.",
     },
     {
       q: "Do I need a witness signature on a general medical consent form?",
@@ -127,7 +127,7 @@ export const content: PageContent = {
     },
     {
       q: "Is verbal consent enough for most GP appointments?",
-      a: "Yes. Most routine consultations rely on verbal or implied consent. A written [medical consent form](/medical-consent-forms/) is most useful for standing arrangements or documented baselines.",
+      a: "Yes. Most routine consultations rely on verbal or implied consent. A written medical consent form is most useful for standing arrangements or documented baselines.",
     },
     {
       q: "What happens if a patient signs the general form but then refuses a specific test?",
@@ -139,7 +139,7 @@ export const content: PageContent = {
     },
     {
       q: "Can this form be used in a private clinic as well as the NHS?",
-      a: "Yes. The structure works in both settings. Private clinics should add details about fees and cancellation terms to the [consent template](/medical-consent-forms/) as needed.",
+      a: "Yes. The structure works in both settings. Private clinics should add details about fees and cancellation terms to the consent template as needed.",
     },
   ],
 };

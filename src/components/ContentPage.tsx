@@ -189,7 +189,11 @@ export function ContentPage({ content }: { content: PageContent }) {
                 This is the exact layout you get in the PDF and Word downloads.
               </p>
               <div className="mt-6 rounded-2xl border border-border bg-surface p-4 sm:p-8">
-                <div className="mx-auto max-w-2xl shadow-lift">
+                <div
+                  className="mx-auto max-w-2xl shadow-lift"
+                  role="img"
+                  aria-label={content.imageAlt ?? `Sample ${template.title} document`}
+                >
                   <DocPreview template={template} />
                 </div>
               </div>

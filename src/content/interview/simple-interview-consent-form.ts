@@ -32,99 +32,104 @@ export const content: PageContent = {
     "A stripped-down one-page interview consent form for quick, low-risk situations, with guidance on what can safely be cut, plain-language wording, and when a simple form is not enough.",
   lede: [
     "Not every interview needs a multi-page form with a dozen tick boxes. A short conversation for a local newsletter, a quick vox pop, or a five-minute chat for an internal case study can often be covered by a single page with three or four lines on it, as long as those lines cover the essentials.",
-    "This page sets out a genuinely short template, explains exactly what it is safe to leave out, and — just as importantly — flags the situations where a simple form is the wrong tool and you should step up to a fuller one.",
+    "This guide provides a genuinely short template. It explains what is safe to leave out and flags situations where you should step up to a fuller [interview consent form](/interview-consent-form/).",
   ],
   templates: [template],
   sections: [
     {
       h2: "When a one-page form is enough",
       body: [
-        "A simple form is appropriate when the interview is low-risk, brief, on an everyday topic, and the participant is an adult who can straightforwardly weigh up what they are agreeing to. The test is not the length of the interview but the stakes: a five-minute chat about a sensitive medical experience is not low-risk just because it is short.",
+        "A simple form is appropriate when the interview is low-risk and brief. The participant should be an adult who can weigh up what they are agreeing to.",
+        "The test is the stakes, not just length. A short chat about a sensitive [general medical consent form](/medical-consent-forms/general-medical-consent-form/) topic is never low-risk. Use short forms for non-sensitive topics.",
       ],
       list: [
         "Vox pops and short opinion quotes for local media",
-        "Quick customer or user feedback interviews with no sensitive content",
-        "Internal case-study interviews with colleagues about everyday work topics",
-        "Short community or event interviews where quotes will be lightly used",
+        "Quick customer feedback interviews with no sensitive content",
+        "Internal case-study interviews with colleagues about work",
+        "Short community event interviews where quotes are lightly used",
       ],
     },
     {
       h2: "What can safely be cut",
       body: [
-        "The full template on the pillar page includes clauses for situations a simple interview will rarely encounter. Cutting them is reasonable when they genuinely do not apply, not as a shortcut to avoid writing them.",
+        "The full [interview consent form sample](/interview-consent-form-sample/) includes clauses for complex situations. Cutting them is reasonable when they do not apply, not just as a shortcut.",
+        "You must still ensure that the participant understands their rights. This is the core of [informed interview consent form](/informed-interview-consent-form/) principles, regardless of document length.",
       ],
       list: [
-        "Separate video recording permission, if you are only ever taking audio or notes",
-        "A detailed storage and destruction schedule, if you are not retaining recordings beyond immediate use",
-        "A formal withdrawal deadline clause, replaced with a simple verbal understanding that they can ask you not to use their comments before publication",
-        "Separate interviewer signature and organisational letterhead, for informal or internal interviews",
+        "Separate video recording permission if taking audio only",
+        "Detailed storage schedules if not retaining recordings",
+        "Formal withdrawal deadlines replaced with verbal understanding",
+        "Separate interviewer signature for informal internal chats",
       ],
       after: [
-        "What should never be cut, even from a one-page form, is the participant's agreement to take part, their understanding that they can stop, and clarity about whether they will be recorded and quoted.",
+        "What should never be cut is the participant\'s agreement to take part. They must understand they can stop at any time. Clarity about recording and quoting remains essential.",
       ],
     },
     {
       h2: "Plain-language wording that still does the job",
       body: [
-        "A simple form should read like something you would actually say out loud, not a shrunken version of legal phrasing. Short, direct sentences carry the same weight as longer clauses and are far more likely to be read properly in the time available.",
+        "A simple form should read like something you would actually say. Short, direct sentences carry the same weight as longer clauses. They are more likely to be read properly.",
+        "Reviewing [how to write an interview consent form](/how-to-write-an-interview-consent-form/) can help you simplify the language further without losing the legal or ethical intent of the document.",
       ],
       list: [
-        "Instead of 'I hereby consent to the utilisation of my responses' — write 'I agree that my answers can be used.'",
-        "Instead of 'I acknowledge that participation is voluntary and may be terminated at my discretion' — write 'I know I can stop at any time.'",
-        "Instead of 'Identifying information may be redacted at the discretion of the interviewer' — write 'You will not be named unless you say that's okay.'",
+        "Instead of \'I hereby consent to the utilisation\' — write \'I agree my answers can be used.\'",
+        "Instead of \'Participation is voluntary\' — write \'I know I can stop at any time.\'",
+        "Instead of \'Identifying information may be redacted\' — write \'You will not be named.\'",
       ],
     },
     {
-      h2: "Verbal consent on the record, without paper",
+      h2: "Verbal consent on the record",
       body: [
-        "For very quick interviews — a street interview, a phone call, a doorstep conversation — even a one-page paper form can be impractical. In these cases, record a short verbal consent statement at the start of the audio instead: state your name and purpose, ask whether they agree to be recorded and quoted, and get a clear spoken 'yes' on the recording.",
-        "Keep a brief written note afterwards — date, name if given, and what was agreed — so there is a record independent of the recording itself. This is not a lesser form of consent; it is the same information captured through a different, faster medium.",
+        "For very quick interviews, even a one-page paper form can be impractical. In these cases, record a short verbal consent statement at the start of the audio.",
+        "State your name and purpose clearly. Ask whether they agree to be recorded and quoted. Get a clear spoken \'yes\' on the recording before proceeding with questions.",
+        "Keep a brief written note afterwards. Note the date, name, and what was agreed. This is a record independent of the recording itself, providing extra security for your files.",
       ],
     },
     {
       h2: "When a simple form is not enough",
       body: [
-        "Step up to a fuller form as soon as any of the following apply. Using a simple form in these situations is the most common cause of later disputes, because the participant was never told about a risk or use that later became relevant.",
+        "Step up to a fuller form as soon as the situation becomes complex. Simple forms in sensitive situations are common causes of later disputes because risks weren\'t explained.",
       ],
       list: [
-        "The topic is sensitive — health, trauma, legal trouble, family conflict, employment disputes",
-        "The interview will be published or broadcast widely, rather than used internally or quietly",
-        "You are collecting data for a formal research project or anything requiring ethics approval",
-        "The participant is a minor or may lack capacity to consent",
-        "You plan to keep the recording for an extended period or use it for more than one purpose",
+        "Sensitive topics like health, trauma, or legal trouble",
+        "Interviews published widely rather than used internally",
+        "Data for formal research requiring ethics approval",
+        "Participants who are minors or lack capacity to consent",
+        "Keeping the recording for an extended period",
       ],
     },
     {
-      h2: "A middle ground: adding one clause without losing brevity",
+      h2: "A middle ground: adding one clause",
       body: [
-        "If your interview is mostly low-risk but touches on one sensitive point, you do not need to switch to the full template. Add a single extra line addressing that one issue — for example, an explicit note that a particular topic can be skipped — while keeping the rest of the form short.",
+        "If your interview is mostly low-risk but touches on one sensitive point, you don\'t need a full template. Add a single extra line addressing that one specific issue.",
+        "For example, add a note that a particular topic can be skipped. This maintains the brevity of the form while still providing the necessary protections for the participant.",
       ],
     },
   ],
   faqs: [
     {
       q: "Is a one-page consent form legally weaker than a longer one?",
-      a: "Not inherently. What matters is whether it covers agreement to take part, understanding that participation is voluntary, and clarity about recording and quoting. A short form that covers those clearly is stronger than a long form full of vague or generic language.",
+      a: "Not inherently. What matters is covering agreement, voluntariness, and clarity about recording. Clear language is often stronger than vague legalese.",
     },
     {
       q: "Can I use a simple form for a research interview?",
-      a: "Usually not on its own. Most ethics committees and institutions require the fuller set of elements — storage, retention, withdrawal deadlines and named contacts — so a simple one-page form is better suited to journalism, internal work and casual interviews rather than formal research.",
+      a: "Usually not. Ethics committees require more detail on storage, retention, and withdrawal. Simple forms are better for journalism and internal use.",
     },
     {
       q: "What if a participant asks a question the simple form doesn't cover?",
-      a: "Answer it verbally and, if it is significant, add a short handwritten note to the form recording the question and your answer. If the same question comes up repeatedly, that is a sign the form itself needs an extra line rather than relying on verbal explanations each time.",
+      a: "Answer it verbally and add a handwritten note to the form. If it comes up often, add a new line to your template.",
     },
     {
       q: "Should a simple form still have a date field?",
-      a: "Yes. A date costs nothing to include and is often the only way to establish when consent was given if a dispute arises later, particularly for interviews conducted quickly or informally with no other paper trail.",
+      a: "Yes. A date establishes when consent was given. This is vital if a dispute arises later, especially for informal interviews.",
     },
     {
-      q: "Is verbal consent recorded on tape enough on its own, with no written note?",
-      a: "It is enough for many low-risk situations, but keeping a brief separate written note is still worthwhile. If the recording is ever lost, corrupted, or excerpted in a way that cuts the consent statement, the note is your only remaining evidence that consent was given.",
+      q: "Is verbal consent recorded on tape enough on its own?",
+      a: "It is enough for low-risk situations, but a separate written note is worthwhile in case the recording is lost or corrupted.",
     },
     {
       q: "Can I upgrade a simple form mid-interview if the conversation turns sensitive?",
-      a: "Yes, and you should. Pause, explain that the topic has moved into more sensitive territory, and confirm verbally that the participant is still comfortable continuing on that basis. Note the pause and the participant's response, even if you do not have a fuller form to hand.",
+      a: "Yes. Pause and explain the shift. Confirm verbally that the participant is comfortable continuing and note their response.",
     },
   ],
 };

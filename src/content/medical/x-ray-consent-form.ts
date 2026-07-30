@@ -61,68 +61,71 @@ export const content: PageContent = {
     {
       h2: "Why ionising radiation changes the consent conversation",
       body: [
-        "Unlike many routine medical procedures, an X-ray exposes the patient to a small dose of ionising radiation, which carries a very small statistical increase in lifetime cancer risk. For the vast majority of individual examinations this risk is tiny compared to the diagnostic benefit, which is why referrers are expected to justify each request against that benefit before it is carried out. The consent form should reflect this by stating plainly that the referring clinician has already weighed benefit against risk, rather than asking the patient to make that judgement unassisted in the corridor before the scan.",
-        "What the form should not do is either minimise the radiation entirely (implying it is identical to, say, an ultrasound) or overstate it in a way that causes unnecessary anxiety about a routine, low-dose examination such as a limb or chest X-ray.",
+        "X-rays involve small doses of ionising radiation. This carries a tiny statistical increase in lifetime cancer risk. Referrers justify each request against the diagnostic benefit. This follows [informed medical consent](/medical-consent-forms/) best practices.",
+        "The form should state that the clinician has weighed benefit against risk. Do not ask the patient to make this judgement alone. Provide honest, proportionate information. Avoid minimizing or overstating the radiation risks for routine chest X-rays.",
+        "Clear communication is as important here as it is in a [focus group interview consent form](/focus-group-interview-consent-form/) setting. It ensures participants or patients feel respected and informed about the procedures they undergo.",
       ],
     },
     {
-      h2: "The pregnancy check, and when it genuinely matters",
+      h2: "The pregnancy check and when it matters",
       body: [
-        "Pregnancy screening before an X-ray matters because a developing fetus is more sensitive to radiation than an adult, particularly for examinations of the abdomen or pelvis where the fetus would be in or near the direct beam. For examinations well away from the abdomen and pelvis — a hand, a chest, a skull — the risk to a fetus is negligible even if the patient turns out to be pregnant, and many departments do not require a pregnancy question for these examinations under local protocol.",
-        "Where the question does apply, it should be a genuine check rather than a box ticked reflexively: ask directly, note the date of the last menstrual period if there is any uncertainty, and be prepared to postpone or adapt the examination (for example, using additional shielding, or switching to a non-ionising alternative such as ultrasound where clinically appropriate) if pregnancy cannot be ruled out and the area imaged is relevant.",
+        "Pregnancy screening is vital before an X-ray. A developing fetus is sensitive to radiation, especially during abdomen or pelvis exams. For hand or chest X-rays, the risk is negligible even if the patient is pregnant.",
+        "Where the question applies, it should be a genuine check. Note the date of the last menstrual period if uncertain. Be prepared to postpone the scan or use a non-ionising alternative like ultrasound. This is part of a [general medical consent form](/medical-consent-forms/general-medical-consent-form/) screening process.",
       ],
     },
     {
-      h2: "Paediatric imaging: smaller doses, different reassurance",
+      h2: "Paediatric imaging safeguards",
       body: [
-        "Children are more radiosensitive than adults for a given dose, largely because they have more remaining years of life in which a small increased risk could theoretically manifest, and because some of their tissues are still developing. Good paediatric radiography practice adjusts exposure factors for a child's size, which the consent form can usefully mention, since it reassures parents that a technique is not simply a scaled-down version of an adult protocol but genuinely dose-adjusted.",
-        "Parents are often invited to stay with a child during the examination for reassurance, and will usually be offered (or expected to wear) a protective apron if remaining in the room. Include a line for this on the paediatric section of the form so the arrangement is agreed and recorded rather than negotiated informally in the room.",
+        "Children are more radiosensitive than adults. Their tissues are still developing, and they have more years for potential risks to manifest. Radiography practice adjusts exposure for a child\'s size. This provides reassurance for parents.",
+        "The consent template can mention these adjustments. Parents are often invited to stay with the child. They may be asked to wear a protective apron. Include a line for this on the form to document the arrangement.",
       ],
     },
     {
-      h2: "Dental radiographs versus medical imaging department X-rays",
+      h2: "Dental radiographs versus medical imaging",
       body: [
-        "A routine dental bitewing or periapical X-ray uses a dose so small it is often compared to a few hours of everyday background radiation, and dental practices typically manage consent through a simpler process integrated into general treatment consent, rather than a dedicated standalone form for every image taken during a check-up. A medical imaging department X-ray — chest, abdomen, skeletal survey — usually involves a somewhat higher dose per exposure, a referral from a doctor rather than a dentist, and a more formal justification process, which is why a dedicated consent step is more commonly used outside dentistry.",
-        "Where a dental practice does use a broader treatment consent form covering X-rays as one line item among many, it is still good practice to ask the pregnancy question separately for any dental X-ray involving the jaw close to term pregnancy, even though the direct risk is negligible — mainly for patient reassurance rather than genuine dose concern.",
+        "A [dental treatment consent form](/medical-consent-forms/dental-treatment-consent-form/) often covers routine X-rays. These doses are very small, similar to a few hours of background radiation. Medical department X-rays usually involve higher doses and formal justification.",
+        "Medical scans require a doctor\'s referral. The process is more formal than a routine dental check-up. Even in dentistry, it is good practice to ask about pregnancy for jaw X-rays close to term. This is mainly for patient reassurance.",
       ],
     },
     {
       h2: "Tracking cumulative exposure over time",
       body: [
-        "A single X-ray carries negligible individual risk, but patients who undergo frequent imaging — for chronic conditions, ongoing monitoring, or repeated attendances across different providers — can accumulate a more meaningful cumulative dose over years. Asking patients to mention recent X-rays, CT scans or radiotherapy from elsewhere, and noting it on the form, helps a radiographer or referrer factor this into the justification for a new examination, even though individual departments cannot always see imaging carried out by other providers.",
+        "A single X-ray carries negligible risk. However, frequent imaging over years can accumulate a more meaningful dose. Patients should mention recent CT scans or radiotherapy from other providers. This is a vital part of informed consent.",
+        "Noting these on the form helps the radiographer justify the new scan. Departments cannot always see imaging from other providers. Sharing this history helps maintain a safe lifetime radiation profile for the patient.",
       ],
     },
     {
-      h2: "Verbal consent is standard for most routine X-rays",
+      h2: "Verbal consent for routine X-rays",
       body: [
-        "For many quick, low-dose examinations, verbal consent confirmed at the time is standard practice rather than a signed form for every single image — a written form of the kind on this page tends to be reserved for higher-dose examinations, paediatric cases, or situations (such as uncertain pregnancy status) where a documented record is genuinely useful. Match the level of formality to the examination rather than defaulting to a full written form for every routine X-ray.",
+        "Verbal consent is standard for low-dose examinations. A medical consent form is often reserved for higher-dose scans or paediatric cases. It is also useful when pregnancy status is uncertain.",
+        "Match the formality to the risk involved. Written forms provide a documented record of the safety conversation. This is helpful if questions about radiation exposure arise later in the patient\'s care journey.",
       ],
     },
   ],
   faqs: [
     {
       q: "Do I need to sign a consent form for every X-ray?",
-      a: "No. Most routine, low-dose X-rays are consented to verbally at the time, with the conversation and agreement simply noted in the patient's record. A written form of the kind on this page is more commonly used for higher-dose examinations, paediatric imaging, or cases involving a pregnancy check that needs a documented answer.",
+      a: "No. Most low-dose X-rays are consented to verbally. A written medical consent form is used for higher-dose exams, children, or cases involving pregnancy checks.",
     },
     {
-      q: "Is it safe to have a chest or limb X-ray if I might be pregnant?",
-      a: "For examinations well away from the abdomen and pelvis, the risk to a fetus is negligible even if pregnancy is later confirmed. The pregnancy question matters most for examinations of the abdomen, pelvis or lower spine, where the fetus could be in or near the direct beam.",
+      q: "Is it safe to have a chest X-ray if I might be pregnant?",
+      a: "Yes, for areas far from the abdomen and pelvis. The risk to a fetus is negligible. The pregnancy question is most critical for scans of the lower spine or pelvis.",
     },
     {
       q: "Are dental X-rays as risky as medical X-rays?",
-      a: "No. A routine dental bitewing or periapical X-ray involves a very small fraction of the dose of most medical imaging department examinations, which is one reason dental practices typically fold X-ray consent into general treatment consent rather than using a separate dedicated form for each image.",
+      a: "No. Dental X-rays involve a much smaller dose. Dental practices often fold this into a general medical consent form rather than using standalone documents.",
     },
     {
       q: "Can a parent stay in the room during a child's X-ray?",
-      a: "Usually yes, and it is often actively encouraged for reassurance, though the parent will normally be asked to wear a protective apron if remaining close to the beam during the exposure. This should be agreed and recorded on the consent form rather than decided informally on the day.",
+      a: "Usually yes. Parents are encouraged to stay for reassurance. They will be asked to wear lead aprons for protection. This should be recorded on the consent template.",
     },
     {
       q: "Why does the form ask about recent scans elsewhere?",
-      a: "It helps the referrer or radiographer factor in cumulative radiation exposure when deciding whether a new X-ray is justified, since departments cannot always see imaging carried out by other providers. It is a proportionality check, not a reason to refuse a clinically necessary examination.",
+      a: "It helps track cumulative radiation exposure. This ensures the new X-ray is justified against the total dose you have received across different healthcare providers.",
     },
     {
-      q: "What happens if I decline an X-ray my doctor has recommended?",
-      a: "You are entitled to decline, and the clinician should discuss alternative ways to investigate your condition where they exist, along with the implications of not having the imaging. This should be recorded clearly in your notes, similar to declining any other recommended investigation.",
+      q: "What happens if I decline an X-ray recommended by my doctor?",
+      a: "You are entitled to decline. The clinician will discuss alternatives and the implications of not having the scan. This is a key part of your informed consent rights.",
     },
   ],
 };

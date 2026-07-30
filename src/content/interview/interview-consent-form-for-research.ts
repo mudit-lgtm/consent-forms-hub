@@ -61,23 +61,19 @@ export const content: PageContent = {
     {
       h2: "Why research consent forms are paired with an information sheet",
       body: [
-        "Most ethics committees expect two documents, not one. The participant information sheet is where you explain the study in full: background, what taking part involves, risks, benefits, and contact details for complaints. The consent form is deliberately short — a list of statements the participant ticks and signs to confirm they have read the sheet and agree to specific uses of their data.",
-        "Keeping the two separate avoids a common failure mode: consent forms that try to explain the whole study and end up too dense to read carefully. A participant who signs a two-page wall of text has not necessarily understood it. A participant who ticks eight short, specific boxes almost certainly has.",
+        "Most ethics committees expect two documents, not one. The participant information sheet is where you explain the study in full. The [interview consent form](/interview-consent-form/) is deliberately short.",
+        "It consists of a list of statements the participant ticks and signs. This confirms they have read the sheet and agree to specific uses of their data. This approach is standard for an [informed interview consent form](/informed-interview-consent-form/) in academic settings.",
+        "Keeping the two separate avoids forms that are too dense to read. A participant who ticks eight short, specific boxes has likely understood the terms better than one reading a two-page wall of text.",
       ],
     },
     {
-      h2: "Naming the data controller",
+      h2: "Naming the data controller and disclosing funding",
       body: [
-        "Under data protection law, someone has to be identifiable as the party responsible for the participant's personal data — usually the university or research institution employing the principal investigator, not the researcher personally. Name this organisation on the form itself, not just in the information sheet, since the form is the document participants are most likely to keep.",
-      ],
-    },
-    {
-      h2: "Disclosing funding and sponsorship",
-      body: [
-        "If the study is funded — by a research council, a charity, a commercial sponsor, or an internal grant — say so on the form. Funding source can affect how a participant feels about taking part, particularly if the funder has a commercial interest in the findings. Disclosure here is a matter of transparency, not just good practice for publication.",
+        "Under data protection law, someone must be the party responsible for the participant\'s personal data. This is usually the university or research institution. Name this organisation on the form itself, not just in the sheet.",
+        "If the study is funded by a charity or a commercial sponsor, say so. Funding source can affect how a participant feels about taking part. This level of transparency is often required for a valid [irb interview consent form](/irb-interview-consent-form/) submission.",
       ],
       list: [
-        "Name the funder or sponsor explicitly, even if the amount is confidential",
+        "Name the funder or sponsor explicitly",
         "Note any commercial interest the funder has in the outcome",
         "State whether the funder will see identifiable data or only aggregated findings",
       ],
@@ -85,58 +81,54 @@ export const content: PageContent = {
     {
       h2: "Describing research outputs specifically",
       body: [
-        "Vague language such as 'the results may be published' tells a participant almost nothing useful. Be specific: a doctoral thesis deposited in a repository, a peer-reviewed article, a conference presentation, an internal report to the funder. Each of these has different reach and permanence, and participants may feel differently about each.",
+        "Vague language such as 'results may be published' is not helpful. Be specific about intended outputs like a doctoral thesis, a peer-reviewed article, or a conference presentation. Each has different reach and permanence.",
+        "If you are conducting professional research, such as a [ux interview consent form](/ux-interview-consent-form/), specify if findings will be shared internally or publicly. Participants may feel differently about a private report versus an open-access paper.",
       ],
       list: [
         "Peer-reviewed journal articles or book chapters",
-        "Conference presentations, which may include slides shown to an audience",
-        "Public reports or policy briefings",
-        "Thesis or dissertation text, often deposited in an open repository",
+        "Conference presentations and public reports",
+        "Thesis or dissertation text in an open repository",
       ],
     },
     {
-      h2: "Study aims: enough detail to be meaningful",
+      h2: "Study aims and data archiving",
       body: [
-        "The consent form does not need the full literature review, but the one or two sentences it does contain should be specific enough that a participant understands what kind of conclusions the study is aiming for, not just the topic area. 'A study about workplace communication' is thin. 'A study examining how remote teams handle disagreement, to inform management training materials' gives the participant something real to consent to.",
-      ],
-    },
-    {
-      h2: "Archiving data for future research",
-      body: [
-        "Many funders and institutions now expect anonymised data to be archived and made available for secondary use by other researchers. This is a separate permission from taking part in the current study, and it should have its own tick box. Explain, briefly, what archiving means in practice — where the data will sit, who can request access, and whether it will be fully anonymised or only pseudonymised.",
+        "The consent form should contain a few sentences that are specific enough that a participant understands the study\'s goals. 'A study examining remote teams' is better than 'a study about workplace communication'.",
+        "Many institutions now expect anonymised data to be archived. This is a separate permission from taking part in the current study. Unlike [travel consent forms](/travel-consent-forms/), research data may be reused by others for years.",
       ],
     },
     {
       h2: "Legal basis and data protection detail",
       body: [
-        "Public institutions typically rely on 'public task' or 'public interest' as their legal basis for processing research data; some private or charitable bodies rely on legitimate interests. Whichever applies, state it, along with retention periods and storage location. This section satisfies both the ethics reviewer and, separately, your institution's data protection obligations.",
+        "Public institutions typically rely on 'public task' as their legal basis for processing research data. Whichever applies, state it, along with retention periods and storage location. This satisfies both ethics reviewers and data protection officers.",
+        "Ensuring these details are present protects the integrity of your research. It also provides participants with a clear understanding of their rights under current data protection legislation. Always keep a copy of the signed form for your records.",
       ],
     },
   ],
   faqs: [
     {
       q: "Do I need both a participant information sheet and a consent form?",
-      a: "For most academic and funded research, yes. Ethics committees generally expect the information sheet to carry the full explanation of the study and the consent form to carry only the short, specific statements the participant agrees to. Submitting a consent form without an accompanying information sheet is a common reason for ethics applications being sent back.",
+      a: "For most academic and funded research, yes. Ethics committees expect the sheet to carry the full explanation and the form to carry only the short statements the participant agrees to.",
     },
     {
       q: "Who counts as the data controller on a university study?",
-      a: "Usually the university or research institution itself, not the individual researcher, since the institution holds ultimate responsibility for how personal data is processed. Confirm the exact wording your institution's data protection office expects, as some prefer the faculty or department to be named alongside the university.",
+      a: "Usually the university or research institution itself. Confirm the exact wording your institution\'s data protection office expects before finalizing your forms.",
     },
     {
       q: "Do I have to disclose the exact grant amount?",
-      a: "No. What matters for consent purposes is that the participant knows who funded the work and whether that funder has an interest in the outcome. The specific sum is rarely relevant to their decision and is not typically required on the form itself.",
+      a: "No. What matters is that the participant knows who funded the work and whether that funder has an interest in the outcome. The specific sum is rarely relevant.",
     },
     {
       q: "Can I reuse the same consent form for a follow-up study?",
-      a: "Only if the follow-up covers the same purposes, outputs and data uses that the original form described. A genuinely new study, even with the same participants, needs its own consent process, since the original form did not cover it.",
+      a: "Only if the follow-up covers the same purposes and outputs described originally. A genuinely new study needs its own consent process.",
     },
     {
       q: "What if a participant agrees to the interview but not to data archiving?",
-      a: "That is a normal and manageable outcome if you have used separate tick boxes. Include their interview material in the current study's outputs as agreed, but exclude it from any archived dataset intended for secondary use by other researchers.",
+      a: "That is a normal outcome if you use separate tick boxes. Include their material in the current study but exclude it from any archived dataset.",
     },
     {
       q: "Does this form work for interviews with people outside my institution?",
-      a: "Yes, with one adjustment: check the legal basis for processing carefully if the participant is based in a different jurisdiction, since data protection obligations can vary by location. The rest of the form's structure — aims, outputs, funding, archiving — applies regardless of where the participant is based.",
+      a: "Yes, but check the legal basis for processing if the participant is in a different jurisdiction. Data protection obligations can vary significantly by location.",
     },
   ],
 };

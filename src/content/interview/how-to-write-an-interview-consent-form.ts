@@ -16,7 +16,8 @@ export const content: PageContent = {
     {
       h2: "Start with the identification block",
       body: [
-        "Every form opens with who is asking and how to reach them. This is not filler — it is what lets a participant check your credentials or raise a concern later.",
+        "Every form opens with who is asking and how to reach them. This is not filler. It is what lets a participant check your credentials or raise a concern later. This is a core part of an [interview consent form](/interview-consent-form/).",
+        "Clearly stating your affiliation and contact information builds trust. It ensures that the [participant interview consent form](/participant-interview-consent-form/) feels professional and accountable from the very first line.",
       ],
       subs: [
         {
@@ -38,7 +39,8 @@ export const content: PageContent = {
     {
       h2: "State the purpose in one plain sentence",
       body: [
-        "Participants should be able to read the purpose statement once and understand why they are being asked to talk to you. Avoid academic or corporate jargon here even if the rest of your project documentation uses it.",
+        "Participants should understand why they are being asked to talk to you. Avoid academic or corporate jargon even if the rest of your documentation uses it. Use simple language that a layperson can easily grasp.",
+        "A clear purpose statement is essential for [informed interview consent form](/informed-interview-consent-form/) compliance. It allows the participant to make an educated decision about their involvement in your project.",
       ],
       subs: [
         {
@@ -52,7 +54,8 @@ export const content: PageContent = {
     {
       h2: "Write the permission clauses as separate, tickable statements",
       body: [
-        "This is the heart of the form. Each distinct thing you might do with the material — record audio, record video, quote by name, quote anonymously, use in a specific publication — needs its own line and its own tick box, not one combined sentence.",
+        "This is the heart of the form. Each distinct thing you might do with the material needs its own line and tick box. Do not combine them into one long sentence that forces an all-or-nothing choice.",
+        "For example, a [recording interview consent form](/recording-interview-consent-form/) should separate audio from video. This granularity respects the participant\'s boundaries and allows them to consent to only the formats they feel comfortable with.",
       ],
       subs: [
         {
@@ -66,7 +69,7 @@ export const content: PageContent = {
         {
           h3: "Why granularity matters",
           body: [
-            "A participant might accept recording but refuse attribution, or accept a written quote but refuse video. Splitting the clauses lets them say yes to some things and no to others without withdrawing from the interview altogether.",
+            "A participant might accept recording but refuse attribution. Or they might accept a written quote but refuse video. Splitting the clauses lets them say yes to some things and no to others.",
           ],
         },
       ],
@@ -74,13 +77,14 @@ export const content: PageContent = {
     {
       h2: "Cover withdrawal with a specific deadline",
       body: [
-        "Vague withdrawal language causes more disputes than almost any other clause. State a concrete point after which withdrawal is no longer practically possible, rather than an open-ended promise you cannot keep once material is published.",
+        "Vague withdrawal language causes many disputes. State a concrete point after which withdrawal is no longer practically possible. This is more honest than a promise you cannot keep once material is published.",
+        "Unlike [medical consent forms](/medical-consent-forms/) where withdrawal might have different implications, interview data often becomes part of a fixed publication. Setting a clear date protects both the researcher and the participant.",
       ],
       subs: [
         {
           h3: "Example wording",
           body: [
-            "\"You may withdraw your contribution at any time up to [date or event, e.g. two weeks after the interview / before the article is submitted for editing]. After this point, your contribution may already be in use and cannot be removed.\"",
+            "\"You may withdraw your contribution at any time up to [date or event]. After this point, your contribution may already be in use and cannot be removed.\"",
           ],
         },
       ],
@@ -88,13 +92,14 @@ export const content: PageContent = {
     {
       h2: "Explain storage and access honestly",
       body: [
-        "Write down where the recording will actually be kept, who can open it, and when it will be deleted. If you do not yet know these details precisely, decide before you send the form rather than leaving this section approximate.",
+        "Write down where the recording will be kept and who can open it. If you do not yet know these details precisely, decide before you send the form. Participants have a right to know how their data is secured.",
+        "Whether you are using a [qualitative interview consent form](/qualitative-interview-consent-form/) or a simpler version, data safety is paramount. Specify the retention period and the destruction method to be used.",
       ],
       subs: [
         {
           h3: "Example wording",
           body: [
-            "\"Recordings will be stored on [system] and accessed only by [named roles]. They will be deleted [timeframe, e.g. three years after publication].\"",
+            "\"Recordings will be stored on [system] and accessed only by [named roles]. They will be deleted [timeframe].\"",
           ],
         },
       ],
@@ -102,75 +107,51 @@ export const content: PageContent = {
     {
       h2: "Close with clear signature lines",
       body: [
-        "End with printed name, signature and date fields for the participant, and a matching block for the interviewer. The interviewer's own signature is often skipped, but it is what confirms the explanation was actually delivered by a real, identifiable person rather than assumed.",
+        "End with printed name, signature and date fields for the participant. Add a matching block for the interviewer. The interviewer\'s signature confirms the explanation was actually delivered by a real person.",
+        "This step finalized the agreement. It provides a legal and ethical record that both parties understood the terms. Ensure the date is clearly marked to establish when the consent was granted.",
       ],
     },
     {
       h2: "Readability, layout and length",
       body: [
-        "Aim for language a reasonably literate adult can read once and understand, roughly the reading level of a tabloid newspaper rather than a legal contract. Avoid nested sub-clauses and passive constructions such as 'it is understood that'; write 'I understand that' instead.",
-        "Keep the form to one or two sides of A4. A three-page consent form for a twenty-minute interview signals that something has gone wrong with the drafting, and long forms are read less carefully, not more.",
+        "Aim for language a reasonably literate adult can read once and understand. Avoid nested sub-clauses and passive constructions. Use 'I understand that' instead of 'it is understood that' for clarity.",
+        "Keep the form to one or two sides of A4. Long forms are read less carefully. A concise document ensures that the participant actually absorbs the information before signing.",
       ],
       list: [
         "Short sentences, one idea per tick box",
-        "Headings that match the order of the conversation: purpose, permissions, storage, signatures",
+        "Headings that match the conversation: purpose, permissions, storage, signatures",
         "Enough white space that fields are easy to find and fill in by hand",
-      ],
-    },
-    {
-      h2: "Test the form on a colleague before you use it",
-      body: [
-        "Hand the draft to someone unfamiliar with the project and ask them to explain back to you, in their own words, what they think they would be agreeing to. Gaps between what you meant and what they understood are exactly the gaps a real participant would fall into.",
-        "This single step catches more problems than any amount of internal review, because the person reviewing it already knows the project too well to notice ambiguity.",
-      ],
-    },
-    {
-      h2: "Pre-flight checklist and version control",
-      body: [
-        "Before printing or sending the form, run through a short checklist, and once it is finalised, treat it like any other controlled document.",
-      ],
-      list: [
-        "Named contact and organisation appear at the top",
-        "Purpose is stated in one plain sentence",
-        "Every permission has its own tick box",
-        "Withdrawal deadline is specific, not open-ended",
-        "Storage, access and deletion are described accurately",
-        "Both participant and interviewer have signature lines",
-        "A colleague has read it and understood it correctly",
-      ],
-      after: [
-        "Date and version-number the form itself (for example, 'v1.2 — March 2024') in a footer, and keep old versions on file. If a dispute arises months later, you need to know precisely which wording a given participant actually signed, not just the current version on your computer.",
       ],
     },
   ],
   faqs: [
     {
       q: "How long should an interview consent form be?",
-      a: "One page is ideal, two at most. Length should scale with genuine complexity, such as multiple recording formats or several publication channels, not with a desire to sound thorough. A long form is read less carefully, which defeats the purpose of asking for informed consent.",
+      a: "One page is ideal, two at most. Length should scale with genuine complexity, such as multiple recording formats, rather than a desire to sound thorough.",
     },
     {
       q: "Should I write the form in the first person or third person?",
-      a: "First person, from the participant's point of view — \"I agree to...\" rather than \"the participant agrees to...\". This makes each tick box read as the participant's own statement rather than a description written about them, which is both clearer and more accurate.",
+      a: "First person, from the participant\'s point of view — \"I agree to...\" rather than \"the participant agrees to...\". This makes each tick box read as their own statement.",
     },
     {
       q: "What reading level should the form target?",
-      a: "Write for a general adult reader, roughly the level of a mainstream newspaper rather than an academic paper or legal contract. Avoid nested clauses, passive voice and jargon specific to your field, even if your other project documents use that language freely.",
+      a: "Write for a general adult reader. Avoid nested clauses and jargon specific to your field, even if your other project documents use that language freely.",
     },
     {
       q: "How do I test whether my form is actually clear?",
-      a: "Give the draft to a colleague who was not involved in writing it and ask them to explain, unprompted, what they think each section means. Any mismatch between their explanation and your intention is a wording problem worth fixing before a real participant sees the form.",
+      a: "Give the draft to a colleague who was not involved in writing it. Ask them to explain what they think each section means in their own words.",
     },
     {
       q: "Do I need to version-control a consent form?",
-      a: "Yes, once it is in active use. Label each revision with a version number and date, and keep superseded versions on file. If a question arises later about what a specific participant agreed to, you need the exact wording they signed, not just your current draft.",
+      a: "Yes. Label each revision with a version number and date. If a question arises later, you need the exact wording the participant signed.",
     },
     {
       q: "Should the withdrawal clause have a fixed date or an event?",
-      a: "Either works, as long as it is specific. A fixed date suits interviews with a known publication schedule; an event such as 'before the manuscript is submitted' suits projects with a less predictable timeline. What matters is that the participant can tell, without asking you, whether withdrawal is still possible.",
+      a: "Either works as long as it is specific. A fixed date suits known schedules; an event like \"before the manuscript is submitted\" suits less predictable timelines.",
     },
     {
       q: "Can I reuse the same form across different interviews?",
-      a: "Yes, provided the purpose, recording format and intended use are genuinely the same each time. If any of those details change between interviews, update the form rather than relying on verbal clarification, since the written form is what you can point to later.",
+      a: "Yes, provided the purpose and recording format are the same. If any details change, update the form rather than relying on verbal clarification.",
     },
   ],
 };

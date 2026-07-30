@@ -58,87 +58,88 @@ export const content: PageContent = {
     {
       h2: "What counts as 'general' treatment",
       body: [
-        "A general medical consent form is appropriate for care that is low-risk, familiar and reversible, and where the patient can reasonably be expected to understand the implications without a lengthy, itemised risk discussion.",
+        "A [general medical consent form](/medical-consent-forms/) is appropriate for care that is low-risk. It covers familiar and reversible procedures. Patients should understand the implications without a lengthy risk discussion.",
       ],
       list: [
         "Physical examination as part of a routine appointment",
         "Minor wound care, dressing changes and simple injections",
         "Starting or adjusting a well-established medication",
-        "Screening tests such as blood pressure, urine dipstick or standard blood tests",
-        "Straightforward, low-risk minor procedures carried out under local anaesthetic in a GP or outpatient setting",
+        "Screening tests such as blood pressure or standard blood tests",
+        "Straightforward minor procedures under local anaesthetic",
       ],
       after: [
-        "The common thread is that none of these carries a realistic chance of significant, lasting harm on its own. As soon as a procedure moves outside that description, a general form is the wrong tool.",
+        "The common thread is that none of these carries a realistic chance of significant harm. As soon as a procedure moves outside that description, this informed consent tool is wrong.",
       ],
     },
     {
       h2: "Where the general form stops being appropriate",
       body: [
-        "Step up to a procedure-specific consent form as soon as any of the following apply. Using a general form for these situations is the most common source of later complaints, because the specific risks of that procedure were never separately disclosed.",
+        "Step up to a procedure-specific form as soon as certain risks apply. Using a general form for these situations is a common source of complaints. Specific risks were never separately disclosed.",
+        "Consider using a [surgery consent form](/medical-consent-forms/surgery-consent-form/) for more invasive tasks. This ensures the patient is fully aware of the potential consequences and recovery expectations before the procedure begins.",
       ],
       list: [
-        "Any procedure requiring general, regional or significant sedation anaesthesia",
+        "Any procedure requiring general or regional anaesthesia",
         "Surgery of any kind, including day-case procedures",
-        "Anything with a material risk of significant, permanent or life-altering harm",
+        "Anything with a material risk of life-altering harm",
         "Administration of blood or blood products",
-        "Procedures involving ionising radiation above routine diagnostic levels",
-        "Any treatment the patient has specifically asked to discuss in more depth before agreeing",
+        "Procedures involving ionising radiation",
+        "Treatment the patient has specifically asked to discuss in depth",
       ],
     },
     {
       h2: "Wording the scope of consent clearly",
       body: [
-        "The single most important line on a general form is the one that states what it does and does not cover. Vague language such as 'consent to treatment as required' invites disputes later about whether a specific procedure was actually covered. Be concrete about the visit, the presenting problem, and the type of care being consented to.",
-      ],
-      list: [
-        "Instead of 'I consent to treatment' — write 'I consent to examination and the treatment of [specific problem] as discussed today.'",
-        "Instead of 'ongoing consent for future visits' — treat each new presenting problem, however minor, as requiring its own fresh confirmation, even under the same broad form structure.",
-        "State explicitly on the form that surgery, anaesthesia and higher-risk procedures are excluded and require separate consent.",
+        "The most important line on a general form states what it covers. Vague language such as 'consent to treatment as required' invites disputes. Be concrete about the visit and the presenting problem.",
+        "Instead of 'I consent to treatment', write 'I consent to examination and the treatment of [specific problem]'. This provides [simple interview consent](/simple-interview-consent-form/) style clarity for the patient and clinician.",
+        "Treat each new problem as requiring its own fresh confirmation. Even under a broad structure, specifics matter. State explicitly that surgery and higher-risk procedures are excluded and require separate, detailed documentation.",
       ],
     },
     {
       h2: "Consent for children and routine care",
       body: [
-        "For children under 16, a person with parental responsibility signs unless the young person has been assessed as Gillick competent for that specific decision. Many practices ask a parent to sign a general consent form covering routine childhood care — such as growth checks, minor injury treatment or standard vaccination discussion — at registration, but this should be refreshed periodically and never used to cover anything beyond genuinely routine care.",
+        "For children under 16, a person with parental responsibility signs. This applies unless the young person is Gillick competent for that decision. Practices often ask for consent at registration for routine care.",
+        "This might cover growth checks or minor injury treatment. It can also include a [vaccine consent form](/medical-consent-forms/vaccine-consent-form/) discussion. This should be refreshed periodically and never used to cover non-routine care.",
       ],
     },
     {
       h2: "Recording information sharing consent",
       body: [
-        "General medical consent forms often also cover a patient's agreement to share relevant clinical information with other professionals involved in their care — for example, a referral letter to a specialist. This is a separate permission from consent to treatment itself and should be presented as its own tick box rather than folded silently into treatment wording, so the patient can see clearly what they are agreeing to.",
+        "Forms often cover agreement to share clinical information with other professionals. This is a separate permission from consent to treatment itself. It should be presented as its own tick box on the form.",
+        "Folding it silently into treatment wording can lead to confusion. The patient should see clearly what they are agreeing to. This transparency is vital for maintaining trust between the patient and the healthcare provider.",
       ],
     },
     {
       h2: "Keeping the form current",
       body: [
-        "A general consent form signed at registration does not stay valid indefinitely for every future interaction. Treat it as a baseline understanding of routine, low-risk care, and confirm consent afresh — verbally, and in the clinical notes — for anything new, unusual, or where the patient's circumstances have changed since the form was signed.",
+        "A form signed at registration does not stay valid indefinitely. Treat it as a baseline understanding of routine care. Confirm consent afresh, verbally and in notes, for anything new or unusual.",
+        "This is true if the patient\'s circumstances have changed. It is also important if the proposed care carries new risks. Regular updates ensure the medical consent forms on file remain accurate and legally sound.",
       ],
     },
   ],
   faqs: [
     {
       q: "Can a general medical consent form cover an entire course of treatment?",
-      a: "It can cover a series of genuinely similar, low-risk appointments — for example, repeat dressing changes for the same wound — but each new presenting problem or change in the treatment plan should prompt a fresh confirmation of consent, even if a new form is not physically completed each time.",
+      a: "It can cover similar, low-risk appointments, but each new problem or change in plan should prompt a fresh confirmation of informed consent.",
     },
     {
       q: "Do I need a witness signature on a general medical consent form?",
-      a: "Not usually, for routine low-risk care. A witness becomes more important for higher-risk procedures, for patients whose capacity is in question, or where the patient signs with a mark rather than a full signature.",
+      a: "Not usually for routine care. A witness is more important for higher-risk procedures or for patients whose capacity is in question during the discussion.",
     },
     {
       q: "Is verbal consent enough for most GP appointments?",
-      a: "Yes. Most routine GP consultations rely on verbal or implied consent rather than a signed form, and that is appropriate. A written general consent form is most useful at registration, for standing arrangements, or where a practice wants a documented baseline for routine care.",
+      a: "Yes. Most routine consultations rely on verbal or implied consent. A written medical consent form is most useful for standing arrangements or documented baselines.",
     },
     {
       q: "What happens if a patient signs the general form but then refuses a specific test?",
-      a: "The general form does not override a specific refusal. Document the refusal separately, note what was explained about the implications of declining, and do not treat the earlier broad signature as overriding the patient's more recent, specific decision.",
+      a: "The general form does not override a specific refusal. Document the refusal separately. Note what was explained about the implications of declining the recommended test.",
     },
     {
       q: "Should the form mention data protection and confidentiality?",
-      a: "It is good practice to include a short, separate line confirming the patient understands how their information may be shared with other professionals involved in their care, distinct from consent to the treatment itself, so both permissions are recorded clearly and individually.",
+      a: "Yes. It is good practice to include a separate line confirming the patient understands how their information may be shared. This keeps the permission distinct from treatment consent.",
     },
     {
       q: "Can this form be used in a private clinic as well as the NHS?",
-      a: "Yes, the structure works in both settings. Private clinics should still add their own specific details — fees, cancellation terms, and the identity of the treating clinician — but the core consent elements of information, understanding and voluntary agreement are the same regardless of setting.",
+      a: "Yes. The structure works in both settings. Private clinics should add details about fees and cancellation terms to the consent template as needed.",
     },
   ],
 };

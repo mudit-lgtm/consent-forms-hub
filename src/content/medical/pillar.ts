@@ -62,100 +62,105 @@ export const content: PageContent = {
     {
       h2: "What makes consent valid",
       body: [
-        "Consent is only legally and ethically sound when three conditions are all met at the same time. Miss any one of them and a signature on a form does not amount to consent, however complete the paperwork looks.",
+        "Consent is only legally and ethically sound when three conditions are met. Miss any one of them and a signature does not amount to valid consent. This applies regardless of how complete the paperwork looks.",
       ],
       list: [
-        "Capacity — the person understands, retains, weighs up and communicates a decision about the specific choice in front of them, at the time it is made",
-        "Information — they have been told what is proposed, its purpose, the material risks, the likely benefits, and any reasonable alternatives, including doing nothing",
-        "Voluntariness — the decision is made freely, without pressure from family, staff, timing or circumstance",
+        "Capacity — the person understands, retains, and weighs up the specific choice in front of them",
+        "Information — they have been told what is proposed, its purpose, risks, benefits, and reasonable alternatives",
+        "Voluntariness — the decision is made freely, without pressure from family, staff, or timing",
       ],
       after: [
-        "Capacity is decision-specific and time-specific. A patient can have capacity to consent to a blood test but lack it, at the same moment, to weigh up a complex surgical decision explained too quickly or in unfamiliar language. Always assess capacity against the actual decision being made, not against a general impression of the person.",
+        "Capacity is decision-specific and time-specific. A patient can have capacity to consent to a blood test but lack it for a [surgery consent form](/medical-consent-forms/surgery-consent-form/) decision. Always assess capacity against the actual choice being made.",
       ],
     },
     {
       h2: "The difference between consent and a signed form",
       body: [
-        "A signature proves that a document was signed. It does not, by itself, prove that consent was informed or voluntary. Clinicians sometimes rely on the paperwork as if it were the safeguard, when the safeguard is actually the conversation that the paperwork is meant to summarise.",
-        "The most defensible practice is to treat the form as a checklist completed during or immediately after the discussion, with enough detail — in the clinician's own words, not a generic tick — that someone reading it later can see roughly what was actually said.",
+        "A signature proves that a document was signed. It does not prove that consent was informed or voluntary. Clinicians sometimes rely on the paperwork as if it were the safeguard for the patient.",
+        "The safeguard is actually the conversation that the paperwork summaries. Use the form as a checklist during or after the discussion. Include enough detail that the core of the conversation is captured clearly.",
+        "This practice ensures that [informed consent](/medical-consent-forms/general-medical-consent-form/) is achieved. It provides a robust record for both the clinic and the patient if questions about the treatment arise later.",
       ],
     },
     {
-      h2: "Who signs, when the patient is not the one deciding",
+      h2: "Who signs when the patient cannot decide",
       body: [
-        "In most cases the patient signs for themselves. Where they cannot, the following order generally applies in UK practice, though local policy and the specific procedure will determine the exact process.",
+        "In most cases, the patient signs for themselves. Where they cannot, specific rules apply. The process is determined by local policy and the procedure involved, such as [vaccine consent form](/medical-consent-forms/vaccine-consent-form/) requirements.",
       ],
       list: [
-        "Adults with capacity: the patient signs for themselves. No one else — including a spouse or adult child — can consent on their behalf.",
-        "Children and young people: a person with parental responsibility signs, unless the young person is assessed as Gillick competent for the specific decision, in which case they may consent themselves.",
-        "Adults who lack capacity: no one can sign 'on behalf of' an adult in the way a parent signs for a child. Treatment proceeds in the patient's best interests, following the relevant capacity legislation, and any signature from family or an attorney under a valid Lasting Power of Attorney for health and welfare should record their role accurately rather than implying they are the patient.",
-        "Emergencies: where a patient with capacity cannot be reached and delay would cause harm, treatment can proceed under necessity, with the reasoning documented clearly rather than a form invented after the fact.",
+        "Adults with capacity: the patient signs for themselves. No one else can consent on their behalf.",
+        "Children and young people: a person with parental responsibility signs, unless the young person is Gillick competent.",
+        "Adults lacking capacity: treatment proceeds in the patient\'s best interests following relevant capacity legislation.",
+        "Emergencies: where delay would cause harm, treatment proceeds under necessity with reasoning documented clearly.",
       ],
     },
     {
       h2: "Written, verbal and implied consent",
       body: [
-        "Not every interaction needs a signed form. A patient extending their arm for a blood pressure cuff is giving implied consent through their actions. A short verbal explanation followed by a spoken 'yes' is enough for many routine, low-risk procedures.",
-        "A written, signed form becomes appropriate as risk, complexity or invasiveness increases — general anaesthesia, surgery, procedures with a realistic chance of significant harm, and any situation where a later dispute about what was agreed would be genuinely damaging. The form is a proportionate response to risk, not a bureaucratic default for every contact with a patient.",
+        "Not every interaction needs a signed form. A patient extending their arm for a cuff gives implied consent. A spoken 'yes' is enough for many routine, low-risk procedures in a clinical setting.",
+        "A written form is appropriate as risk or complexity increases. This includes [dental treatment consent form](/medical-consent-forms/dental-treatment-consent-form/) tasks or invasive imaging. It is a proportionate response to risk, not a default.",
       ],
     },
     {
       h2: "Record-keeping: what to keep and for how long",
       body: [
-        "A signed consent form should sit alongside, not instead of, contemporaneous clinical notes describing the discussion. If the form and the notes ever disagree, the notes are usually treated as the more reliable account of what was actually said.",
+        "A signed form should sit alongside contemporaneous clinical notes. If they ever disagree, the notes are usually treated as the more reliable account. They describe the discussion in greater detail.",
       ],
       list: [
-        "Keep the completed form in the patient's permanent clinical record, not a separate administrative file that might be discarded",
-        "Note the date, time and who was present, including any interpreter or supporting adult",
-        "Record retention periods generally follow NHS or local clinical records retention schedules — commonly a minimum of eight years for adult records, and until a child's 25th or 26th birthday for paediatric records — but always confirm the specific schedule that applies to your setting",
-        "If consent is later withdrawn or a decision is changed, document the change rather than destroying or altering the original form",
+        "Keep the completed form in the patient\'s permanent clinical record",
+        "Note the date, time and who was present, including any interpreters",
+        "Follow clinical records retention schedules, often a minimum of eight years for adults",
+        "Document any withdrawal of consent rather than destroying the original form",
+      ],
+      after: [
+        "Proper records are essential for legal compliance and patient safety. They also help if a patient moves between clinics or requires [travel consent forms](/travel-consent-forms/) for international medical trips.",
       ],
     },
     {
-      h2: "Refusal is also a decision that must be recorded",
+      h2: "Refusal is a decision that must be recorded",
       body: [
-        "An adult with capacity has the right to refuse treatment, including life-sustaining treatment, even where clinicians disagree with the decision. A refusal should be documented with the same care as a consent — what was explained, what the risks of refusing are, and confirmation that the patient understood them — rather than treated as a gap in the paperwork.",
+        "An adult with capacity has the right to refuse treatment. This includes life-sustaining care. A refusal should be documented with the same care as consent. Note what was explained and the risks of refusing.",
+        "Confirmation that the patient understood the risks is vital. Do not treat a refusal as a gap in the paperwork. It is a specific choice that deserves a clear, [informed interview consent](/informed-interview-consent-form/) style record.",
       ],
     },
     {
       h2: "Choosing the right form for your situation",
       body: [
-        "The general template above covers routine examination and treatment. Each specialised page below adjusts the wording and the specific risks disclosed for one particular context — start from the closest match rather than heavily rewriting the general form.",
+        "The general template covers routine examination and treatment. Each specialised page below adjusts the wording for a particular context. Start from the closest match rather than heavily rewriting the general form.",
       ],
       list: [
-        "General Medical Consent Form — routine examination, minor treatment and everyday clinical contact",
-        "Surgery Consent Form — operative procedures, anaesthesia and the higher standard of disclosure that surgery requires",
-        "Dental Treatment Consent Form — extractions, fillings, root canal work and cosmetic dental procedures",
-        "Vaccine Consent Form — immunisation, screening questions and dose recording",
-        "Blood Transfusion Consent Form — consent to blood products, including the option to refuse",
-        "X-Ray Consent Form — radiographic imaging, pregnancy checks and radiation dose",
+        "General Medical Consent — routine examination and everyday clinical contact",
+        "Surgery Consent Form — operative procedures and anaesthesia disclosure",
+        "Dental Treatment — extractions and fillings",
+        "Vaccine Consent — immunisation and dose recording",
+        "Blood Transfusion — [blood products and refusal](/medical-consent-forms/blood-transfusion-consent-form/)",
+        "X-Ray Consent — [radiographic imaging and pregnancy checks](/medical-consent-forms/x-ray-consent-form/)",
       ],
     },
   ],
   faqs: [
     {
       q: "Is a signed consent form legally required for every medical procedure?",
-      a: "No. UK law does not set a single rule that every procedure needs a signed form. What is required is valid consent — informed, voluntary, and given by someone with capacity — and a written form becomes the sensible way to evidence that as risk and complexity increase, particularly for anything involving anaesthesia or a realistic chance of significant harm.",
+      a: "No. UK law requires valid consent — informed, voluntary, and given by someone with capacity. A written form is the best way to evidence this as risk and complexity increase.",
     },
     {
       q: "Can a family member sign a consent form for an adult patient?",
-      a: "Not in the way a parent signs for a child. UK law does not give spouses, adult children or other relatives the automatic right to consent on behalf of an adult who lacks capacity. Treatment instead proceeds in the patient's best interests, and only someone with a valid Lasting Power of Attorney for health and welfare, or a court-appointed deputy with the relevant authority, can make certain decisions on the patient's behalf.",
+      a: "No. relatives cannot automatically consent for an adult who lacks capacity. Treatment proceeds in the patient\'s best interests unless a valid Power of Attorney exists for health decisions.",
     },
     {
       q: "What is Gillick competence and when does it apply?",
-      a: "It is the legal test used in England and Wales to decide whether a young person under 16 has enough maturity and understanding to consent to their own treatment for a specific decision. A young person judged Gillick competent for that decision can consent to it themselves, even if a parent disagrees, though the assessment must be made decision-by-decision rather than as a general judgement about the young person.",
+      a: "It is a legal test to decide if a child under 16 has enough maturity to consent to their own treatment. Assessment is made on a decision-by-decision basis.",
     },
     {
       q: "How much detail about risk does a clinician have to give?",
-      a: "The patient should be told about any risk that a reasonable person in their position would consider significant, and any risk that this particular patient would be likely to attach importance to, even if a clinician would not routinely mention it to someone else. This is a materiality test, not a requirement to list every conceivable complication regardless of relevance.",
+      a: "Patients should be told about any risk a reasonable person would consider significant. This includes risks this specific patient would likely attach importance to.",
     },
     {
       q: "Does consent given before a procedure last forever?",
-      a: "No. Consent relates to the specific treatment discussed at the time. If there is a significant delay before the procedure goes ahead, if the patient's condition changes, or if the proposed treatment itself changes, consent should be confirmed again rather than assumed to still apply.",
+      a: "No. Consent relates to specific treatment. If there is a significant delay or the patient\'s condition changes, informed consent should be confirmed again.",
     },
     {
       q: "What should happen if a patient cannot read or write?",
-      a: "The explanation should still be given fully, ideally with an interpreter or supporting adult present where needed, and the patient can indicate agreement verbally or with a mark witnessed by a second person, who signs to confirm what was explained and agreed. The inability to sign in the usual way is not a reason to skip the consent process.",
+      a: "The explanation should be given fully. The patient can indicate agreement with a mark witnessed by a second person. Inability to sign is not a reason to skip consent.",
     },
   ],
 };

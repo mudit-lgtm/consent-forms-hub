@@ -29,7 +29,7 @@ const template: ConsentTemplate = {
     { t: "check", text: "I understand that declining or withdrawing will not affect any service, relationship or benefit I am entitled to." },
 
     { t: "h", text: "Capacity" },
-    { t: "check", text: "The interviewer confirms they have no reason to doubt this participant's capacity to consent." },
+    { t: "check", text: "The interviewer confirms they have no reason to doubt this participant\'s capacity to consent." },
     { t: "field", label: "If capacity is in doubt, note the process followed (e.g. consultee advice)" },
 
     { t: "h", text: "Recording and use permissions" },
@@ -69,79 +69,77 @@ export const content: PageContent = {
         "Voluntariness — the decision is free of coercion, pressure or undue inducement",
       ],
       after: [
-        "A consent form only ever documents that these conditions were addressed. It cannot create them on its own — the conversation before the signature is where informed consent actually happens.",
+        "A consent form only ever documents that these conditions were addressed. It cannot create them on its own. The conversation before the signature is where informed consent actually happens.",
+        "Establishing these four pillars is crucial for any [interview consent form](/interview-consent-form/). Without them, the legal and ethical validity of the participant\'s agreement may be challenged later.",
       ],
     },
     {
       h2: "Information sheet versus consent form: two different documents",
       body: [
-        "Treat the information sheet and the consent form as separate documents doing separate jobs. The information sheet explains, in full, what the study or interview involves, what the risks are, how data will be used, and who to contact with concerns. The consent form is short and confirms that the sheet was read, understood and agreed to.",
-        "Combining the two into one long document tends to produce a form that people skim and sign without reading, because the permissions are buried among paragraphs of explanation. Separating them lets the information sheet be as thorough as it needs to be while the consent form stays short enough to actually be read.",
+        "Treat the information sheet and the consent form as separate documents. The information sheet explains what the study involves and the risks. The informed interview consent form is short and confirms that the sheet was read.",
+        "Combining the two often produces a form that people skim without reading. Separating them lets the information sheet be thorough while the consent form stays short. If you need help drafting these, see [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
       ],
     },
     {
       h2: "Disclosure: what counts as material information",
       body: [
-        "Not every fact about a study needs to be on the form, but anything a reasonable participant would want to know before deciding belongs in the information sheet. This includes foreseeable discomfort, not just physical risk — an interview about a bereavement or a redundancy can be distressing even though nothing hazardous is happening physically.",
+        "Anything a reasonable participant would want to know before deciding belongs in the information sheet. This includes foreseeable discomfort, not just physical risk. This is a common requirement in [irb interview consent form](/irb-interview-consent-form/) guidelines.",
+        "An interview about bereavement or redundancy can be distressing even if nothing hazardous happens physically. You must disclose what topics will be covered and how long the session will take.",
       ],
       list: [
         "What topics will be covered, including any that may be sensitive",
         "How long the interview will realistically take",
-        "Any way the findings could be used against the participant's interests, even indirectly",
-        "Who funds or commissions the work, if that could affect how the participant views its purpose",
+        "Any way findings could be used against the participant\'s interests",
+        "Who funds or commissions the work",
         "What support is available if the interview causes distress",
       ],
     },
     {
-      h2: "Comprehension: checking understanding, not just delivering information",
+      h2: "Comprehension: checking understanding",
       body: [
-        "Reading a script aloud satisfies disclosure but not comprehension. A short comprehension check — asking the participant to explain, in their own words, what the interview is for and how they can withdraw — reveals gaps that a straight read-through misses. This is sometimes called a teach-back check: the participant teaches the information back to you, and you correct any mismatch before proceeding.",
-        "This matters most where language barriers, low literacy, unfamiliarity with research processes, or a stressful context might mean someone nods along without absorbing the detail. A two-minute comprehension check is far cheaper than discovering after publication that a participant did not understand what they had agreed to.",
+        "Reading a script aloud satisfies disclosure but not comprehension. A short check — asking the participant to explain the interview in their own words — reveals gaps. This is sometimes called a teach-back check.",
+        "This matters most where language barriers or low literacy might be present. It is also important for a [recording interview consent form](/recording-interview-consent-form/) where technical details might be confusing. A two-minute check is far better than a later dispute.",
       ],
     },
     {
       h2: "Voluntariness: recognising subtle pressure",
       body: [
-        "Coercion is not always obvious. A participant who depends on the interviewer's organisation for a service, employment or care may feel unable to refuse even when no explicit pressure is applied. The informed consent form should state plainly that declining has no effect on any service or relationship, and interviewers in this position should consider having someone unconnected to the relationship obtain consent instead.",
+        "Coercion is not always obvious. A participant who depends on the interviewer for care may feel unable to refuse. This is similar to dynamics seen in [medical consent forms](/medical-consent-forms/) where patients might feel pressured.",
+        "The form should state that declining has no effect on any service or relationship. Interviewers should consider having someone unconnected to the relationship obtain consent. This ensures the decision is truly voluntary and free from undue influence.",
       ],
     },
     {
-      h2: "Capacity: what to do when it is in doubt",
+      h2: "Capacity and documenting the process",
       body: [
-        "Most interview participants have straightforward capacity to consent, and a blanket capacity assessment is unnecessary. But where capacity is genuinely in question — due to acute illness, cognitive impairment, or significant distress — do not proceed on a signature alone. Seek advice from an appropriate professional or, in a research context, follow your institution's consultee process before continuing.",
-      ],
-    },
-    {
-      h2: "Documenting the process, not just the outcome",
-      body: [
-        "A form that only records 'yes, they signed' loses the evidence that the process was followed properly. The template on this page includes a comprehension check and an interviewer confirmation that capacity was not in doubt, so the record shows how consent was reached, not just that it was.",
+        "Most participants have straightforward capacity to consent. However, where capacity is in question due to illness or distress, do not proceed on a signature alone. Seek advice from an appropriate professional or ethics adviser.",
+        "A form that only records 'yes' loses the evidence of a proper process. Our template includes a comprehension check to show how consent was reached. This documentation is essential for maintaining high ethical standards throughout the project.",
       ],
     },
   ],
   faqs: [
     {
       q: "Is a comprehension check necessary for every interview?",
-      a: "No. For a short, low-risk interview with a participant who clearly understands the process, a comprehension check adds little. It becomes important where the topic is sensitive, the participant may have limited literacy or language fluency, or the interview happens under time or emotional pressure.",
+      a: "No. For a low-risk interview with a participant who clearly understands the process, it adds little. It is important when the topic is sensitive or the participant has limited literacy.",
     },
     {
       q: "What is the difference between an information sheet and a consent form?",
-      a: "The information sheet is the full explanation of the interview — purpose, risks, data use, contacts — usually a page or more. The consent form is the short document confirming that the sheet was read, understood, and agreed to, with tick boxes for specific permissions.",
+      a: "The information sheet is the full explanation of the interview. The consent form is the short document confirming that the sheet was read and agreed to, with specific permissions.",
     },
     {
       q: "Who decides if a participant lacks capacity to consent?",
-      a: "Not the interviewer alone, unless they are appropriately trained. Where capacity is genuinely in doubt, involve a relevant professional, ethics adviser or, in formal research, a consultee process defined by your institution's policy, before proceeding with the interview.",
+      a: "Not the interviewer alone. Where capacity is in doubt, involve a relevant professional or follow your institution\'s consultee process before proceeding.",
     },
     {
       q: "How do I disclose risk without making a low-risk interview sound alarming?",
-      a: "Describe the specific, realistic discomfort rather than a generic warning. For example, 'some people find it upsetting to discuss job loss' is honest and proportionate, whereas a long list of unlikely hazards can make participants distrust the process without adding useful information.",
+      a: "Describe the specific, realistic discomfort rather than a generic warning. Honest and proportionate descriptions are better than a long list of unlikely hazards.",
     },
     {
       q: "Can informed consent be given verbally instead of in writing?",
-      a: "Yes, provided the same four conditions are met and the process is documented — for example, by recording the consent statement and comprehension check at the start of the audio. Verbal informed consent is not a lower standard, just a different record-keeping method.",
+      a: "Yes, provided the same four conditions are met and the process is documented. Verbal consent is not a lower standard, just a different record-keeping method.",
     },
     {
       q: "Does a signed informed consent form protect against all later complaints?",
-      a: "No single document guarantees that, and this page is not legal advice. A well-documented process that shows disclosure, a comprehension check and voluntary agreement is stronger evidence of genuine informed consent than a signature alone, but disputes can still arise regardless of the paperwork.",
+      a: "No single document guarantees that. A well-documented process showing disclosure and comprehension is strong evidence, but disputes can still arise regardless of paperwork.",
     },
   ],
 };

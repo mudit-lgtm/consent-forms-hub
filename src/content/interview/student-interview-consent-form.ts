@@ -50,76 +50,83 @@ export const content: PageContent = {
     "Free interview consent form for school, college and undergraduate coursework projects, with parental permission for minors, tutor oversight and public display of work.",
   lede: [
     "Most school and college interview projects are low-risk: a student interviewing a family member, a classmate, or a local contact for a coursework assignment that a tutor will mark. The consent form needed here is much shorter than an academic research form, but it still has to cover two things schools and colleges routinely ask for — tutor oversight and, where the interviewee is under 18, parental permission.",
-    "This template is written for that setting: plain language, no ethics-board terminology, and specific attention to interviewing family or classmates and to the fact that the finished project may be marked, displayed, or shown publicly.",
+    "This template is written for educational settings. It uses plain language and addresses specific needs like interviewing family or public display of work. For more advanced academic work, you might need a [dissertation interview consent form](/dissertation-interview-consent-form/).",
   ],
   templates: [template],
   sections: [
     {
       h2: "Why a full research consent form is usually overkill here",
       body: [
-        "A funded academic study needs data controllers, retention schedules and ethics committee references. A GCSE media project or a first-year undergraduate assignment does not. The risk profile is different, the audience is different, and using a heavyweight academic form for a classroom project tends to confuse both the interviewer and the person being interviewed. A shorter, plainer form that still covers the essentials — what it is for, whether it will be recorded, whether names are used, and who is supervising — does the job better.",
+        "A funded academic study needs data controllers and ethics committee references. A school or undergraduate assignment does not. The risk profile and audience are different.",
+        "Using a heavyweight form for a classroom project confuses everyone. A [simple interview consent form](/simple-interview-consent-form/) that covers the essentials — purpose, recording, and supervision — works much better for students.",
+        "This approach ensures that [informed consent](/informed-interview-consent-form/) is obtained without overwhelming the participant with technical jargon that they don\'t need to know.",
       ],
     },
     {
       h2: "Tutor and teacher oversight",
       body: [
-        "Because the student is not yet a professional researcher, it helps to name the supervising teacher or tutor on the form. This gives the interviewee a point of contact if they have concerns, and it also gives the school or college a record that the assignment was properly supervised, which matters if the project is later selected for display or the interviewee raises a query.",
+        "Since the student is not a professional researcher, name the supervising teacher on the form. This gives the interviewee a point of contact for any concerns.",
+        "It also gives the school a record that the assignment was properly supervised. This is vital if the project is displayed publicly or if questions arise later.",
       ],
     },
     {
       h2: "Interviewing family members or classmates",
       body: [
-        "A large share of school and college interview assignments involve people the student already knows well — a parent, a grandparent, a friend, a classmate. This is worth naming explicitly on or alongside the form, since familiarity can make consent feel like a formality when it should not be. A relative agreeing informally over dinner is not the same as a relative reading a short, specific form and signing it; the form protects both parties if the interview material is later shared more widely than expected.",
+        "Many student assignments involve family or friends. Familiarity can make consent feel like a mere formality, but it should still be documented properly on a student interview consent form.",
+        "A relative reading a specific form and signing it is different from an informal chat. The form protects both parties if the material is shared more widely.",
       ],
     },
     {
       h2: "Parental permission where the interviewee is a minor",
       body: [
-        "If the person being interviewed is under 18, a parent or guardian should give permission in addition to the young person's own agreement to take part. Keep this section short and specific: what the interview is for, whether it will be recorded, and whether the finished project might be shown beyond the classroom. Two signatures — the young interviewee's assent and the parent's consent — give a clearer record than either alone.",
+        "If the interviewee is under 18, a parent should give permission alongside the young person\'s agreement. Similar to a [child travel consent form](/travel-consent-forms/child-travel-consent-form/), this ensures legal requirements are met.",
+        "Keep this section short and specific. Explain what the interview is for and whether it will be recorded. Two signatures provide a clearer record than either alone.",
       ],
       list: [
         "State plainly who will see the finished project",
-        "Ask separately about recording and about public display",
-        "Keep the language accessible to both the parent and the young person",
+        "Ask separately about recording and public display",
+        "Keep the language accessible to both parent and child",
       ],
     },
     {
       h2: "Marking, display and going beyond the classroom",
       body: [
-        "Coursework does not always stay in the classroom. It may be marked by an external moderator, entered into a school exhibition, presented at an open evening, or posted to a class blog or portfolio site. Each of these is a wider audience than the interviewee may have imagined when they agreed to help with 'a school project', so the form should ask specifically about public display rather than assuming that 'for my coursework' covers everything that might follow.",
+        "Coursework does not always stay in the classroom. It might be marked by external moderators or entered into a school exhibition or posted online.",
+        "Each is a wider audience than the interviewee may have imagined. The form should ask specifically about public display. Refer to our [recording interview consent form](/recording-interview-consent-form/) guide for storage advice.",
       ],
     },
     {
       h2: "Anonymity is harder in a small school community",
       body: [
-        "Promising anonymity within a small school, college or local community is often unrealistic — a description like 'a teacher at my school' or 'my next-door neighbour' can be identifiable to anyone who knows the context, even without a name attached. Be honest with the interviewee about how identifiable an anonymised answer might realistically be, rather than offering a blanket promise the format cannot deliver.",
+        "Promising anonymity in a small school is often unrealistic. A description like \'my next-door neighbour\' can be identifiable to locals even without a name.",
+        "Be honest with the interviewee about this reality. Avoid offering blanket promises the format cannot deliver. This maintains the integrity of the [interview consent form](/interview-consent-form/) process.",
       ],
     },
   ],
   faqs: [
     {
       q: "Do school and college projects really need a consent form?",
-      a: "Most schools and colleges expect one wherever an interview will be recorded, quoted by name, or displayed beyond the classroom, even for a low-risk assignment. A short form takes a few minutes and creates a clear record that both the interviewee and the tutor can refer back to.",
+      a: "Yes. Most institutions expect one if an interview is recorded or quoted. A short form creates a clear record for both parties.",
     },
     {
       q: "Does a family member need to sign a consent form too?",
-      a: "Yes, if the interview will be recorded, quoted or used in a project that might be shown to others. Familiarity does not remove the need for clear, specific consent, and a short form prevents any later confusion about what was agreed.",
+      a: "Yes. Familiarity does not remove the need for clear consent. A form prevents later confusion about what was agreed.",
     },
     {
       q: "What age needs parental permission?",
-      a: "As a general rule, anyone under 18 should have a parent or guardian sign in addition to giving their own agreement, though some schools set the threshold at 16 for lower-risk classroom activities. Check your school or college's own policy, since this varies.",
+      a: "Generally, anyone under 18 needs a parent\'s signature. Some schools set the threshold at 16, so check your local policy.",
     },
     {
       q: "Can the student interviewer sign the form themselves?",
-      a: "Yes, the student conducting the interview should sign to confirm they explained the project and its intended use. If the student interviewer is themselves under 18, some schools also ask a teacher to countersign, particularly where the project will be displayed publicly.",
+      a: "Yes. The student signs to confirm they explained the project. Teachers may also countersign for public projects.",
     },
     {
       q: "What if the teacher wants to use the project as an example for future classes?",
-      a: "That is a separate use from marking the current assignment and should be agreed to explicitly, ideally at the time the original consent is given rather than assumed afterwards. Add a specific tick box if this is a realistic possibility for your assignment.",
+      a: "This should be agreed to explicitly. Add a specific tick box if this is a possibility for your assignment.",
     },
     {
       q: "Is a verbal 'yes' enough for a low-stakes classroom interview?",
-      a: "It is better than nothing, but a short written form is still worth using wherever the interview will be recorded or the project might be shown beyond the classroom, since a written record avoids disputes about what was actually agreed once the assignment is finished and marked.",
+      a: "A written form is better. It avoids disputes once the assignment is finished. It is more reliable than a verbal agreement.",
     },
   ],
 };

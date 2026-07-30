@@ -76,115 +76,118 @@ export const content: PageContent = {
     {
       h2: "What an interview consent form is",
       body: [
-        "A consent form is not a contract that transfers ownership of someone's story. It is a record of an informed decision. The participant reads what you plan to do, decides whether they are comfortable with it, and signs to say so. If your form does not give them enough information to make that decision, it is not really consent — it is just a signature.",
-        "That distinction matters because most of the situations where consent forms fail are not disputes about whether a signature exists. They are disputes about whether the person understood that their name would be printed, that the audio would be published, or that a quote would appear in a national newspaper. A form written in plain language, listing each permission separately, prevents almost all of those arguments.",
+        "A consent form is not a contract that transfers ownership of someone's story. It is a record of an informed decision. The participant reads what you plan to do, decides whether they are comfortable, and signs to say so.",
+        "If your form does not give enough information, it is not really consent. It is just a signature. This distinction matters because most form failures are not about missing signatures. They are about misunderstandings of [what is an interview consent form](/what-is-an-interview-consent-form/).",
+        "Disputes often arise because the person did not realise their name would be printed. They might not have known the audio would be published. A form written in plain language prevents these arguments before they start.",
       ],
     },
     {
       h2: "When you need one",
       body: [
-        "You need a signed consent form whenever an interview will be recorded, quoted, published, or held as data about an identifiable person. In practice that means almost every research interview, every broadcast or published interview, and every recorded user-research session.",
+        "You need a signed form whenever an interview will be recorded or published. It is also required when you hold data about an identifiable person. This applies to almost every research session or broadcast interview.",
+        "Knowing [how to write an interview consent form](/how-to-write-an-interview-consent-form/) is a vital skill for modern researchers. Like [medical consent forms](/medical-consent-forms/), these documents ensure legal and ethical compliance across different sectors.",
       ],
       list: [
-        "Academic research, including undergraduate projects, dissertations and funded studies",
+        "Academic research, including undergraduate projects and funded studies",
         "Any study going through an ethics committee or Institutional Review Board",
-        "Journalism where the interviewee may be quoted or named",
-        "Podcast and video interviews that will be distributed publicly",
-        "Product and UX research sessions where screen or voice recordings are captured",
+        "Journalism where the interviewee may be quoted or named in print",
+        "Podcast and video interviews that will be distributed to the public",
+        "Product and UX research sessions where recordings are captured",
         "Oral history, community projects and archival recordings",
       ],
       after: [
-        "The main exception is a genuinely informal, unrecorded conversation that will never be quoted or stored. Even then, verbal consent noted in your own records is worth having.",
+        "The main exception is a genuinely informal, unrecorded conversation. Even then, verbal consent noted in your own records is worth having. It provides a basic layer of protection for both parties.",
       ],
     },
     {
       h2: "What every interview consent form must contain",
       body: [
-        "Whatever the context, the same nine elements appear in every defensible consent form. Our template includes all of them, and you should keep all of them when you adapt it.",
+        "Whatever the context, the same elements appear in every defensible form. You can use an [interview consent form template](/interview-consent-form-template/) as a reliable starting point. This ensures you do not miss critical legal clauses.",
       ],
       list: [
-        "Who is conducting the interview, their organisation, and how to contact them",
+        "Who is conducting the interview and how to contact them",
         "What the interview is for, in one or two sentences of plain language",
-        "What will happen during the interview and roughly how long it will take",
+        "What will happen during the interview and roughly how long it takes",
         "Whether the session will be audio recorded, video recorded, or both",
-        "How the material will be used — publication, thesis, broadcast, internal report",
-        "Whether the participant will be named, pseudonymised or fully anonymous",
-        "Who will have access to the raw recording, and how long it will be kept",
-        "The right to skip questions, stop the interview, and withdraw afterwards",
-        "Signature and date lines for both the participant and the interviewer",
+        "How the material will be used — publication, thesis, or internal report",
+        "Whether the participant will be named or anonymous",
+        "Who will have access to the recording and how long it is kept",
+        "The right to skip questions, stop the interview, and withdraw",
+        "Signature and date lines for both participant and interviewer",
       ],
     },
     {
       h2: "Use separate tick boxes, not one blanket agreement",
       body: [
-        "The single most useful improvement you can make to a consent form is to split permissions into individual tick boxes. Someone may be happy to be recorded but not to be named. They may accept an anonymous quote in a thesis but not a clip in a promotional video. A single 'I agree to everything' checkbox forces them to refuse the whole interview to protect one preference.",
-        "Granular boxes also give you a usable record months later. When you are deciding whether a particular quote can be attributed, the form answers the question immediately instead of sending you back to your memory of the conversation.",
+        "The most useful improvement is to split permissions into individual tick boxes. Someone may be happy to be recorded but not to be named. They may accept a thesis quote but not a promotional clip.",
+        "A single 'I agree to everything' checkbox is too restrictive. It forces them to refuse the whole interview to protect one preference. Granular boxes also give you a usable record months later.",
       ],
     },
     {
       h2: "Anonymity, pseudonyms and attribution",
       body: [
-        "Be precise about which of the three you are offering. Full anonymity means nothing in the published output could identify the participant, including job titles or distinctive details of their story. A pseudonym means you replace their name but the account remains theirs. Attribution means their real name appears.",
-        "Never promise full anonymity in a small community or a single organisation unless you have thought about indirect identification. 'A senior nurse at a district hospital' can be entirely identifiable to the people who work there. Say what you will actually do rather than offering blanket reassurance.",
+        "Be precise about which of the three you are offering. Full anonymity means nothing in the output could identify the participant. A pseudonym means you replace their name but the account remains theirs.",
+        "Never promise full anonymity in a small community. A 'senior nurse at a district hospital' can be identifiable to colleagues. If your project involves international study, check [travel consent forms](/travel-consent-forms/) for related privacy standards.",
       ],
     },
     {
       h2: "Recording, storage and deletion",
       body: [
-        "Consent to be interviewed is not consent to be recorded, and consent to be recorded is not consent to indefinite storage. State where recordings will be held, who can open them, and the date or event that triggers deletion — usually a fixed number of years after publication, or the end of a project.",
-        "If you are covered by the UK GDPR or its EU equivalent, this section is doing double duty: it is both your ethical commitment and part of your transparency obligation to the data subject. Keep it accurate rather than aspirational.",
+        "Consent to be interviewed is not consent to be recorded. Consent to be recorded is not consent to indefinite storage. State where recordings will be held and who can open them.",
+        "Define the date or event that triggers deletion. This is usually a fixed number of years after publication. Keeping this accurate is an essential part of your transparency obligation to the participant.",
       ],
     },
     {
       h2: "Withdrawal, and the honest deadline",
       body: [
-        "Participants should be able to withdraw, but you cannot pull a quote out of a printed journal or a published episode. The fix is to state a realistic cut-off: withdrawal is possible up to the point where the material enters analysis, layout or release. Write that date on the form and honour it.",
-        "A vague promise that someone can 'withdraw at any time' is a promise you will eventually break, which is worse than an honest limitation stated up front.",
+        "Participants should be able to withdraw, but practical limits exist. You cannot pull a quote out of a printed journal. The fix is to state a realistic cut-off date.",
+        "Withdrawal is possible up to the point where material enters analysis or release. Write that date on the form clearly. A vague promise of 'at any time' is a promise you will likely break.",
       ],
     },
     {
       h2: "Interviewing minors and vulnerable adults",
       body: [
-        "Where the participant is under the age of majority, a parent or legal guardian signs the consent form and the young person signs a shorter assent statement in language they can read. Both go in the file. For adults who lack capacity to consent, seek advice from the relevant ethics or safeguarding lead before proceeding — a signature alone does not solve that problem.",
+        "Where the participant is a minor, a parent or legal guardian signs the form. The young person signs a shorter assent statement. Both documents must be kept in the project file.",
+        "For adults who lack capacity, seek advice from a safeguarding lead. A signature alone does not solve the ethical problem of capacity. Extra precautions are always necessary in these cases.",
       ],
     },
     {
       h2: "Choose the right version for your interview",
       body: [
-        "The general template above works for most situations, but each specialised page below adjusts the wording, the permission boxes and the retention language for one specific context. Start from the closest match rather than editing the general form heavily.",
+        "The general template works for most situations. However, specialised pages adjust wording for specific contexts. Start from the closest match rather than editing the general form heavily.",
       ],
       list: [
-        "Research and academia: research, IRB, qualitative, dissertation and student versions",
+        "Research and academia: research, IRB, qualitative, and student versions",
         "Publishing and media: journalism, podcast, media and video versions",
         "Format and method: recording, online interview and simple one-page versions",
-        "Product research: the UX interview version, written around session recording tools",
+        "Product research: the UX interview version for session recording",
       ],
     },
   ],
   faqs: [
     {
       q: "Is an interview consent form legally required?",
-      a: "It depends on the context. There is no universal law that says every interview needs a signed form, but data protection law, employer policy, publisher requirements and ethics committee rules each impose their own obligations, and together they cover most recorded interviews. A signed form is also the only practical evidence that consent was given.",
+      a: "It depends on the context, but data protection laws and ethics rules usually make a signed form the only practical evidence of consent.",
     },
     {
       q: "Can I take verbal consent instead?",
-      a: "Yes, in situations where a signature is impractical — a telephone interview, a participant who cannot write, or fieldwork where paper is unrealistic. Record the consent statement at the start of the audio, read the same points aloud that the written form contains, and note the date in your own records.",
+      a: "Yes, when a signature is impractical. Record the consent statement at the start of the audio and read the main points aloud.",
     },
     {
       q: "Does the interviewer need to sign as well?",
-      a: "Yes. The interviewer's signature confirms that the explanation was actually given and that the commitments about storage, anonymity and use were made by a specific, identifiable person.",
+      a: "Yes. The interviewer's signature confirms they provided the explanation and committed to the storage and anonymity terms.",
     },
     {
       q: "How long should I keep signed consent forms?",
-      a: "Keep the form for at least as long as you hold the interview material itself, and usually longer. Many institutions specify five to ten years after publication. Store the signed forms separately from anonymised transcripts so that the two cannot be casually re-linked.",
+      a: "Keep them for at least as long as the interview material. Many institutions require retention for five to ten years after publication.",
     },
     {
       q: "Can a participant change their mind after signing?",
-      a: "They can withdraw up to the deadline stated on the form. After publication, removal is often impossible, which is exactly why the deadline should be written down and explained before the interview starts.",
+      a: "They can withdraw up to the deadline. After publication, removal is often impossible, so the deadline must be explained up front.",
     },
     {
       q: "Do I need a new form for a follow-up interview?",
-      a: "If the follow-up covers the same project, the same uses and the same recording arrangements, a dated note confirming that consent still stands is usually enough. If anything has changed — a new publication venue, video instead of audio — take fresh consent.",
+      a: "If the project and uses are identical, a dated note is enough. If any arrangements change, such as switching to video, take fresh consent.",
     },
   ],
 };

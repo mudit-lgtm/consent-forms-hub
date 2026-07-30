@@ -62,71 +62,75 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Why organised group travel needs a different form to a travel letter",
+      h2: "Organised group travel versus simple travel letters",
       body: [
-        "A basic child travel consent letter exists mainly to satisfy border officials and airlines that a child has permission to travel, and to identify who the child is travelling with. Organised group travel involves a very different relationship: the school, club or tour operator is taking on day-to-day responsibility for a group of children, often across multiple days, activities and locations, and frequently without either parent present at all.",
-        "That difference matters because the consent form for group travel needs to authorise things a travel letter never touches — emergency medical treatment decisions, adherence to a code of conduct, and acknowledgement of supervision arrangements — while a travel letter's main job (proving the child has permission to leave the country) becomes secondary to these operational concerns, since the organisation itself is usually the one accompanying the child through border control.",
+        "A basic [child travel consent form](/travel-consent-forms/child-travel-consent-form/) exists to satisfy border officials. It identifies who the child is travelling with. Organised group travel involves a very different relationship between parents and organisers.",
+        "Schools or clubs take on day-to-day responsibility for children. This covers multiple days, activities, and locations. Often, neither parent is present. This requires broader [travel consent forms](/travel-consent-forms/) than a standard letter.",
+        "The form must authorise things a simple letter never touches. This includes emergency medical decisions and adherence to conduct codes. The organisation becomes the secondary parent during the excursion\'s border control and daily activities.",
       ],
     },
     {
-      h2: "Emergency medical authorisation: the most important section",
+      h2: "Emergency medical authorisation: the core requirement",
       body: [
-        "The single most important part of this form is the section authorising trip staff to consent to emergency treatment if a parent cannot be reached quickly enough. Without this, a trip leader dealing with an injured or unwell child abroad may find hospital staff unwilling to proceed with anything beyond immediate life-saving care without documented parental authorisation, which can cause real delay at exactly the wrong moment.",
-        "Good practice is to authorise emergency treatment clearly, while also stating that reasonable attempts will be made to reach the parent or listed emergency contacts first wherever time allows. This protects the child by avoiding treatment delays, while still respecting that parents want to be consulted whenever realistically possible rather than routinely bypassed.",
+        "The most important section authorises staff to consent to emergency treatment. Without this, trip leaders may face delays at hospitals abroad. Staff may be unwilling to proceed without documented parental authorisation from the consent template.",
+        "This is as critical as a [medical consent form](/medical-consent-forms/) in a clinical setting. It ensures the child receives necessary care when parents cannot be reached. It protects the child by avoiding treatment delays at the hospital.",
+        "Authorise emergency treatment clearly on the form. State that reasonable attempts will be made to reach parents first. This respects the parent\'s role while ensuring medical safety during the trip is never compromised.",
       ],
     },
     {
-      h2: "Medical information the organiser actually needs",
+      h2: "Medical information for the organiser",
       body: [
-        "A group trip consent form should collect allergies, current medication with dosing instructions, and any relevant medical conditions in enough detail that a trip leader — who is not a medical professional — can act sensibly and pass accurate information to a doctor or pharmacist if needed. It is also worth asking about travel or health insurance details up front, since many countries expect proof of cover before hospitals will treat non-emergency cases, and chasing this information after an incident wastes time an already stressed trip leader does not have.",
-        "Where a family has religious or medical reasons for wanting certain treatments or medications avoided, this should have its own line rather than being buried in a general notes field, since it is the kind of instruction a trip leader needs to be able to find quickly under pressure.",
+        "Collect allergies, current medication, and dosing instructions. Trip leaders are not medical professionals but must act sensibly. Accurate information is vital if they must talk to a doctor or pharmacist.",
+        "Ask about health insurance details up front. Many countries expect proof of cover for non-emergency cases. Chasing this after an incident wastes time that a stressed trip leader does not have.",
+        "Provide a dedicated line for treatments to be avoided. This is common for religious or medical reasons. Trip leaders need to find this instruction quickly under pressure. This follows [informed interview consent](/informed-interview-consent-form/) principles of transparency.",
       ],
     },
     {
-      h2: "Supervision arrangements and setting expectations",
+      h2: "Supervision and conduct expectations",
       body: [
-        "Parents are agreeing to a specific level of supervision when they sign this form, and it helps everyone if that level is stated rather than assumed. Organisations should describe their adult-to-child ratio, whether children have any unsupervised free time (common on sports tours and older school trips), and what the code of conduct expects of children during that time, so parents are making an informed decision rather than discovering the arrangements after the trip has started.",
-        "This section also protects the organisation: if a parent later raises concerns about supervision, having clearly documented and agreed arrangements from the outset gives both sides a shared reference point rather than a dispute about what was implied verbally at a parents' evening.",
+        "Parents agree to a specific level of supervision when they sign. State the adult-to-child ratio clearly on the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/). Describe any unsupervised free time allowed for older students.",
+        "Explain what the code of conduct expects of the children. Informed decisions prevent surprises once the trip has started. This section protects the organisation by documenting the agreed-upon safety arrangements in writing.",
       ],
     },
     {
-      h2: "Photography, safeguarding and organisational policy",
+      h2: "Photography and safeguarding policies",
       body: [
-        "Many schools and clubs photograph or film group trips for records, newsletters or promotional use, and this consent form is a natural place to capture that permission separately from the core travel and medical consent, since some parents will happily consent to the trip but decline photography, or vice versa. Keep this as its own checkbox rather than folding it into a general consent statement, so parents can decide on each point individually.",
-        "The organisation's usual safeguarding policy should still govern how any photography or filming is used and stored; this form simply records the parent's permission at the point of the trip rather than replacing that broader policy.",
+        "Many schools film group trips for newsletters or promotional use. Capture this permission separately from the core travel consent for the trip. Some parents may consent to the trip but decline photography.",
+        "Keep this as its own checkbox on the form. This allows parents to decide on each point individually. The organisation\'s safeguarding policy must still govern how images are used and stored long-term.",
       ],
     },
     {
-      h2: "How this differs from a one-parent or no-parent travel letter",
+      h2: "When to use a different travel letter",
       body: [
-        "It's worth being clear about what this form is not for. If a child is travelling with only one parent, or with neither parent (for example, with grandparents or alone), and the concern is primarily proving permission to cross a border or satisfy an airline's unaccompanied minor policy, a dedicated travel consent letter covering that specific scenario is the more appropriate document — see our general child travel consent letter and minor travel consent form pages for those situations. This organised-travel form is built for the fuller set of responsibilities an organisation takes on when it runs a multi-day trip, not for a single border-crossing scenario.",
+        "This form is not for single-parent or independent travel. If the concern is primarily border crossing or an airline policy, use a dedicated letter. See our minor travel consent form pages for those scenarios.",
+        "This organised-travel form is for multi-day group responsibilities. It covers the full set of risks an organisation takes on. Use the correct travel consent forms to ensure border officials are satisfied with the paperwork.",
       ],
     },
   ],
   faqs: [
     {
       q: "Does this form replace the need for a passport or visa consent?",
-      a: "No. This form covers the school, club or organiser's responsibilities during the trip — supervision, medical authorisation and conduct — but does not replace any separate documentation required for passports, visas, or border crossings, which the organiser will usually advise on separately.",
+      a: "No. This form covers the organiser\'s responsibilities during the trip. It doesn\'t replace separate documentation for passports or visas, which you must handle separately with the relevant authorities.",
     },
     {
-      q: "Can a trip leader really authorise medical treatment for someone else's child?",
-      a: "Yes, when a parent has signed a form like this one giving that authorisation in advance. It does not remove the parent's role entirely — trip leaders should still try to contact the parent or emergency contacts first wherever time allows — but it prevents delays to necessary treatment when a parent genuinely cannot be reached.",
+      q: "Can a trip leader really authorise medical treatment?",
+      a: "Yes, when a parent has signed a form giving that authorisation. Leaders still try to contact parents first, but it prevents delays when a parent genuinely cannot be reached for a medical emergency.",
     },
     {
-      q: "What if my child has an allergy or condition not listed on the standard form?",
-      a: "Contact the organiser directly and ask for it to be added or attached as a supplementary note. Do not assume a general medical conditions field will be read as thoroughly as a specific, flagged addition, particularly for anything requiring urgent recognition such as a severe allergy or epilepsy.",
+      q: "What if my child has a condition not listed on the form?",
+      a: "Contact the organiser directly and ask to add a supplementary note. Do not assume general fields are read as thoroughly as specific, flagged instructions for severe allergies or epilepsy.",
     },
     {
-      q: "Do I need to sign a new form for every trip, or does one form cover a whole school year?",
-      a: "This depends on the organisation's own policy, but most schools and clubs use a fresh form for each significant trip, since emergency contacts, medical information and consent needs can change, and destination-specific risks differ between a local day trip and an international tour.",
+      q: "Do I need to sign a new form for every trip?",
+      a: "Usually yes. Fresh forms ensure emergency contacts and medical information are current. Risks also differ between a local day trip and an international sports tour.",
     },
     {
-      q: "Can I decline the photography consent but still let my child go on the trip?",
-      a: "Generally yes. Photography or filming consent is usually a separate checkbox precisely so it can be declined independently of the core travel and medical consent, though it's worth confirming with the organiser how they'll manage group photos in practice if your child opts out.",
+      q: "Can I decline photography but still let my child go?",
+      a: "Generally yes. Photography consent is usually a separate checkbox on the parental consent form so it can be declined independently of the trip permission.",
     },
     {
       q: "What happens if only one parent signs this form?",
-      a: "Most schools and clubs only require the signature of the parent or guardian who is the primary point of contact for the child, similar to a general permission slip, and do not typically require both parents to sign for a supervised group trip in the way some border-crossing travel letters do. If there is a court order or custody arrangement affecting travel decisions, tell the organiser directly so they can handle it appropriately.",
+      a: "Most organisations only require one signature for group trips. If a court order affects travel, tell the organiser directly. This is simpler than some international travel letters which may require both signatures.",
     },
   ],
 };

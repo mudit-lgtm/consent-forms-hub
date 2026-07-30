@@ -63,7 +63,10 @@ export function buildHead({
       mainEntity: faqs.map((f) => ({
         "@type": "Question",
         name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: f.a.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1"),
+        },
       })),
     });
   }

@@ -110,6 +110,7 @@ export const content: PageContent = {
         "Most protocols recommend a short observation period after injection. This is commonly around 15 minutes. It helps catch rare cases of immediate allergic reactions in the clinical setting.",
         "Include this as a tick box on the consent form. Note the time the patient left the clinic. It demonstrates that the safety step was offered and taken. This is a best practice for medical consent sessions.",
       ],
+    },
     {
       h2: "Country differences: US CDC guidance versus the UK NHS schedule",
       body: [

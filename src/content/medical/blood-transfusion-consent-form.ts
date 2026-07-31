@@ -105,6 +105,7 @@ export const content: PageContent = {
         "An advance refusal is only valid if made by a patient with capacity. This refers to their ability to make that decision at the time it was recorded. If a patient later loses capacity, a properly made prior refusal still applies.",
         "Refusal by a parent on behalf of a child is treated differently. Clinical teams and courts may review these decisions if they conflict with the child\'s best interests. This form is not for that situation. Seek specialist guidance for paediatric cases involving [X-ray consent](/medical-consent-forms/x-ray-consent-form/) or other treatments.",
       ],
+    },
     {
       h2: "Country differences: US transfusion consent versus UK NHS practice",
       body: [

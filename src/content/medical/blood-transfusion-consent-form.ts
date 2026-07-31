@@ -52,13 +52,17 @@ export const content: PageContent = {
   crumb: "Blood transfusion consent",
   siloId: "medical",
   h1: "Blood Transfusion Consent Form: Risks, Alternatives and Advance Refusal",
-  metaTitle: "Blood Transfusion Consent Form Template | ConsentForms.xyz",
+  metaTitle: "Blood Transfusion Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A blood transfusion consent form covering blood products, transfusion risks, cell salvage and alternatives, plus dedicated wording for advance refusal of blood products, including for Jehovah's Witness patients.",
+    "Free blood transfusion consent form template covering blood products, transfusion risks, cell salvage alternatives and advance refusal of blood products, including for Jehovah's Witness patients.",
+  primaryKeyword: "blood transfusion consent form",
+  imageAlt: "Blood transfusion consent form template with blood product, risk disclosure and advance refusal fields",
+  hreflang: true,
   lede: [
-    "Consent to a blood transfusion carries a weight that many other medical consents do not, because it sits at the intersection of clinical risk, personal belief, and — in the case of advance refusal — decisions that can genuinely be life-or-death. A form that only asks 'do you agree to a transfusion, yes or no' is not doing enough: it needs to cover which specific products are involved, what the alternatives are, and how a patient who wishes to refuse blood, wholly or in part, can record that decision clearly enough to be honoured later.",
-    "This page sets out a transfusion-specific consent form covering blood products and their risks, cell salvage as an alternative, and a dedicated advance refusal section written for patients — including Jehovah's Witness patients — who wish to decline some or all blood products in advance.",
+    "A blood transfusion consent form sits at the intersection of clinical risk and personal belief, and — in the case of advance refusal — records decisions that can be life-or-death. A form that only asks 'do you agree to a transfusion?' is not enough.",
+    "This transfusion consent form template names the specific blood products involved, sets out the risks and the alternatives, and gives patients a dedicated advance refusal section. It works as a patient consent form for surgery, anaemia treatment or emergency planning, and as an informed consent form in healthcare settings across the US, UK, Canada and Australia.",
   ],
+
   templates: [template],
   sections: [
     {
@@ -106,8 +110,40 @@ export const content: PageContent = {
         "Refusal by a parent on behalf of a child is treated differently. Clinical teams and courts may review these decisions if they conflict with the child\'s best interests. This form is not for that situation. Seek specialist guidance for paediatric cases involving [X-ray consent](/medical-consent-forms/x-ray-consent-form/) or other treatments.",
       ],
     },
+    {
+      h2: "Country differences: US transfusion consent versus UK NHS practice",
+      body: [
+        "Transfusion is one of the most tightly regulated treatments in medicine, and the oversight bodies differ by country. Adapt the blood transfusion consent form to the framework that applies where the transfusion is given.",
+      ],
+      subs: [
+        {
+          h3: "United States",
+          body: [
+            "Blood establishments and hospital transfusion services are regulated by the FDA, with AABB standards governing hospital practice and The Joint Commission expecting documented informed consent that names risks, benefits and alternatives.",
+            "Many states have specific statutes requiring patients to be offered information about autologous and directed donation before an elective transfusion, and reactions are reported through the hospital's haemovigilance programme to the FDA.",
+          ],
+        },
+        {
+          h3: "United Kingdom (NHS)",
+          body: [
+            "NHS transfusions follow the Blood Safety and Quality Regulations, NHS Blood and Transplant supply rules, and NICE guidance on transfusion thresholds, with consent recorded in the patient's notes and adverse events reported to SHOT and the MHRA.",
+            "UK trusts also apply a positive-patient-identification bedside check and, for planned surgery, patient blood management pathways that treat iron therapy and cell salvage as first-line alternatives before donor blood.",
+          ],
+        },
+        {
+          h3: "Canada, Australia and New Zealand",
+          body: [
+            "Canadian Blood Services and Héma-Québec supply components under Health Canada regulation, Australia uses the National Blood Authority Patient Blood Management Guidelines with Lifeblood supply, and New Zealand follows NZ Blood Service standards.",
+          ],
+        },
+      ],
+      after: [
+        "Advance refusal wording should also reflect local law: an advance directive in the US, an advance decision to refuse treatment under the Mental Capacity Act in England and Wales, and provincial or state equivalents elsewhere. See the [surgery consent form](/medical-consent-forms/surgery-consent-form/) page for how this interacts with operative consent.",
+      ],
+    },
   ],
   faqs: [
+
     {
       q: "Can I refuse a blood transfusion but still accept cell salvage?",
       a: "Yes. Cell salvage returns your own blood rather than donor blood. Record this as a separate decision on the form rather than assuming a refusal of donor blood also covers cell salvage.",

@@ -49,13 +49,17 @@ export const content: PageContent = {
   crumb: "X-ray consent",
   siloId: "medical",
   h1: "X-Ray Consent Form: Radiation Dose, Pregnancy Checks and Paediatric Imaging",
-  metaTitle: "X-Ray Consent Form Template (UK) | ConsentForms.xyz",
+  metaTitle: "X-Ray Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A downloadable X-ray consent form covering ionising radiation dose information, pregnancy screening, paediatric imaging safeguards, and the differences between dental and medical radiograph consent.",
+    "Free X-ray consent form template covering ionising radiation dose information, pregnancy screening, paediatric imaging safeguards and the difference between dental and medical radiograph consent.",
+  primaryKeyword: "x-ray consent form",
+  imageAlt: "X-ray consent form template with radiation dose, pregnancy screening and paediatric imaging fields",
+  hreflang: true,
   lede: [
-    "X-rays sit in an unusual spot in medical consent: they are extremely common, usually quick, and rarely carry meaningful risk for an individual examination — yet they involve ionising radiation, which means the consent conversation has to cover a genuine (if small) risk that most other everyday imaging, like ultrasound, simply does not carry. Getting the balance right means giving patients honest, proportionate information without turning a five-minute chest X-ray into an alarming ordeal.",
-    "This page sets out an X-ray-specific consent form covering radiation dose information, pregnancy screening, paediatric imaging safeguards, and how the approach differs between a routine dental radiograph and a medical imaging department examination.",
+    "An X-ray consent form covers a risk most everyday imaging does not: ionising radiation. Individual exposures are small, but the radiology consent form still has to give honest, proportionate information rather than turning a five-minute chest X-ray into an ordeal.",
+    "This radiograph consent form template covers radiation dose information, pregnancy screening, paediatric imaging safeguards, and how the medical imaging consent form differs from a routine dental radiograph consent. It sits alongside our wider set of [medical consent forms](/medical-consent-forms/) as a patient consent form for diagnostic imaging.",
   ],
+
   templates: [template],
   sections: [
     {
@@ -101,8 +105,35 @@ export const content: PageContent = {
         "Match the formality to the risk involved. Written forms provide a documented record of the safety conversation. This is helpful if questions about radiation exposure arise later in the patient\'s care journey.",
       ],
     },
+    {
+      h2: "Country differences in radiography consent",
+      body: [
+        "Radiation protection law differs by country, so an X-ray consent form should reference the framework that applies locally.",
+      ],
+      subs: [
+        {
+          h3: "United States",
+          body: [
+            "The FDA regulates imaging equipment, and ACR Appropriateness Criteria guide referral justification. Written consent is uncommon for plain radiographs but expected for contrast studies and interventional imaging.",
+          ],
+        },
+        {
+          h3: "United Kingdom",
+          body: [
+            "The Ionising Radiation (Medical Exposure) Regulations require a named referrer, practitioner and operator, with every NHS exposure formally justified and pregnancy status checked before abdominal and pelvic imaging.",
+          ],
+        },
+        {
+          h3: "Canada, Australia and New Zealand",
+          body: [
+            "Canadian provinces apply Health Canada safety codes, Australia follows the ARPANSA Code of Practice, and New Zealand works to the Radiation Safety Act, all built on the same justification and dose-limitation principles.",
+          ],
+        },
+      ],
+    },
   ],
   faqs: [
+
     {
       q: "Do I need to sign a consent form for every X-ray?",
       a: "No. Most low-dose X-rays are consented to verbally. A written medical consent form is used for higher-dose exams, children, or cases involving pregnancy checks.",

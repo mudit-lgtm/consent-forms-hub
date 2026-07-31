@@ -54,13 +54,17 @@ export const content: PageContent = {
   crumb: "Vaccine consent",
   siloId: "medical",
   h1: "Vaccine Consent Form: Immunisation Screening, Allergy Checks and Dose Records",
-  metaTitle: "Vaccine Consent Form Template (UK) | ConsentForms.xyz",
+  metaTitle: "Vaccine Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A downloadable vaccine consent form with pre-vaccination screening questions, allergy checks, a batch and dose record, and parental consent wording for school and workplace immunisation clinics.",
+    "Free vaccine consent form template with pre-vaccination screening questions, allergy checks, dose and batch record, and parental consent wording for school and workplace immunisation clinics.",
+  primaryKeyword: "vaccine consent form",
+  imageAlt: "Vaccine consent form template with screening questions, allergy checks and dose and batch record fields",
+  hreflang: true,
   lede: [
-    "Vaccination consent is different from most other medical consent because it is so often given away from a GP surgery: in school halls, workplace flu clinics, community pharmacies and pop-up sites during a mass immunisation campaign. The paperwork has to do more work in less time — screening someone for contraindications, recording exactly which product and batch they received, and, for children, capturing a parent's consent when the parent is not standing in the room.",
-    "This page sets out a vaccine-specific consent form covering pre-vaccination screening, allergy and medication checks, dose and batch recording, and the particular arrangements needed for school-age immunisation and parental consent given at a distance.",
+    "A vaccine consent form has to do more work than most medical paperwork, because vaccination so often happens away from a clinic: school halls, workplace flu clinics, pharmacies and pop-up immunisation sites. The form screens for contraindications, records the exact product and batch given, and captures parental consent when the parent is not in the room.",
+    "This immunisation consent form template covers pre-vaccination screening, allergy and medication checks, dose and batch recording, and the parental consent wording needed for school-age vaccination programmes. It works as a flu vaccine consent form, a childhood immunisation consent form, or a general patient consent form for any scheduled dose.",
   ],
+
   templates: [template],
   sections: [
     {
@@ -107,8 +111,40 @@ export const content: PageContent = {
         "Include this as a tick box on the consent form. Note the time the patient left the clinic. It demonstrates that the safety step was offered and taken. This is a best practice for medical consent sessions.",
       ],
     },
+    {
+      h2: "Country differences: US CDC guidance versus the UK NHS schedule",
+      body: [
+        "Vaccination is regulated very differently on either side of the Atlantic, so a vaccine consent form used in one country should not be dropped unedited into another. The screening wording, the schedule referenced, and the legally required paperwork all change.",
+      ],
+      subs: [
+        {
+          h3: "United States (CDC)",
+          body: [
+            "Vaccines follow the CDC immunization schedule published by the Advisory Committee on Immunization Practices, and providers must hand the patient or parent the current CDC Vaccine Information Statement (VIS) before every dose.",
+            "Federal law requires the vaccinator to record the vaccine name, manufacturer, lot number, date and the VIS edition date. Many states also require parental signature for school-entry immunisations, and reportable events go to VAERS.",
+          ],
+        },
+        {
+          h3: "United Kingdom (NHS)",
+          body: [
+            "The UK follows the NHS vaccination schedule set out in the Green Book (Immunisation against Infectious Disease) and JCVI advice, with school-age doses delivered by NHS school-aged immunisation teams using consent forms sent home in advance.",
+            "Instead of a VIS, patients receive the relevant patient information leaflet, doses are given under a Patient Group Direction or a Patient Specific Direction, and suspected reactions are reported through the MHRA Yellow Card scheme.",
+          ],
+        },
+        {
+          h3: "Canada, Australia and New Zealand",
+          body: [
+            "Canada uses provincial schedules based on NACI advice, Australia follows the National Immunisation Program schedule with ATAGI guidance and AIR reporting, and New Zealand uses the National Immunisation Schedule with AIR recording.",
+          ],
+        },
+      ],
+      after: [
+        "Whichever schedule applies, keep the dose and batch block on the [medical consent form](/medical-consent-forms/) identical — recall tracing works the same way everywhere.",
+      ],
+    },
   ],
   faqs: [
+
     {
       q: "Can a vaccine be given if a screening question is answered 'yes'?",
       a: "Often yes, once discussed. A 'yes' answer should prompt a short conversation with the vaccinator rather than an automatic refusal in the informed consent process.",

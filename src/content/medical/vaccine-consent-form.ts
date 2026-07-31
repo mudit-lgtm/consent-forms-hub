@@ -110,9 +110,40 @@ export const content: PageContent = {
         "Most protocols recommend a short observation period after injection. This is commonly around 15 minutes. It helps catch rare cases of immediate allergic reactions in the clinical setting.",
         "Include this as a tick box on the consent form. Note the time the patient left the clinic. It demonstrates that the safety step was offered and taken. This is a best practice for medical consent sessions.",
       ],
+    {
+      h2: "Country differences: US CDC guidance versus the UK NHS schedule",
+      body: [
+        "Vaccination is regulated very differently on either side of the Atlantic, so a vaccine consent form used in one country should not be dropped unedited into another. The screening wording, the schedule referenced, and the legally required paperwork all change.",
+      ],
+      subs: [
+        {
+          h3: "United States (CDC)",
+          body: [
+            "Vaccines follow the CDC immunization schedule published by the Advisory Committee on Immunization Practices, and providers must hand the patient or parent the current CDC Vaccine Information Statement (VIS) before every dose.",
+            "Federal law requires the vaccinator to record the vaccine name, manufacturer, lot number, date and the VIS edition date. Many states also require parental signature for school-entry immunisations, and reportable events go to VAERS.",
+          ],
+        },
+        {
+          h3: "United Kingdom (NHS)",
+          body: [
+            "The UK follows the NHS vaccination schedule set out in the Green Book (Immunisation against Infectious Disease) and JCVI advice, with school-age doses delivered by NHS school-aged immunisation teams using consent forms sent home in advance.",
+            "Instead of a VIS, patients receive the relevant patient information leaflet, doses are given under a Patient Group Direction or a Patient Specific Direction, and suspected reactions are reported through the MHRA Yellow Card scheme.",
+          ],
+        },
+        {
+          h3: "Canada, Australia and New Zealand",
+          body: [
+            "Canada uses provincial schedules based on NACI advice, Australia follows the National Immunisation Program schedule with ATAGI guidance and AIR reporting, and New Zealand uses the National Immunisation Schedule with AIR recording.",
+          ],
+        },
+      ],
+      after: [
+        "Whichever schedule applies, keep the dose and batch block on the [medical consent form](/medical-consent-forms/) identical — recall tracing works the same way everywhere.",
+      ],
     },
   ],
   faqs: [
+
     {
       q: "Can a vaccine be given if a screening question is answered 'yes'?",
       a: "Often yes, once discussed. A 'yes' answer should prompt a short conversation with the vaccinator rather than an automatic refusal in the informed consent process.",

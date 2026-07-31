@@ -105,8 +105,35 @@ export const content: PageContent = {
         "Match the formality to the risk involved. Written forms provide a documented record of the safety conversation. This is helpful if questions about radiation exposure arise later in the patient\'s care journey.",
       ],
     },
+    {
+      h2: "Country differences in radiography consent",
+      body: [
+        "Radiation protection law differs by country, so an X-ray consent form should reference the framework that applies locally.",
+      ],
+      subs: [
+        {
+          h3: "United States",
+          body: [
+            "The FDA regulates imaging equipment, and ACR Appropriateness Criteria guide referral justification. Written consent is uncommon for plain radiographs but expected for contrast studies and interventional imaging.",
+          ],
+        },
+        {
+          h3: "United Kingdom",
+          body: [
+            "The Ionising Radiation (Medical Exposure) Regulations require a named referrer, practitioner and operator, with every NHS exposure formally justified and pregnancy status checked before abdominal and pelvic imaging.",
+          ],
+        },
+        {
+          h3: "Canada, Australia and New Zealand",
+          body: [
+            "Canadian provinces apply Health Canada safety codes, Australia follows the ARPANSA Code of Practice, and New Zealand works to the Radiation Safety Act, all built on the same justification and dose-limitation principles.",
+          ],
+        },
+      ],
+    },
   ],
   faqs: [
+
     {
       q: "Do I need to sign a consent form for every X-ray?",
       a: "No. Most low-dose X-rays are consented to verbally. A written medical consent form is used for higher-dose exams, children, or cases involving pregnancy checks.",

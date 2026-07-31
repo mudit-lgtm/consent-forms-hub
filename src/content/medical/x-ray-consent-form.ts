@@ -49,13 +49,17 @@ export const content: PageContent = {
   crumb: "X-ray consent",
   siloId: "medical",
   h1: "X-Ray Consent Form: Radiation Dose, Pregnancy Checks and Paediatric Imaging",
-  metaTitle: "X-Ray Consent Form Template (UK) | ConsentForms.xyz",
+  metaTitle: "X-Ray Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A downloadable X-ray consent form covering ionising radiation dose information, pregnancy screening, paediatric imaging safeguards, and the differences between dental and medical radiograph consent.",
+    "Free X-ray consent form template covering ionising radiation dose information, pregnancy screening, paediatric imaging safeguards and the difference between dental and medical radiograph consent.",
+  primaryKeyword: "x-ray consent form",
+  imageAlt: "X-ray consent form template with radiation dose, pregnancy screening and paediatric imaging fields",
+  hreflang: true,
   lede: [
-    "X-rays sit in an unusual spot in medical consent: they are extremely common, usually quick, and rarely carry meaningful risk for an individual examination — yet they involve ionising radiation, which means the consent conversation has to cover a genuine (if small) risk that most other everyday imaging, like ultrasound, simply does not carry. Getting the balance right means giving patients honest, proportionate information without turning a five-minute chest X-ray into an alarming ordeal.",
-    "This page sets out an X-ray-specific consent form covering radiation dose information, pregnancy screening, paediatric imaging safeguards, and how the approach differs between a routine dental radiograph and a medical imaging department examination.",
+    "An X-ray consent form covers a risk most everyday imaging does not: ionising radiation. Individual exposures are small, but the radiology consent form still has to give honest, proportionate information rather than turning a five-minute chest X-ray into an ordeal.",
+    "This radiograph consent form template covers radiation dose information, pregnancy screening, paediatric imaging safeguards, and how the medical imaging consent form differs from a routine dental radiograph consent. It sits alongside our wider set of [medical consent forms](/medical-consent-forms/) as a patient consent form for diagnostic imaging.",
   ],
+
   templates: [template],
   sections: [
     {

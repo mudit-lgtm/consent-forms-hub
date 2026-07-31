@@ -52,13 +52,17 @@ export const content: PageContent = {
   crumb: "Blood transfusion consent",
   siloId: "medical",
   h1: "Blood Transfusion Consent Form: Risks, Alternatives and Advance Refusal",
-  metaTitle: "Blood Transfusion Consent Form Template | ConsentForms.xyz",
+  metaTitle: "Blood Transfusion Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A blood transfusion consent form covering blood products, transfusion risks, cell salvage and alternatives, plus dedicated wording for advance refusal of blood products, including for Jehovah's Witness patients.",
+    "Free blood transfusion consent form template covering blood products, transfusion risks, cell salvage alternatives and advance refusal of blood products, including for Jehovah's Witness patients.",
+  primaryKeyword: "blood transfusion consent form",
+  imageAlt: "Blood transfusion consent form template with blood product, risk disclosure and advance refusal fields",
+  hreflang: true,
   lede: [
-    "Consent to a blood transfusion carries a weight that many other medical consents do not, because it sits at the intersection of clinical risk, personal belief, and — in the case of advance refusal — decisions that can genuinely be life-or-death. A form that only asks 'do you agree to a transfusion, yes or no' is not doing enough: it needs to cover which specific products are involved, what the alternatives are, and how a patient who wishes to refuse blood, wholly or in part, can record that decision clearly enough to be honoured later.",
-    "This page sets out a transfusion-specific consent form covering blood products and their risks, cell salvage as an alternative, and a dedicated advance refusal section written for patients — including Jehovah's Witness patients — who wish to decline some or all blood products in advance.",
+    "A blood transfusion consent form sits at the intersection of clinical risk and personal belief, and — in the case of advance refusal — records decisions that can be life-or-death. A form that only asks 'do you agree to a transfusion?' is not enough.",
+    "This transfusion consent form template names the specific blood products involved, sets out the risks and the alternatives, and gives patients a dedicated advance refusal section. It works as a patient consent form for surgery, anaemia treatment or emergency planning, and as an informed consent form in healthcare settings across the US, UK, Canada and Australia.",
   ],
+
   templates: [template],
   sections: [
     {

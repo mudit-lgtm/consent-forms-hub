@@ -54,13 +54,17 @@ export const content: PageContent = {
   crumb: "Vaccine consent",
   siloId: "medical",
   h1: "Vaccine Consent Form: Immunisation Screening, Allergy Checks and Dose Records",
-  metaTitle: "Vaccine Consent Form Template (UK) | ConsentForms.xyz",
+  metaTitle: "Vaccine Consent Form Template — Free PDF & Word",
   metaDescription:
-    "A downloadable vaccine consent form with pre-vaccination screening questions, allergy checks, a batch and dose record, and parental consent wording for school and workplace immunisation clinics.",
+    "Free vaccine consent form template with pre-vaccination screening questions, allergy checks, dose and batch record, and parental consent wording for school and workplace immunisation clinics.",
+  primaryKeyword: "vaccine consent form",
+  imageAlt: "Vaccine consent form template with screening questions, allergy checks and dose and batch record fields",
+  hreflang: true,
   lede: [
-    "Vaccination consent is different from most other medical consent because it is so often given away from a GP surgery: in school halls, workplace flu clinics, community pharmacies and pop-up sites during a mass immunisation campaign. The paperwork has to do more work in less time — screening someone for contraindications, recording exactly which product and batch they received, and, for children, capturing a parent's consent when the parent is not standing in the room.",
-    "This page sets out a vaccine-specific consent form covering pre-vaccination screening, allergy and medication checks, dose and batch recording, and the particular arrangements needed for school-age immunisation and parental consent given at a distance.",
+    "A vaccine consent form has to do more work than most medical paperwork, because vaccination so often happens away from a clinic: school halls, workplace flu clinics, pharmacies and pop-up immunisation sites. The form screens for contraindications, records the exact product and batch given, and captures parental consent when the parent is not in the room.",
+    "This immunisation consent form template covers pre-vaccination screening, allergy and medication checks, dose and batch recording, and the parental consent wording needed for school-age vaccination programmes. It works as a flu vaccine consent form, a childhood immunisation consent form, or a general patient consent form for any scheduled dose.",
   ],
+
   templates: [template],
   sections: [
     {

@@ -10,6 +10,7 @@ import { DocPreview } from "./DocPreview";
 import { HowItWorks } from "./HowItWorks";
 import { TableOfContents, type TocItem } from "./TableOfContents";
 import { RichText } from "./RichText";
+import { FillOnline } from "./FillOnline";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];

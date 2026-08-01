@@ -49,12 +49,20 @@ const BADGES = [
 
 export function ContentPage({ content }: { content: PageContent }) {
   const template = content.templates?.[0];
+  const fillable = Boolean(template && content.fillOnline);
   const toc: TocItem[] = [
     ...(template ? [{ id: "download", label: "Download the template" }] : []),
     ...content.sections.map((s) => ({ id: slug(s.h2), label: s.h2 })),
-    ...(template ? [{ id: "sample-document", label: `Sample ${template.title}` }] : []),
+    ...(template
+      ? [
+          fillable
+            ? { id: "fill-online", label: `Fill out the ${template.title} online` }
+            : { id: "sample-document", label: `Sample ${template.title}` },
+        ]
+      : []),
     ...content.faqs.map((f) => ({ id: slug(f.q), label: f.q })),
   ];
+
 
   return (
     <div>

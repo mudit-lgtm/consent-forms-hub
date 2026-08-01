@@ -217,14 +217,32 @@ export function ContentPage({ content }: { content: PageContent }) {
             </section>
           )}
 
-
-          {/* ---------- FAQs as individual H2 sections ---------- */}
-          {content.faqs.map((f) => (
-            <section key={f.q} id={slug(f.q)} className="mt-12 scroll-mt-24">
-              <h2 className="font-display text-2xl leading-snug sm:text-3xl">{f.q}</h2>
-              <p className="mt-3 leading-relaxed text-muted-foreground"><RichText text={f.a} /></p>
+          {/* ---------- FAQs (accordion — answers stay in the SSR HTML) ---------- */}
+          {content.faqs.length > 0 && (
+            <section className="mt-14">
+              <h2 className="font-display text-3xl">Frequently asked questions</h2>
+              <div className="mt-5 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card shadow-card">
+                {content.faqs.map((f) => (
+                  <details
+                    key={f.q}
+                    id={slug(f.q)}
+                    className="group scroll-mt-24 px-5 py-4 [&_summary::-webkit-details-marker]:hidden"
+                  >
+                    <summary className="flex cursor-pointer list-none items-start justify-between gap-4 marker:content-none">
+                      <h3 className="font-display text-lg leading-snug">{f.q}</h3>
+                      <span className="mt-1 shrink-0 text-xl leading-none text-muted-foreground transition-transform group-open:rotate-45">
+                        +
+                      </span>
+                    </summary>
+                    <p className="mt-3 leading-relaxed text-muted-foreground">
+                      <RichText text={f.a} />
+                    </p>
+                  </details>
+                ))}
+              </div>
             </section>
-          ))}
+          )}
+
 
           <Disclaimer />
           <RelatedForms path={content.path} siloId={content.siloId} />

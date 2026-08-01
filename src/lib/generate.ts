@@ -237,8 +237,8 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
         );
         break;
     }
+  });
 
-  }
 
   const doc = new Document({
     styles: { default: { document: { run: { font: "Arial", size: 22 } } } },

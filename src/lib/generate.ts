@@ -66,6 +66,11 @@ export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
         pageBreak(8);
         doc.setDrawColor(90, 90, 90);
         doc.rect(M, y - 3.4, 4, 4);
+        if (values?.[id] === true) {
+          doc.setFont("helvetica", "bold");
+          doc.setFontSize(9);
+          doc.text("X", M + 0.9, y - 0.4);
+        }
         doc.setFont("helvetica", "normal");
         doc.setFontSize(10);
         {
@@ -81,28 +86,48 @@ export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
         }
         y += 1;
         break;
-      case "field":
+      case "field": {
         pageBreak(12);
         doc.setFont("helvetica", "normal");
         doc.setFontSize(9);
         doc.text(b.label, M, y);
+        const v = vs(values, id);
+        if (v) {
+          doc.setFontSize(10.5);
+          doc.setFont("helvetica", "bold");
+          doc.text(doc.splitTextToSize(v, W)[0] as string, M, y + 4.6);
+          doc.setFont("helvetica", "normal");
+        }
         doc.setDrawColor(140, 140, 140);
         doc.line(M, y + 5.5, M + W, y + 5.5);
         y += 12;
         break;
-      case "sig":
+      }
+      case "sig": {
         pageBreak(20);
+        const name = vs(values, id);
+        const date = vs(values, `${id}-date`);
+        if (name || date) {
+          doc.setFont("times", "italic");
+          doc.setFontSize(13);
+          if (name) doc.text(name, M + 1, y + 6.5);
+          doc.setFont("helvetica", "normal");
+          doc.setFontSize(10);
+          if (date) doc.text(date, M + W * 0.65 + 1, y + 6.5);
+        }
         doc.setDrawColor(60, 60, 60);
         doc.line(M, y + 8, M + W * 0.55, y + 8);
         doc.line(M + W * 0.65, y + 8, M + W, y + 8);
         doc.setFont("helvetica", "normal");
         doc.setFontSize(9);
         doc.text(`${b.label} — signature`, M, y + 13);
-        doc.text("Date (DD/MM/YYYY)", M + W * 0.65, y + 13);
+        doc.text("Date", M + W * 0.65, y + 13);
         y += 22;
         break;
+      }
     }
-  }
+  });
+
 
   // Footer disclaimer on every page
   const pages = doc.getNumberOfPages();

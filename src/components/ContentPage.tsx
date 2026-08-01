@@ -190,8 +190,15 @@ export function ContentPage({ content }: { content: PageContent }) {
             ))}
           </article>
 
+          {/* ---------- Fill online (replaces the static sample) ---------- */}
+          {fillable && template && (
+            <div className="rounded-2xl border border-border bg-surface p-4 sm:p-8">
+              <FillOnline template={template} />
+            </div>
+          )}
+
           {/* ---------- Sample document ---------- */}
-          {template && (
+          {!fillable && template && (
             <section id="sample-document" className="mt-14 scroll-mt-24">
               <h2 className="font-display text-3xl">Sample {template.title}</h2>
               <p className="mt-2 text-sm text-muted-foreground">
@@ -208,6 +215,7 @@ export function ContentPage({ content }: { content: PageContent }) {
               </div>
             </section>
           )}
+
 
           {/* ---------- FAQs as individual H2 sections ---------- */}
           {content.faqs.map((f) => (

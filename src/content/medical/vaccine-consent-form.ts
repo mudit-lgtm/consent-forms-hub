@@ -66,6 +66,7 @@ export const content: PageContent = {
   ],
 
   templates: [template],
+  fillOnline: true,
   sections: [
     {
       h2: "Why screening questions sit inside the consent form",

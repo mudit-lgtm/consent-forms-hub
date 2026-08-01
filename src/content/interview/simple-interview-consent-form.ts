@@ -37,6 +37,7 @@ export const content: PageContent = {
     "This guide provides a genuinely short template. It explains what is safe to leave out and flags situations where you should step up to a fuller [interview consent form](/interview-consent-form/).",
   ],
   templates: [template],
+  fillOnline: true,
   sections: [
     {
       h2: "When a simple interview consent form is enough",

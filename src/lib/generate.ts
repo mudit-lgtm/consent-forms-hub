@@ -1,11 +1,14 @@
 import type { Block, ConsentTemplate } from "./template-types";
+import type { FormValues } from "./form-engine";
+
+const vs = (values: FormValues | undefined, id: string) => String(values?.[id] ?? "").trim();
 
 const FOOTER =
   "This document is a general template and does not constitute legal or medical advice. Consult a qualified professional for advice specific to your situation and jurisdiction. Free template from consentforms.xyz";
 
 /* ------------------------------- PDF ------------------------------- */
 
-export async function downloadPdf(tpl: ConsentTemplate) {
+export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
   const { jsPDF } = await import("jspdf");
   const doc = new jsPDF({ unit: "mm", format: "a4" });
 
@@ -44,7 +47,8 @@ export async function downloadPdf(tpl: ConsentTemplate) {
   doc.setTextColor(20, 20, 20);
   y = 38;
 
-  for (const b of tpl.blocks) {
+  tpl.blocks.forEach((b, bi) => {
+    const id = `b${bi}`;
     switch (b.t) {
       case "h":
         y += 3;
@@ -62,6 +66,11 @@ export async function downloadPdf(tpl: ConsentTemplate) {
         pageBreak(8);
         doc.setDrawColor(90, 90, 90);
         doc.rect(M, y - 3.4, 4, 4);
+        if (values?.[id] === true) {
+          doc.setFont("helvetica", "bold");
+          doc.setFontSize(9);
+          doc.text("X", M + 0.9, y - 0.4);
+        }
         doc.setFont("helvetica", "normal");
         doc.setFontSize(10);
         {
@@ -77,28 +86,48 @@ export async function downloadPdf(tpl: ConsentTemplate) {
         }
         y += 1;
         break;
-      case "field":
+      case "field": {
         pageBreak(12);
         doc.setFont("helvetica", "normal");
         doc.setFontSize(9);
         doc.text(b.label, M, y);
+        const v = vs(values, id);
+        if (v) {
+          doc.setFontSize(10.5);
+          doc.setFont("helvetica", "bold");
+          doc.text(doc.splitTextToSize(v, W)[0] as string, M, y + 4.6);
+          doc.setFont("helvetica", "normal");
+        }
         doc.setDrawColor(140, 140, 140);
         doc.line(M, y + 5.5, M + W, y + 5.5);
         y += 12;
         break;
-      case "sig":
+      }
+      case "sig": {
         pageBreak(20);
+        const name = vs(values, id);
+        const date = vs(values, `${id}-date`);
+        if (name || date) {
+          doc.setFont("times", "italic");
+          doc.setFontSize(13);
+          if (name) doc.text(name, M + 1, y + 6.5);
+          doc.setFont("helvetica", "normal");
+          doc.setFontSize(10);
+          if (date) doc.text(date, M + W * 0.65 + 1, y + 6.5);
+        }
         doc.setDrawColor(60, 60, 60);
         doc.line(M, y + 8, M + W * 0.55, y + 8);
         doc.line(M + W * 0.65, y + 8, M + W, y + 8);
         doc.setFont("helvetica", "normal");
         doc.setFontSize(9);
         doc.text(`${b.label} — signature`, M, y + 13);
-        doc.text("Date (DD/MM/YYYY)", M + W * 0.65, y + 13);
+        doc.text("Date", M + W * 0.65, y + 13);
         y += 22;
         break;
+      }
     }
-  }
+  });
+
 
   // Footer disclaimer on every page
   const pages = doc.getNumberOfPages();
@@ -121,7 +150,7 @@ export async function downloadPdf(tpl: ConsentTemplate) {
 
 /* ------------------------------- DOCX ------------------------------- */
 
-export async function downloadDocx(tpl: ConsentTemplate) {
+export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
   const [
     { Document, Packer, Paragraph, TextRun, BorderStyle, AlignmentType, Footer, HeadingLevel },
     { saveAs },
@@ -147,7 +176,8 @@ export async function downloadDocx(tpl: ConsentTemplate) {
   const run = (text: string, opts: Record<string, unknown> = {}) =>
     new TextRun({ text, font: "Arial", size: 22, ...opts });
 
-  for (const b of tpl.blocks as Block[]) {
+  (tpl.blocks as Block[]).forEach((b, bi) => {
+    const id = `b${bi}`;
     switch (b.t) {
       case "h":
         children.push(
@@ -166,7 +196,9 @@ export async function downloadDocx(tpl: ConsentTemplate) {
           new Paragraph({
             spacing: { after: 120 },
             indent: { left: 360, hanging: 360 },
-            children: [run(`\u2610\u00A0\u00A0${b.text}`)],
+            children: [
+              run(`${values?.[id] === true ? "\u2612" : "\u2610"}\u00A0\u00A0${b.text}`),
+            ],
           }),
         );
         break;
@@ -176,25 +208,37 @@ export async function downloadDocx(tpl: ConsentTemplate) {
             spacing: { before: 120, after: 40 },
             children: [run(b.label, { size: 18, color: "555555" })],
           }),
-          new Paragraph({ spacing: { after: 200 }, border: underline, children: [run(" ")] }),
+          new Paragraph({
+            spacing: { after: 200 },
+            border: underline,
+            children: [run(vs(values, id) || " ", { bold: !!vs(values, id) })],
+          }),
         );
         break;
       case "sig":
         children.push(
-          new Paragraph({ spacing: { before: 320 }, border: underline, children: [run(" ")] }),
+          new Paragraph({
+            spacing: { before: 320 },
+            border: underline,
+            children: [run(vs(values, id) || " ", { italics: true, size: 26 })],
+          }),
           new Paragraph({
             spacing: { after: 240 },
             children: [run(`${b.label} — signature`, { size: 18, color: "555555" })],
           }),
-          new Paragraph({ border: underline, children: [run(" ")] }),
+          new Paragraph({
+            border: underline,
+            children: [run(vs(values, `${id}-date`) || " ")],
+          }),
           new Paragraph({
             spacing: { after: 240 },
-            children: [run("Date (DD/MM/YYYY)", { size: 18, color: "555555" })],
+            children: [run("Date", { size: 18, color: "555555" })],
           }),
         );
         break;
     }
-  }
+  });
+
 
   const doc = new Document({
     styles: { default: { document: { run: { font: "Arial", size: 22 } } } },

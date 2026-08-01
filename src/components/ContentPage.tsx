@@ -10,6 +10,7 @@ import { DocPreview } from "./DocPreview";
 import { HowItWorks } from "./HowItWorks";
 import { TableOfContents, type TocItem } from "./TableOfContents";
 import { RichText } from "./RichText";
+import { FillOnline } from "./FillOnline";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];
@@ -49,12 +50,20 @@ const BADGES = [
 
 export function ContentPage({ content }: { content: PageContent }) {
   const template = content.templates?.[0];
+  const fillable = Boolean(template && content.fillOnline);
   const toc: TocItem[] = [
     ...(template ? [{ id: "download", label: "Download the template" }] : []),
     ...content.sections.map((s) => ({ id: slug(s.h2), label: s.h2 })),
-    ...(template ? [{ id: "sample-document", label: `Sample ${template.title}` }] : []),
+    ...(template
+      ? [
+          fillable
+            ? { id: "fill-online", label: `Fill out the ${template.title} online` }
+            : { id: "sample-document", label: `Sample ${template.title}` },
+        ]
+      : []),
     ...content.faqs.map((f) => ({ id: slug(f.q), label: f.q })),
   ];
+
 
   return (
     <div>
@@ -89,12 +98,13 @@ export function ContentPage({ content }: { content: PageContent }) {
 
               {template && (
                 <a
-                  href="#download"
+                  href={fillable ? "#fill-online" : "#download"}
                   className="mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground transition-opacity hover:opacity-90"
                 >
-                  Get this template
+                  {fillable ? "Create Document" : "Get this template"}
                 </a>
               )}
+
             </div>
 
             {template && (
@@ -181,8 +191,15 @@ export function ContentPage({ content }: { content: PageContent }) {
             ))}
           </article>
 
+          {/* ---------- Fill online (replaces the static sample) ---------- */}
+          {fillable && template && (
+            <div className="rounded-2xl border border-border bg-surface p-4 sm:p-8">
+              <FillOnline template={template} />
+            </div>
+          )}
+
           {/* ---------- Sample document ---------- */}
-          {template && (
+          {!fillable && template && (
             <section id="sample-document" className="mt-14 scroll-mt-24">
               <h2 className="font-display text-3xl">Sample {template.title}</h2>
               <p className="mt-2 text-sm text-muted-foreground">
@@ -199,6 +216,7 @@ export function ContentPage({ content }: { content: PageContent }) {
               </div>
             </section>
           )}
+
 
           {/* ---------- FAQs as individual H2 sections ---------- */}
           {content.faqs.map((f) => (

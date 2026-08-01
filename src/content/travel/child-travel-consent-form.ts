@@ -63,6 +63,7 @@ export const content: PageContent = {
     "This page explains what a standard letter should contain, when domestic trips need one as well as international trips, how notarisation works, and what actually happens when the letter is checked at a border or check-in desk.",
   ],
   templates: [template],
+  fillOnline: true,
   sections: [
     {
       h2: "Domestic travel requirements",

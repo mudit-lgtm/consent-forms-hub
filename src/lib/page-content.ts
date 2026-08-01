@@ -33,6 +33,9 @@ export interface PageContent {
   hreflang?: boolean;
   /** Zero, one or more downloadable templates. */
   templates?: ConsentTemplate[];
+  /** Enable the interactive fill-online + live preview section. */
+  fillOnline?: boolean;
+
   sections: Section[];
   faqs: Faq[];
 }

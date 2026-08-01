@@ -1,5 +1,6 @@
 import type { Block, ConsentTemplate } from "@/lib/template-types";
 import type { FormField, FormValues } from "@/lib/form-engine";
+import { formatDocDate } from "@/lib/date-format";
 
 /**
  * Isolated, print-styled render of the *document only* — title, fields, values,
@@ -19,13 +20,18 @@ export function FilledDoc({
   showExamples?: boolean;
 }) {
   const byId = new Map(fields.map((f) => [f.id, f]));
-  const val = (id: string) => String(values[id] ?? "").trim();
+  const style = template.dateStyle ?? "intl";
+  const val = (id: string) => formatDocDate(String(values[id] ?? "").trim(), style);
 
   const filled = (id: string) => {
     const v = val(id);
     if (v) return <span className="font-medium text-foreground">{v}</span>;
     if (!showExamples) return <span className="text-transparent">—</span>;
-    return <span className="text-muted-foreground/60 italic">{byId.get(id)?.example ?? ""}</span>;
+    return (
+      <span className="text-muted-foreground/60 italic">
+        {formatDocDate(byId.get(id)?.example ?? "", style)}
+      </span>
+    );
   };
 
   return (

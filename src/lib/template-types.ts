@@ -1,3 +1,4 @@
+import type { DateStyle } from "./date-format";
 /** Browser-safe template description shared by the PDF and DOCX generators. */
 export type Block =
   | { t: "h"; text: string }
@@ -13,5 +14,7 @@ export interface ConsentTemplate {
   subtitle: string;
   /** Download filename stem, e.g. "child-travel-consent-form" */
   fileStem: string;
+  /** Written date style for filled documents: "us" -> August 1, 2026; default "intl" -> 1 August 2026 */
+  dateStyle?: DateStyle;
   blocks: Block[];
 }

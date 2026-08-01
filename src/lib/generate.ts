@@ -176,7 +176,8 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
   const run = (text: string, opts: Record<string, unknown> = {}) =>
     new TextRun({ text, font: "Arial", size: 22, ...opts });
 
-  for (const b of tpl.blocks as Block[]) {
+  (tpl.blocks as Block[]).forEach((b, bi) => {
+    const id = `b${bi}`;
     switch (b.t) {
       case "h":
         children.push(
@@ -195,7 +196,9 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
           new Paragraph({
             spacing: { after: 120 },
             indent: { left: 360, hanging: 360 },
-            children: [run(`\u2610\u00A0\u00A0${b.text}`)],
+            children: [
+              run(`${values?.[id] === true ? "\u2612" : "\u2610"}\u00A0\u00A0${b.text}`),
+            ],
           }),
         );
         break;
@@ -205,24 +208,36 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
             spacing: { before: 120, after: 40 },
             children: [run(b.label, { size: 18, color: "555555" })],
           }),
-          new Paragraph({ spacing: { after: 200 }, border: underline, children: [run(" ")] }),
+          new Paragraph({
+            spacing: { after: 200 },
+            border: underline,
+            children: [run(vs(values, id) || " ", { bold: !!vs(values, id) })],
+          }),
         );
         break;
       case "sig":
         children.push(
-          new Paragraph({ spacing: { before: 320 }, border: underline, children: [run(" ")] }),
+          new Paragraph({
+            spacing: { before: 320 },
+            border: underline,
+            children: [run(vs(values, id) || " ", { italics: true, size: 26 })],
+          }),
           new Paragraph({
             spacing: { after: 240 },
             children: [run(`${b.label} — signature`, { size: 18, color: "555555" })],
           }),
-          new Paragraph({ border: underline, children: [run(" ")] }),
+          new Paragraph({
+            border: underline,
+            children: [run(vs(values, `${id}-date`) || " ")],
+          }),
           new Paragraph({
             spacing: { after: 240 },
-            children: [run("Date (DD/MM/YYYY)", { size: 18, color: "555555" })],
+            children: [run("Date", { size: 18, color: "555555" })],
           }),
         );
         break;
     }
+
   }
 
   const doc = new Document({

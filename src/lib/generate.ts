@@ -1,7 +1,9 @@
 import type { Block, ConsentTemplate } from "./template-types";
 import type { FormValues } from "./form-engine";
+import { formatDocDate, type DateStyle } from "./date-format";
 
-const vs = (values: FormValues | undefined, id: string) => String(values?.[id] ?? "").trim();
+const vs = (values: FormValues | undefined, id: string, style: DateStyle = "intl") =>
+  formatDocDate(String(values?.[id] ?? "").trim(), style);
 
 const FOOTER =
   "This document is a general template and does not constitute legal or medical advice. Consult a qualified professional for advice specific to your situation and jurisdiction. Free template from consentforms.xyz";
@@ -91,7 +93,7 @@ export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
         doc.setFont("helvetica", "normal");
         doc.setFontSize(9);
         doc.text(b.label, M, y);
-        const v = vs(values, id);
+        const v = vs(values, id, tpl.dateStyle);
         if (v) {
           doc.setFontSize(10.5);
           doc.setFont("helvetica", "bold");
@@ -105,8 +107,8 @@ export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
       }
       case "sig": {
         pageBreak(20);
-        const name = vs(values, id);
-        const date = vs(values, `${id}-date`);
+        const name = vs(values, id, tpl.dateStyle);
+        const date = vs(values, `${id}-date`, tpl.dateStyle);
         if (name || date) {
           doc.setFont("times", "italic");
           doc.setFontSize(13);
@@ -211,7 +213,7 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
           new Paragraph({
             spacing: { after: 200 },
             border: underline,
-            children: [run(vs(values, id) || " ", { bold: !!vs(values, id) })],
+            children: [run(vs(values, id, tpl.dateStyle) || " ", { bold: !!vs(values, id, tpl.dateStyle) })],
           }),
         );
         break;
@@ -220,7 +222,7 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
           new Paragraph({
             spacing: { before: 320 },
             border: underline,
-            children: [run(vs(values, id) || " ", { italics: true, size: 26 })],
+            children: [run(vs(values, id, tpl.dateStyle) || " ", { italics: true, size: 26 })],
           }),
           new Paragraph({
             spacing: { after: 240 },
@@ -228,7 +230,7 @@ export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
           }),
           new Paragraph({
             border: underline,
-            children: [run(vs(values, `${id}-date`) || " ")],
+            children: [run(vs(values, `${id}-date`, tpl.dateStyle) || " ")],
           }),
           new Paragraph({
             spacing: { after: 240 },

@@ -97,12 +97,13 @@ export function ContentPage({ content }: { content: PageContent }) {
 
               {template && (
                 <a
-                  href="#download"
+                  href={fillable ? "#fill-online" : "#download"}
                   className="mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground transition-opacity hover:opacity-90"
                 >
-                  Get this template
+                  {fillable ? "Create Document" : "Get this template"}
                 </a>
               )}
+
             </div>
 
             {template && (

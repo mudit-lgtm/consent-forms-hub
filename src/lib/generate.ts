@@ -1,11 +1,14 @@
 import type { Block, ConsentTemplate } from "./template-types";
+import type { FormValues } from "./form-engine";
+
+const vs = (values: FormValues | undefined, id: string) => String(values?.[id] ?? "").trim();
 
 const FOOTER =
   "This document is a general template and does not constitute legal or medical advice. Consult a qualified professional for advice specific to your situation and jurisdiction. Free template from consentforms.xyz";
 
 /* ------------------------------- PDF ------------------------------- */
 
-export async function downloadPdf(tpl: ConsentTemplate) {
+export async function downloadPdf(tpl: ConsentTemplate, values?: FormValues) {
   const { jsPDF } = await import("jspdf");
   const doc = new jsPDF({ unit: "mm", format: "a4" });
 
@@ -44,7 +47,8 @@ export async function downloadPdf(tpl: ConsentTemplate) {
   doc.setTextColor(20, 20, 20);
   y = 38;
 
-  for (const b of tpl.blocks) {
+  tpl.blocks.forEach((b, bi) => {
+    const id = `b${bi}`;
     switch (b.t) {
       case "h":
         y += 3;
@@ -121,7 +125,7 @@ export async function downloadPdf(tpl: ConsentTemplate) {
 
 /* ------------------------------- DOCX ------------------------------- */
 
-export async function downloadDocx(tpl: ConsentTemplate) {
+export async function downloadDocx(tpl: ConsentTemplate, values?: FormValues) {
   const [
     { Document, Packer, Paragraph, TextRun, BorderStyle, AlignmentType, Footer, HeadingLevel },
     { saveAs },

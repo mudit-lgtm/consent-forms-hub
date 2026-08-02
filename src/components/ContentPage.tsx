@@ -50,7 +50,9 @@ const BADGES = [
 
 export function ContentPage({ content }: { content: PageContent }) {
   const template = content.templates?.[0];
-  const fillable = Boolean(template && content.fillOnline);
+  // Fill-online is on for every page that ships a template; set
+  // `fillOnline: false` on a page to opt out.
+  const fillable = Boolean(template && content.fillOnline !== false);
   const toc: TocItem[] = [
     ...(template ? [{ id: "download", label: "Download the template" }] : []),
     ...content.sections.map((s) => ({ id: slug(s.h2), label: s.h2 })),

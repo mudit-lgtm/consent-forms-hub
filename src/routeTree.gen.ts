@@ -36,11 +36,16 @@ import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TravelConsentFormsIndexRouteImport } from './routes/travel-consent-forms.index'
+import { Route as NhsConsentFormsIndexRouteImport } from './routes/nhs-consent-forms.index'
 import { Route as MedicalConsentFormsIndexRouteImport } from './routes/medical-consent-forms.index'
 import { Route as TravelConsentFormsPassportConsentFormForMinorRouteImport } from './routes/travel-consent-forms.passport-consent-form-for-minor'
 import { Route as TravelConsentFormsParentalConsentFormForTravelRouteImport } from './routes/travel-consent-forms.parental-consent-form-for-travel'
 import { Route as TravelConsentFormsMinorTravelConsentFormRouteImport } from './routes/travel-consent-forms.minor-travel-consent-form'
 import { Route as TravelConsentFormsChildTravelConsentFormRouteImport } from './routes/travel-consent-forms.child-travel-consent-form'
+import { Route as NhsConsentFormsNhsConsentForm4RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-4'
+import { Route as NhsConsentFormsNhsConsentForm3RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-3'
+import { Route as NhsConsentFormsNhsConsentForm2RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-2'
+import { Route as NhsConsentFormsNhsConsentForm1RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-1'
 import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
 import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
 import { Route as MedicalConsentFormsSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.surgery-consent-form'
@@ -201,6 +206,11 @@ const TravelConsentFormsIndexRoute = TravelConsentFormsIndexRouteImport.update({
   path: '/travel-consent-forms/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NhsConsentFormsIndexRoute = NhsConsentFormsIndexRouteImport.update({
+  id: '/nhs-consent-forms/',
+  path: '/nhs-consent-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MedicalConsentFormsIndexRoute =
   MedicalConsentFormsIndexRouteImport.update({
     id: '/medical-consent-forms/',
@@ -229,6 +239,30 @@ const TravelConsentFormsChildTravelConsentFormRoute =
   TravelConsentFormsChildTravelConsentFormRouteImport.update({
     id: '/travel-consent-forms/child-travel-consent-form',
     path: '/travel-consent-forms/child-travel-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm4Route =
+  NhsConsentFormsNhsConsentForm4RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-4',
+    path: '/nhs-consent-forms/nhs-consent-form-4',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm3Route =
+  NhsConsentFormsNhsConsentForm3RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-3',
+    path: '/nhs-consent-forms/nhs-consent-form-3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm2Route =
+  NhsConsentFormsNhsConsentForm2RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-2',
+    path: '/nhs-consent-forms/nhs-consent-form-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm1Route =
+  NhsConsentFormsNhsConsentForm1RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-1',
+    path: '/nhs-consent-forms/nhs-consent-form-1',
     getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsXRayConsentFormRoute =
@@ -301,11 +335,16 @@ export interface FileRoutesByFullPath {
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
+  '/nhs-consent-forms/nhs-consent-form-1': typeof NhsConsentFormsNhsConsentForm1Route
+  '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
+  '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
+  '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/medical-consent-forms/': typeof MedicalConsentFormsIndexRoute
+  '/nhs-consent-forms/': typeof NhsConsentFormsIndexRoute
   '/travel-consent-forms/': typeof TravelConsentFormsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -341,11 +380,16 @@ export interface FileRoutesByTo {
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
+  '/nhs-consent-forms/nhs-consent-form-1': typeof NhsConsentFormsNhsConsentForm1Route
+  '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
+  '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
+  '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/medical-consent-forms': typeof MedicalConsentFormsIndexRoute
+  '/nhs-consent-forms': typeof NhsConsentFormsIndexRoute
   '/travel-consent-forms': typeof TravelConsentFormsIndexRoute
 }
 export interface FileRoutesById {
@@ -382,11 +426,16 @@ export interface FileRoutesById {
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
+  '/nhs-consent-forms/nhs-consent-form-1': typeof NhsConsentFormsNhsConsentForm1Route
+  '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
+  '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
+  '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/medical-consent-forms/': typeof MedicalConsentFormsIndexRoute
+  '/nhs-consent-forms/': typeof NhsConsentFormsIndexRoute
   '/travel-consent-forms/': typeof TravelConsentFormsIndexRoute
 }
 export interface FileRouteTypes {
@@ -424,11 +473,16 @@ export interface FileRouteTypes {
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
+    | '/nhs-consent-forms/nhs-consent-form-1'
+    | '/nhs-consent-forms/nhs-consent-form-2'
+    | '/nhs-consent-forms/nhs-consent-form-3'
+    | '/nhs-consent-forms/nhs-consent-form-4'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/medical-consent-forms/'
+    | '/nhs-consent-forms/'
     | '/travel-consent-forms/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -464,11 +518,16 @@ export interface FileRouteTypes {
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
+    | '/nhs-consent-forms/nhs-consent-form-1'
+    | '/nhs-consent-forms/nhs-consent-form-2'
+    | '/nhs-consent-forms/nhs-consent-form-3'
+    | '/nhs-consent-forms/nhs-consent-form-4'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/medical-consent-forms'
+    | '/nhs-consent-forms'
     | '/travel-consent-forms'
   id:
     | '__root__'
@@ -504,11 +563,16 @@ export interface FileRouteTypes {
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
+    | '/nhs-consent-forms/nhs-consent-form-1'
+    | '/nhs-consent-forms/nhs-consent-form-2'
+    | '/nhs-consent-forms/nhs-consent-form-3'
+    | '/nhs-consent-forms/nhs-consent-form-4'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/medical-consent-forms/'
+    | '/nhs-consent-forms/'
     | '/travel-consent-forms/'
   fileRoutesById: FileRoutesById
 }
@@ -545,11 +609,16 @@ export interface RootRouteChildren {
   MedicalConsentFormsSurgeryConsentFormRoute: typeof MedicalConsentFormsSurgeryConsentFormRoute
   MedicalConsentFormsVaccineConsentFormRoute: typeof MedicalConsentFormsVaccineConsentFormRoute
   MedicalConsentFormsXRayConsentFormRoute: typeof MedicalConsentFormsXRayConsentFormRoute
+  NhsConsentFormsNhsConsentForm1Route: typeof NhsConsentFormsNhsConsentForm1Route
+  NhsConsentFormsNhsConsentForm2Route: typeof NhsConsentFormsNhsConsentForm2Route
+  NhsConsentFormsNhsConsentForm3Route: typeof NhsConsentFormsNhsConsentForm3Route
+  NhsConsentFormsNhsConsentForm4Route: typeof NhsConsentFormsNhsConsentForm4Route
   TravelConsentFormsChildTravelConsentFormRoute: typeof TravelConsentFormsChildTravelConsentFormRoute
   TravelConsentFormsMinorTravelConsentFormRoute: typeof TravelConsentFormsMinorTravelConsentFormRoute
   TravelConsentFormsParentalConsentFormForTravelRoute: typeof TravelConsentFormsParentalConsentFormForTravelRoute
   TravelConsentFormsPassportConsentFormForMinorRoute: typeof TravelConsentFormsPassportConsentFormForMinorRoute
   MedicalConsentFormsIndexRoute: typeof MedicalConsentFormsIndexRoute
+  NhsConsentFormsIndexRoute: typeof NhsConsentFormsIndexRoute
   TravelConsentFormsIndexRoute: typeof TravelConsentFormsIndexRoute
 }
 
@@ -744,6 +813,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TravelConsentFormsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/nhs-consent-forms/': {
+      id: '/nhs-consent-forms/'
+      path: '/nhs-consent-forms'
+      fullPath: '/nhs-consent-forms/'
+      preLoaderRoute: typeof NhsConsentFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/medical-consent-forms/': {
       id: '/medical-consent-forms/'
       path: '/medical-consent-forms'
@@ -777,6 +853,34 @@ declare module '@tanstack/react-router' {
       path: '/travel-consent-forms/child-travel-consent-form'
       fullPath: '/travel-consent-forms/child-travel-consent-form'
       preLoaderRoute: typeof TravelConsentFormsChildTravelConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-4': {
+      id: '/nhs-consent-forms/nhs-consent-form-4'
+      path: '/nhs-consent-forms/nhs-consent-form-4'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-4'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-3': {
+      id: '/nhs-consent-forms/nhs-consent-form-3'
+      path: '/nhs-consent-forms/nhs-consent-form-3'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-3'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-2': {
+      id: '/nhs-consent-forms/nhs-consent-form-2'
+      path: '/nhs-consent-forms/nhs-consent-form-2'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-2'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-1': {
+      id: '/nhs-consent-forms/nhs-consent-form-1'
+      path: '/nhs-consent-forms/nhs-consent-form-1'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-1'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm1RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/x-ray-consent-form': {
@@ -863,6 +967,10 @@ const rootRouteChildren: RootRouteChildren = {
     MedicalConsentFormsVaccineConsentFormRoute,
   MedicalConsentFormsXRayConsentFormRoute:
     MedicalConsentFormsXRayConsentFormRoute,
+  NhsConsentFormsNhsConsentForm1Route: NhsConsentFormsNhsConsentForm1Route,
+  NhsConsentFormsNhsConsentForm2Route: NhsConsentFormsNhsConsentForm2Route,
+  NhsConsentFormsNhsConsentForm3Route: NhsConsentFormsNhsConsentForm3Route,
+  NhsConsentFormsNhsConsentForm4Route: NhsConsentFormsNhsConsentForm4Route,
   TravelConsentFormsChildTravelConsentFormRoute:
     TravelConsentFormsChildTravelConsentFormRoute,
   TravelConsentFormsMinorTravelConsentFormRoute:
@@ -872,6 +980,7 @@ const rootRouteChildren: RootRouteChildren = {
   TravelConsentFormsPassportConsentFormForMinorRoute:
     TravelConsentFormsPassportConsentFormForMinorRoute,
   MedicalConsentFormsIndexRoute: MedicalConsentFormsIndexRoute,
+  NhsConsentFormsIndexRoute: NhsConsentFormsIndexRoute,
   TravelConsentFormsIndexRoute: TravelConsentFormsIndexRoute,
 }
 export const routeTree = rootRouteImport

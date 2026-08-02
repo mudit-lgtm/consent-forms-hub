@@ -92,10 +92,12 @@ export function buildHead({
     ],
     links: [
       { rel: "canonical", href: url },
+      // Lowercase `hreflang` — the head renderer emits link props verbatim, so
+      // React's camelCase `hrefLang` would ship an attribute crawlers ignore.
       ...(hreflang
         ? [
-            ...TIER1_LOCALES.map((l) => ({ rel: "alternate", hrefLang: l, href: url })),
-            { rel: "alternate", hrefLang: "x-default", href: url },
+            ...TIER1_LOCALES.map((l) => ({ rel: "alternate", hreflang: l, href: url })),
+            { rel: "alternate", hreflang: "x-default", href: url },
           ]
         : []),
     ],

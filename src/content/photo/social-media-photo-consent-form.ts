@@ -88,7 +88,6 @@ export const content: PageContent = {
         },
         {
           h3: "United Kingdom",
-          card: undefined,
           body: [
             "Posting an identifiable photo on a public social account is processing personal data under UK GDPR and the Data Protection Act 2018, so schools and businesses typically rely on explicit consent recorded before posting.",
             "UK schools commonly separate consent for a controlled parent portal from consent for a fully public Instagram or Facebook account, since the audience and risk differ substantially.",

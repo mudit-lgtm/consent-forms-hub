@@ -69,7 +69,7 @@ export const content: PageContent = {
   fillOnline: true,
   sections: [
     {
-      h2: "Why screening questions sit inside the consent form",
+      h2: "Why screening questions sit inside the vaccine consent form",
       body: [
         "A vaccine form usually doubles as a screening tool. The person giving the vaccine has often never met the patient. They have only minutes to establish whether it is safe to proceed.",
         "Building screening into the [medical consent forms](/medical-consent-forms/) document provides a written record. This matters if a reaction occurs later. Core questions cover current illness, known allergies, pregnancy, and bleeding disorders.",

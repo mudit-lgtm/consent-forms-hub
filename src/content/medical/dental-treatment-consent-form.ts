@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "Dental Treatment Consent Form: Template for Extractions, Fillings and More",
   metaTitle: "Dental Treatment Consent Form Template | Extractions",
   metaDescription:
-    "Free dental consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with guidance on risk disclosure, cost consent and orthodontic care.",
+    "Free dental treatment consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with guidance on risk disclosure, cost consent and orthodontics.",
   primaryKeyword: "dental treatment consent form",
   imageAlt: "Dental treatment consent form template covering extraction, root canal and cosmetic dentistry",
   hreflang: true,
@@ -58,7 +58,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "What makes dental consent distinctive",
+      h2: "What makes a dental treatment consent form distinctive",
       body: [
         "Three things separate a dental consent form from [general medical consent](/medical-consent-forms/general-medical-consent-form/). A good form should reflect all three rather than borrowing generic medical wording.",
       ],

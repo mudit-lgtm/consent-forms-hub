@@ -56,6 +56,7 @@ export const content: PageContent = {
     "A guide to genuinely informed interview consent — capacity, comprehension, voluntariness and risk disclosure — with a template pairing an information sheet and a comprehension check.",
   primaryKeyword: "informed consent form",
   imageAlt: "Informed consent form with a comprehension check completed before an interview",
+  hreflang: true,
   lede: [
     "An informed consent form documents a specific standard, not just a signature. It means the participant had the capacity to decide, was given the information needed, understood it, and agreed without pressure. A signature alone can exist without any of those four conditions.",
     "This page focuses on how to build informed consent into an interview process deliberately, rather than assuming a well-written form guarantees it. The downloadable template pairs a consent form with a short comprehension check and a separate information sheet reference.",

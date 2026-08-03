@@ -74,7 +74,7 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "Risks and alternatives that should always be discussed",
+      h2: "What a blood transfusion consent form must record about risks and alternatives",
       body: [
         "The common risks of transfusion include mild allergic reactions or fever. Rarer but serious events such as lung injury or infection transmission should also be discussed. Patients must weigh these against the risk of not being transfused.",
         "The form should record that both sides of that balance were discussed. In many cases, the risk of declining is the more significant clinical concern. This is especially true during a [surgery consent form](/medical-consent-forms/surgery-consent-form/) discussion for urgent procedures.",

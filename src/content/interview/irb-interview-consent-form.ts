@@ -47,9 +47,10 @@ export const content: PageContent = {
   h1: "IRB Research Consent Form: Template and Compliance Guide",
   metaTitle: "IRB Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free IRB-ready interview consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
+    "Free IRB-ready research consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
   primaryKeyword: "research consent form",
   imageAlt: "IRB research consent form with protocol number and review category fields",
+  hreflang: true,
   lede: [
     "An IRB research consent form has to satisfy a reviewer as well as a participant. That means it needs specific administrative fields — a protocol number, a review category, contact details for the IRB office itself — on top of the plain-English explanation any participant needs to understand what they are agreeing to.",
     "This template is built around the elements US Institutional Review Boards commonly require under the Common Rule, so you can adapt it to your institution's exact wording rather than starting from a blank page.",

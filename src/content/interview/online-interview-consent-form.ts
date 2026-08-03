@@ -47,6 +47,7 @@ export const content: PageContent = {
     "Free online interview consent form for Zoom, Teams or Meet calls, covering cloud recording, chat logs, auto-transcripts and data transfer.",
   primaryKeyword: "online interview consent form",
   imageAlt: "Online interview consent form for Zoom, Teams and Google Meet video calls",
+  hreflang: true,
   lede: [
     "This page covers interviews conducted over a video call — Zoom, Microsoft Teams, Google Meet or a similar platform — rather than an in-person conversation. The considerations are different: the platform itself records and stores data, chat logs and auto-transcripts are generated automatically, and the call may cross borders you would not think about in a face-to-face meeting.",
     "Download the template below, then read the sections underneath for what to check before you send it out ahead of a scheduled call.",

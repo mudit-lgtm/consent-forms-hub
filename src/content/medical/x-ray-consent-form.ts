@@ -63,7 +63,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Why ionising radiation changes the consent conversation",
+      h2: "Why an x-ray consent form treats ionising radiation differently",
       body: [
         "X-rays involve small doses of ionising radiation. This carries a tiny statistical increase in lifetime cancer risk. Referrers justify each request against the diagnostic benefit. This follows [informed medical consent](/medical-consent-forms/) best practices.",
         "The form should state that the clinician has weighed benefit against risk. Do not ask the patient to make this judgement alone. Provide honest, proportionate information. Avoid minimizing or overstating the radiation risks for routine chest X-rays.",

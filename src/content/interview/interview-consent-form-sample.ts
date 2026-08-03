@@ -49,9 +49,10 @@ export const content: PageContent = {
   h1: "Consent Form Example for Research: A Fully Completed Sample",
   metaTitle: "Consent Form Example for Research (Filled-In) | ConsentForms.xyz",
   metaDescription:
-    "See a complete, filled-in interview consent form for a real research scenario, with field-by-field notes on why each entry was written that way and common filling-in mistakes.",
+    "A filled-in consent form example for research interviews, with field-by-field notes on why each entry was written that way and the mistakes people make filling one in.",
   primaryKeyword: "consent form example for research",
   imageAlt: "Completed consent form example for research showing every field filled in",
+  hreflang: true,
   lede: [
     "A blank template shows you what to ask. This consent form example for research shows what a good answer actually looks like: a university researcher, Priya, interviewing an independent café owner, Marcus, for a study on post-pandemic high streets.",
     "The download below is the completed form itself, with every field written out. The sections after it explain why each entry was worded the way it was, and where interviewers most often get the wording wrong.",

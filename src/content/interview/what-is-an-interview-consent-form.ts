@@ -10,6 +10,7 @@ export const content: PageContent = {
     "What is an interview consent form? A plain-English explanation of who signs it, when you need one, and what it does not cover, like NDAs.",
   primaryKeyword: "what is an interview consent form",
   imageAlt: "Diagram explaining what is an interview consent form and who signs it",
+  hreflang: true,
   lede: [
     "What is an interview consent form? It is a short document recording an informed decision: proof that a participant understood what an interview involved — recording, publication, quoting, storage — and agreed to take part before the conversation happened, not after.",
     "The idea is rooted in ethics and respect. Informed consent means a person cannot agree to something they were never told about. This page explains the concept separately from the practical task of [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",

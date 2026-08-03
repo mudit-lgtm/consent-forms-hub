@@ -48,9 +48,10 @@ export const content: PageContent = {
   h1: "Qualitative Research Consent Form: Free Template and Guide",
   metaTitle: "Qualitative Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free consent form template for semi-structured and in-depth qualitative interviews, covering emergent questions, member checking, long quotations and iterative consent.",
+    "Free qualitative research consent form for semi-structured and in-depth interviews, covering emergent questions, member checking, long quotations and iterative consent.",
   primaryKeyword: "qualitative research consent form",
   imageAlt: "Qualitative research consent form for a semi-structured interview with member checking",
+  hreflang: true,
   lede: [
     "A qualitative research consent form has to reflect an interview that is rarely scripted. A semi-structured or in-depth interview can wander into territory neither you nor the participant anticipated when the form was signed, so it must prepare people for that.",
     "This template is built for academic and professional research. It explains the emergent nature of the interview, includes member-checking, and asks about long-quotation use. You can also review our [informed consent form for research](/interview-consent-form-for-research/) for additional context.",

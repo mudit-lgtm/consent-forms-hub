@@ -10,7 +10,7 @@ export interface FormEntry {
   guide?: boolean;
 }
 
-export type SiloId = "interview" | "medical" | "travel" | "nhs";
+export type SiloId = "interview" | "medical" | "travel" | "nhs" | "photo" | "waiver" | "hipaa";
 
 export interface Silo {
   id: SiloId;
@@ -284,6 +284,111 @@ export const silos: Silo[] = [
         "/nhs-consent-forms/nhs-consent-form-4/",
         "NHS Consent Form 4",
         "Best-interests decisions for adults lacking capacity.",
+      ),
+    ],
+    guides: [],
+  },
+  {
+    id: "photo",
+    name: "Photo & Video Release Forms",
+    navLabel: "Photo & Video Release",
+    pillarPath: "/photo-release-forms/",
+    tagline:
+      "Photo consent forms, video release forms and model releases for photographers, schools, clubs and social media publishing.",
+    forms: [
+      f(
+        "photo",
+        "/photo-release-forms/photo-release-form/",
+        "Photo Release Form",
+        "Permission to use a person's photograph in print, online or commercial work.",
+      ),
+      f(
+        "photo",
+        "/photo-release-forms/photography-consent-form/",
+        "Photography Consent Form",
+        "Consent to be photographed at an event, school, clinic or workplace.",
+      ),
+      f(
+        "photo",
+        "/photo-release-forms/video-release-form/",
+        "Video Release Form",
+        "Filming, footage reuse and distribution rights for video productions.",
+      ),
+      f(
+        "photo",
+        "/photo-release-forms/model-release-form/",
+        "Model Release Form",
+        "Commercial and stock licensing release signed by a model or subject.",
+      ),
+      f(
+        "photo",
+        "/photo-release-forms/social-media-photo-consent-form/",
+        "Social Media Photo Consent Form",
+        "Consent to post images to Instagram, Facebook, TikTok and similar platforms.",
+      ),
+    ],
+    guides: [],
+  },
+  {
+    id: "waiver",
+    name: "Waiver & Release Forms",
+    navLabel: "Waiver & Release Forms",
+    pillarPath: "/waiver-forms/",
+    tagline:
+      "Liability waivers, sports participation waivers and general release forms for clubs, events, schools and activity providers.",
+    forms: [
+      f(
+        "waiver",
+        "/waiver-forms/general-waiver-form/",
+        "General Waiver Form",
+        "An adaptable waiver form for activities, events and volunteer work.",
+      ),
+      f(
+        "waiver",
+        "/waiver-forms/sports-waiver-form/",
+        "Sports Waiver Form",
+        "Consent form for sports participation, including injury risk acknowledgement.",
+      ),
+      f(
+        "waiver",
+        "/waiver-forms/liability-waiver-form/",
+        "Liability Waiver Form",
+        "Assumption of risk and release of liability for higher-risk activities.",
+      ),
+      f(
+        "waiver",
+        "/waiver-forms/field-trip-waiver-form/",
+        "Field Trip Waiver Form",
+        "School excursion permission, transport and emergency medical authorisation.",
+      ),
+    ],
+    guides: [],
+  },
+  {
+    id: "hipaa",
+    name: "HIPAA & Medical Release Forms",
+    navLabel: "HIPAA & Medical Release",
+    pillarPath: "/hipaa-consent-forms/",
+    tagline:
+      "HIPAA authorization forms and medical records release forms for US practices, with tier-1 equivalents for the UK, Canada, Australia and New Zealand.",
+    forms: [
+      f(
+        "hipaa",
+        "/hipaa-consent-forms/hipaa-authorization-form/",
+        "HIPAA Authorization Form",
+        "Authorization to use or disclose protected health information under HIPAA.",
+      ),
+      f(
+        "hipaa",
+        "/hipaa-consent-forms/medical-records-release-form/",
+        "Medical Records Release Form",
+        "Consent to release medical information to a named person or provider.",
+      ),
+      f(
+        "hipaa",
+        "/hipaa-consent-forms/hipaa-compliant-consent-form/",
+        "HIPAA Compliant Consent Form",
+        "A consent form that meets the HIPAA Privacy Rule's core elements.",
       ),
     ],
     guides: [],

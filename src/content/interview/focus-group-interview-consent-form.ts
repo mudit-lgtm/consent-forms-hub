@@ -65,9 +65,10 @@ export const content: PageContent = {
   h1: "Interviewee Consent Form for Focus Group Discussions",
   metaTitle: "Interviewee Consent Form for Focus Groups | ConsentForms.xyz",
   metaDescription:
-    "Free focus group interview consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
+    "Free focus group interviewee consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
   primaryKeyword: "interviewee consent form",
   imageAlt: "Interviewee consent form signed before joining a recorded focus group discussion",
+  hreflang: true,
   lede: [
     "A focus group is not a one-to-one interview, and the interviewee consent form has to say so plainly. Once a discussion involves several participants, the facilitator can promise confidentiality on their own behalf but not on behalf of everyone else in the room.",
     "The template below is built around that difference. It asks participants to make a mutual pledge to each other, sets out ground rules for the session, and explains what happens to an individual\'s contribution if one person in the group later wants to withdraw.",

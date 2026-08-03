@@ -61,7 +61,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Why passport applications need both parents' consent",
+      h2: "Why a us passport consent form needs both parents' agreement",
       body: [
         "A passport gives a child the practical means to travel internationally, potentially without one parent's knowledge. Authorities guard against this by requiring [travel consent forms](/travel-consent-forms/) from both parents before issuing a document.",
         "This requirement exists independently of the parents' relationship status; it is about legal parental responsibility. In the UK, HM Passport Office requires consent before issuing or renewing a child's passport and may contact the other parent directly if consent isn't provided.",

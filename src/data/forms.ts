@@ -10,7 +10,7 @@ export interface FormEntry {
   guide?: boolean;
 }
 
-export type SiloId = "interview" | "medical" | "travel" | "nhs";
+export type SiloId = "interview" | "medical" | "travel" | "nhs" | "photo" | "waiver" | "hipaa";
 
 export interface Silo {
   id: SiloId;

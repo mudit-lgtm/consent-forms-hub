@@ -1,0 +1,153 @@
+import type { PageContent } from "@/lib/page-content";
+import type { ConsentTemplate } from "@/lib/template-types";
+
+const template: ConsentTemplate = {
+  title: "Photo Release Form",
+  subtitle: "General usage rights for a photograph across print, web and advertising",
+  fileStem: "photo-release-form",
+  blocks: [
+    { t: "h", text: "Subject details" },
+    { t: "field", label: "Full legal name of subject" },
+    { t: "field", label: "Date of birth (if minor)" },
+    { t: "field", label: "Address" },
+    { t: "field", label: "Phone number and email" },
+
+    { t: "h", text: "Photograph details" },
+    { t: "field", label: "Description of photograph(s) or shoot" },
+    { t: "field", label: "Date and location taken" },
+    { t: "field", label: "Photographer or organisation name" },
+
+    { t: "h", text: "Usage rights granted" },
+    { t: "check", text: "Website and online marketing" },
+    { t: "check", text: "Print materials (brochures, flyers, posters)" },
+    { t: "check", text: "Paid advertising (print or digital)" },
+    { t: "check", text: "Social media accounts" },
+    { t: "check", text: "Internal training or archival use only" },
+    { t: "field", label: "Geographic scope of use (worldwide, national, local)" },
+    { t: "field", label: "Duration of usage rights (or indefinite)" },
+
+    { t: "h", text: "Identification and credit" },
+    { t: "check", text: "I agree to be identified by name alongside the photograph" },
+    { t: "check", text: "I prefer to remain unnamed in any caption" },
+    { t: "field", label: "Photo credit line, if applicable" },
+
+    { t: "h", text: "Compensation" },
+    { t: "field", label: "Compensation offered, if any (fee, print, or none)" },
+
+    { t: "h", text: "Consent statement" },
+    { t: "check", text: "I grant permission for my photograph to be used as described above." },
+    { t: "check", text: "I understand I may withdraw consent for future use at any time in writing." },
+    { t: "check", text: "I release the photographer and organisation from claims arising from lawful use of the image." },
+
+    { t: "h", text: "Parent or guardian (if subject is a minor)" },
+    { t: "field", label: "Parent/guardian full name" },
+    { t: "field", label: "Relationship to subject" },
+
+    { t: "h", text: "Signatures" },
+    { t: "sig", label: "Subject or parent/guardian signature" },
+    { t: "field", label: "Date signed" },
+    { t: "sig", label: "Photographer/organisation representative signature" },
+  ],
+};
+
+export const content: PageContent = {
+  path: "/photo-release-forms/photo-release-form/",
+  crumb: "Photo release form",
+  siloId: "photo",
+  primaryKeyword: "photo release form",
+  imageAlt: "Photo release form granting usage rights for a photograph in print and online",
+  hreflang: true,
+  h1: "Photo Release Form: Free Template for Print, Web and Advertising Rights",
+  metaTitle: "Photo Release Form Template (Free) | ConsentForms.xyz",
+  metaDescription:
+    "A free photo release form covering print, web and advertising usage rights, with a fill-online option and guidance for US, UK, Canadian and Australian businesses.",
+  lede: [
+    "A photo release form is a signed agreement in which a subject grants a photographer, business or publisher the right to use their photograph in specified ways, such as a website, a brochure or a paid advertisement. It is the broadest document in this silo, useful whenever the goal is simply to secure usage rights rather than to record consent for a specific event or commercial licensing deal.",
+    "This page explains what usage rights to spell out, how long a release should last, and how a photo release form differs from the more specific documents covered elsewhere in this consent form and release form family.",
+  ],
+  templates: [template],
+  fillOnline: true,
+  sections: [
+    {
+      h2: "What a photo release form actually grants",
+      body: [
+        "Signing a photo release form does not transfer copyright in the image, which normally stays with the photographer; it grants the organisation permission to use the subject's likeness in agreed ways.",
+        "A well-drafted image consent form separates categories of use, such as website display, printed materials, and paid advertising, so the subject knows exactly where their photo might appear.",
+        "Vague wording like 'any purpose' is harder to enforce and more likely to be challenged later, so list specific channels rather than relying on a single blanket clause.",
+      ],
+    },
+    {
+      h2: "Scope, duration and geographic reach",
+      body: [
+        "A picture consent form should state whether rights are worldwide or limited to a specific country, and whether use is indefinite or tied to a campaign with a defined end date.",
+        "Businesses running a short seasonal promotion often set a fixed expiry, while a school yearbook programme may prefer indefinite internal use paired with separate consent for external publicity.",
+      ],
+      list: [
+        "Website and online marketing use",
+        "Printed brochures, posters and signage",
+        "Paid digital or print advertising campaigns",
+        "Social media posting, addressed further on the [social media photo consent form](/photo-release-forms/social-media-photo-consent-form/) page",
+        "Internal archival or training use only",
+      ],
+    },
+    {
+      h2: "Photo release forms for businesses versus schools",
+      body: [
+        "A business collecting customer testimonial photos usually wants marketing-focused usage rights and may offer a small incentive or discount in exchange for a signed image consent form.",
+        "A school photographing pupils for a website or prospectus instead needs guardian consent, often layered so that internal use, printed materials, and public website photos each require a separate checkbox.",
+        "Clubs and gyms sit somewhere between the two, frequently reusing a photo consent form annually rather than for each individual event.",
+      ],
+    },
+    {
+      h2: "Compensation, credit and copies of the image",
+      body: [
+        "Some subjects expect a photo credit line, a copy of the finished image, or a small fee in exchange for signing, and this should be agreed and written into the release rather than promised verbally.",
+        "Commercial photography with paid models is usually better served by a full [model release form](/photo-release-forms/model-release-form/), which sets out compensation and licensing terms in more detail than a general release.",
+      ],
+    },
+    {
+      h2: "Withdrawing consent after signing",
+      body: [
+        "Most tier-1 privacy frameworks allow a subject to withdraw consent for future use of their photograph, even after signing a photo release form, though material already published in fixed formats may remain in circulation.",
+        "Organisations should log withdrawal requests and remove the photo from any digital library so it is not accidentally reused in a later campaign or [photography consent](/photo-release-forms/photography-consent-form/) publication.",
+      ],
+    },
+    {
+      h2: "Photo release forms versus video release forms",
+      body: [
+        "A still photograph and a video recording raise slightly different consent issues, since video may capture voice, movement and extended context that a single photo does not.",
+        "If your project involves filming rather than still images, use a [video release form](/photo-release-forms/video-release-form/) instead, since it addresses distribution channels such as broadcast and streaming that a photo release does not cover.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "Does a photo release form give away copyright in the image?",
+      a: "No. Copyright normally stays with the photographer. A photo release form only grants the organisation permission to use the subject's likeness in the ways described.",
+    },
+    {
+      q: "How long should a photo release form remain valid?",
+      a: "State a specific duration or campaign end date where possible. Indefinite releases are common for archival or internal use but should still be reviewable on request.",
+    },
+    {
+      q: "Can a business use a customer photo in an advert without a release?",
+      a: "Generally no, if the person is identifiable and the use is commercial. A signed photo release form or image consent form protects the business from later disputes.",
+    },
+    {
+      q: "What is the difference between a photo release and a photography consent form?",
+      a: "A photo release covers how an existing photograph may be used. A photography consent form covers permission to take the photograph in the first place, such as at an event or clinic.",
+    },
+    {
+      q: "Can a subject ask for a photo to be removed later?",
+      a: "Yes, most frameworks allow withdrawal for future use. Already-printed materials may not be recoverable, but digital use should stop once consent is withdrawn.",
+    },
+    {
+      q: "Do minors need a different photo release form?",
+      a: "A parent or legal guardian should sign on behalf of a minor. Many schools also ask the child to acknowledge the form once they are old enough to understand it.",
+    },
+    {
+      q: "Is a witness required on a photo release form?",
+      a: "Not usually for general use, but higher-value commercial deals benefit from a witness signature, similar to the extra formality used in a [model release form](/photo-release-forms/model-release-form/).",
+    },
+  ],
+};

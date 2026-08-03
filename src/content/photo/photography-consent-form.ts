@@ -63,7 +63,7 @@ export const content: PageContent = {
   fillOnline: true,
   sections: [
     {
-      h2: "Why consent should be collected before photographing, not after",
+      h2: "When a photography consent form is required",
       body: [
         "A photography consent form protects both the subject and the organisation by settling the question of permission before an image exists, rather than negotiating usage rights after the fact.",
         "Schools running an open day, clinics photographing a procedure for training, and employers documenting a conference all benefit from asking attendees to sign consent forms for photographs at check-in.",

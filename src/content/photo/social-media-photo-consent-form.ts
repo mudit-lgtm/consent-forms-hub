@@ -66,7 +66,7 @@ export const content: PageContent = {
   fillOnline: true,
   sections: [
     {
-      h2: "Why social media needs its own consent form",
+      h2: "When a social media photo consent form is required",
       body: [
         "Posting a photo on social media is different from printing it in a brochure, because a social media photo consent form must account for reposting, screenshots and algorithmic recommendation that spread content beyond the original account's followers.",
         "A general image consent form covering print and website use does not automatically cover social platforms, since many organisations' own privacy policies treat social posting as a distinct, higher-risk category of use.",

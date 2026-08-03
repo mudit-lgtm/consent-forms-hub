@@ -11,6 +11,9 @@ import {
   Mic,
   Cross,
   Sparkles,
+  Camera,
+  FileSignature,
+  ShieldPlus,
 } from "lucide-react";
 import { buildHead, type Faq } from "@/lib/seo";
 import { silos, popularForms, allForms } from "@/data/forms";
@@ -45,7 +48,7 @@ export const Route = createFileRoute("/")({
     buildHead({
       title: "Free Consent Form Templates — Research, Medical, Travel & NHS",
       description:
-        "Download free consent form templates for interviews, research, medical treatment, child travel and NHS care. No signup, instant PDF and Word download.",
+        "Download free consent form templates for interviews, research, medical treatment, child travel, NHS care, photo and video releases, liability waivers and HIPAA medical records releases. No signup, instant PDF and Word download.",
       path: "/",
       faqs,
     }),
@@ -57,6 +60,9 @@ const siloIcons = {
   medical: Stethoscope,
   travel: Plane,
   nhs: Cross,
+  photo: Camera,
+  waiver: FileSignature,
+  hipaa: ShieldPlus,
 } as const;
 
 const trustPoints = [
@@ -64,7 +70,7 @@ const trustPoints = [
   "No account needed",
   "PDF and Word formats",
   "Ethics-committee structure",
-  "27 editable templates",
+  `${allForms.length} editable templates`,
   "Written and edited by humans",
 ];
 
@@ -121,7 +127,7 @@ export default function Home() {
         <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
           <p className="inline-flex items-center gap-2 rounded-full border border-ink-border bg-white/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink-muted uppercase">
-            <Sparkles className="size-3.5" /> 27 templates · 4 categories · PDF &amp; Word
+            <Sparkles className="size-3.5" /> {allForms.length} templates · {silos.length} categories · PDF &amp; Word
           </p>
           <h1 className="mt-6 max-w-3xl font-display text-5xl leading-[1.05] sm:text-7xl">
             Consent Forms.
@@ -129,7 +135,7 @@ export default function Home() {
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">
             Ready-to-use consent form templates for research and interviews, medical treatment,
-            child travel and NHS care. Written from scratch, structured the way ethics committees
+            child travel, NHS care, photo and video releases, liability waivers and HIPAA medical records releases. Written from scratch, structured the way ethics committees
             and clinics expect — and free forever.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
@@ -163,7 +169,7 @@ export default function Home() {
       {/* Category grid */}
       <section className="mx-auto max-w-6xl px-4 py-20">
         <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-          Four silos
+          {silos.length} silos
         </p>
         <h2 className="mt-3 font-display text-4xl">Browse consent forms by category</h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">

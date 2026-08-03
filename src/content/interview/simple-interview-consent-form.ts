@@ -32,6 +32,7 @@ export const content: PageContent = {
     "A stripped-down one-page simple interview consent form for quick, low-risk interviews, with guidance on plain-language wording and what to cut.",
   primaryKeyword: "simple interview consent form",
   imageAlt: "Simple interview consent form, a one-page template for low-risk interviews",
+  hreflang: true,
   lede: [
     "Not every interview needs a multi-page form with a dozen tick boxes. A short conversation for a local newsletter, a quick vox pop, or a five-minute chat for an internal case study can often be covered by a single page with three or four lines on it, as long as those lines cover the essentials.",
     "This guide provides a genuinely short template. It explains what is safe to leave out and flags situations where you should step up to a fuller [interview consent form](/interview-consent-form/).",

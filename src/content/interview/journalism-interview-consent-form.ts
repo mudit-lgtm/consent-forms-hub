@@ -57,6 +57,7 @@ export const content: PageContent = {
     "Free journalism interview consent form covering on-the-record, background and off-the-record terms, attribution, quote approval and corrections.",
   primaryKeyword: "journalism interview consent form",
   imageAlt: "Journalism interview consent form covering on-the-record and off-the-record terms",
+  hreflang: true,
   lede: [
     "A journalism interview consent form is not primarily about permission to record — it is about which words can be published, how they can be attributed, and what happens if the interviewee later disputes a quote. Newsrooms rarely use a form at all for routine reporting, but for sensitive stories, freelance arrangements or first-time interviewees, a short written record of the agreed terms avoids the most common disputes in press coverage.",
     "This page covers the terms specific to publication rights: the different bases a conversation can be conducted on, attribution wording, the absence of copy approval, embargoes, source protection and corrections. It does not cover recording consent generally or broadcast production matters — see the general interview consent form and the media consent form for those.",

@@ -52,6 +52,7 @@ export const content: PageContent = {
     "Free user research participant consent form for UX interviews, covering screen/voice capture, think-aloud, observers, NDAs and session replay tools.",
   primaryKeyword: "user research participant consent form",
   imageAlt: "User research participant consent form for UX interviews and usability testing",
+  hreflang: true,
   lede: [
     "A user research participant consent form for UX interviews raises questions a standard interview form does not cover: you record a screen as well as a voice, other people may watch live, and the product may be confidential.",
     "This guide covers usability research specifically. Use the template to tailor observer lists and clip permissions. This is more specialised than a [standard interview consent form](/interview-consent-form/).",

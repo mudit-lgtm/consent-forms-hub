@@ -51,6 +51,7 @@ export const content: PageContent = {
     "Free video interview consent form covering facial likeness, on-camera appearance, editing, subtitles, thumbnails and blurring options.",
   primaryKeyword: "video interview consent form",
   imageAlt: "Video interview consent form covering on-camera likeness and appearance permissions",
+  hreflang: true,
   lede: [
     "A video interview consent form deals with the specific fact that video shows a person, not just quotes them. It covers facial likeness, what appears in the background behind the interviewee, how footage can be re-cut, and the secondary uses that come from having a moving image — thumbnails, still frames, subtitles and highlight clips.",
     "This guide covers the visual dimension of recording. It is distinct from [podcast interview consent form](/podcast-interview-consent-form/) needs. Use this to ensure your project has the right permissions.",

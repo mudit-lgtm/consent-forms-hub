@@ -48,6 +48,7 @@ export const content: PageContent = {
     "Free recording consent form for interviews covering capture, storage, encryption, access, retention and deletion. Download PDF or Word.",
   primaryKeyword: "recording consent form for interviews",
   imageAlt: "Recording consent form for interviews covering capture, storage and deletion",
+  hreflang: true,
   lede: [
     "A recording consent form for interviews deals only with the recording itself: the moment you press capture, the file that results, and what happens to it until deletion. It does not cover interview technique or question design.",
     "Download the template below to manage your digital media. Use the sections underneath to fill in storage and retention details. This is essential for a proper [interview consent form](/interview-consent-form/) process.",

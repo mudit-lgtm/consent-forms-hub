@@ -50,6 +50,7 @@ export const content: PageContent = {
     "Free interview consent form for school, college and undergraduate coursework projects, with parental permission for minors, tutor oversight and public display of work.",
   primaryKeyword: "informed consent form example",
   imageAlt: "Informed consent form example used for a school or college coursework interview",
+  hreflang: true,
   lede: [
     "This informed consent form example fits most school and college interview projects: a student interviewing a family member, a classmate, or a local contact for a coursework assignment a tutor will mark. It is shorter than an academic research form but still covers tutor oversight and, where the interviewee is under 18, parental permission.",
     "This template is written for educational settings. It uses plain language and addresses specific needs like interviewing family or public display of work. For more advanced academic work, you might need a [dissertation interview consent form](/dissertation-interview-consent-form/).",

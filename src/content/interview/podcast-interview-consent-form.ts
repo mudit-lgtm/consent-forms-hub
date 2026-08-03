@@ -55,6 +55,7 @@ export const content: PageContent = {
     "Free podcast interview consent form covering episode release, Spotify/Apple distribution, back catalogue availability, editing and sponsorship.",
   primaryKeyword: "podcast interview consent form",
   imageAlt: "Podcast interview consent form covering episode release and distribution rights",
+  hreflang: true,
   lede: [
     "A podcast interview consent form is a release: it confirms that a guest agrees to have their recorded conversation published as an episode, distributed across podcast platforms, and potentially kept available indefinitely once it is live. It matters more for podcasts than for many other interview formats because episodes are rarely taken down once released and often earn money through sponsorship.",
     "This guide focuses on what is specific to digital audio production. This includes release and distribution rights, back catalogue permanence, editing, monetisation, and transcripts. While you can find a [standard interview consent form](/interview-consent-form/) for general needs, this page assumes identification and public release.",

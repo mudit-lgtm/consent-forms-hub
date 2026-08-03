@@ -48,6 +48,7 @@ export const content: PageContent = {
     "Free media interview consent form covering on-camera likeness, b-roll, broadcaster network syndication, archive reuse and trailer clearance.",
   primaryKeyword: "media interview consent form",
   imageAlt: "Media interview consent form for broadcast contributor likeness and syndication rights",
+  hreflang: true,
   lede: [
     "A media or broadcast interview consent form is a contributor release: the document a TV crew, news team or production company asks a contributor to sign before their footage is broadcast. It is built around production realities that print and podcast forms do not need to address — b-roll, syndication across a broadcaster's network, archive reuse years later, and clearance for trailers and repeats.",
     "This page deals only with broadcast and TV/news production concerns. If you are asking about voice-only recording or transcripts, see the podcast consent page; if you are asking about editing and framing of the footage itself for online video, see the video interview consent page.",

@@ -47,6 +47,7 @@ export const content: PageContent = {
     "A plain-English consent form and guide written for the person being interviewed — what you're agreeing to, what happens to your answers, and how to withdraw.",
   primaryKeyword: "participant consent form",
   imageAlt: "Participant consent form written in plain language for the person being interviewed",
+  hreflang: true,
   lede: [
     "If someone has asked you to sign a participant consent form, this page is written for you rather than for the researcher or interviewer. It explains, in plain terms, what the form is actually asking you to agree to and what your rights are once you sign it.",
     "You can download a plain-language template below to bring to your interview, and read through the sections underneath to understand what each part of a form like this means before you put your name on one.",

@@ -48,6 +48,7 @@ export const content: PageContent = {
     "Free interview consent form template for masters and PhD fieldwork, covering supervisor sign-off, university ethics approval, thesis repository deposit and data retention.",
   primaryKeyword: "consent form for research",
   imageAlt: "Consent form for research fieldwork used in a masters or PhD dissertation",
+  hreflang: true,
   lede: [
     "A consent form for research fieldwork on a dissertation has to account for things a general form does not: the student conducting the interview is supervised, ethics approval usually comes from a university committee, and the eventual output — a thesis — often ends up permanently and publicly archived in an institutional repository.",
     "This template is built for masters and PhD fieldwork specifically, including the supervisor\'s name, the ethics approval reference, and a clear statement about what happens to participant data once the student has graduated and moved on.",

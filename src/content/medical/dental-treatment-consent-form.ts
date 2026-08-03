@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "Dental Treatment Consent Form: Template for Extractions, Fillings and More",
   metaTitle: "Dental Treatment Consent Form Template | Extractions",
   metaDescription:
-    "Free dental consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with guidance on risk disclosure, cost consent and orthodontic care.",
+    "Free dental treatment consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with guidance on risk disclosure, cost consent and orthodontics.",
   primaryKeyword: "dental treatment consent form",
   imageAlt: "Dental treatment consent form template covering extraction, root canal and cosmetic dentistry",
   hreflang: true,

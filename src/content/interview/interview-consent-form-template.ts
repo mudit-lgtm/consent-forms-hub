@@ -60,7 +60,7 @@ export const content: PageContent = {
   h1: "Consent Form Template for Research: Blank, Editable Interview Form",
   metaTitle: "Consent Form Template for Research (Editable) | ConsentForms.xyz",
   metaDescription:
-    "Download a blank, adaptable interview consent form template in PDF and Word, with guidance on what to customise, what to delete, and how to version it across a team.",
+    "Download a blank, adaptable consent form template for research interviews in PDF and Word, with guidance on what to customise, what to delete and how to version it.",
   primaryKeyword: "consent form template for research",
   imageAlt: "Blank consent form template for research ready to customise before an interview",
   hreflang: true,

@@ -44,7 +44,7 @@ export const content: PageContent = {
   h1: "Participant Consent Form: A Plain-English Guide for Interviewees",
   metaTitle: "Participant Consent Form for Interviews | ConsentForms.xyz",
   metaDescription:
-    "A plain-English consent form and guide written for the person being interviewed — what you're agreeing to, what happens to your answers, and how to withdraw.",
+    "A plain-English participant consent form and guide for the person being interviewed — what you're agreeing to, what happens to your answers, and how to withdraw.",
   primaryKeyword: "participant consent form",
   imageAlt: "Participant consent form written in plain language for the person being interviewed",
   hreflang: true,

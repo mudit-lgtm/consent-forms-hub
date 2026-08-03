@@ -45,7 +45,7 @@ export const content: PageContent = {
   h1: "Consent Form for Research Fieldwork: Free Dissertation Template",
   metaTitle: "Consent Form for Research Fieldwork (Dissertations) | ConsentForms.xyz",
   metaDescription:
-    "Free interview consent form template for masters and PhD fieldwork, covering supervisor sign-off, university ethics approval, thesis repository deposit and data retention.",
+    "Free consent form for research interviews in masters and PhD fieldwork, covering supervisor sign-off, university ethics approval, thesis repository deposit and data retention.",
   primaryKeyword: "consent form for research",
   imageAlt: "Consent form for research fieldwork used in a masters or PhD dissertation",
   hreflang: true,

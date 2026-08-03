@@ -51,7 +51,7 @@ export const content: PageContent = {
   h1: "Informed Consent Form for Research: Free Template and Guide",
   metaTitle: "Informed Consent Form for Research — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free research interview consent form template covering study aims, funding disclosure, data controller details and research outputs, paired with a participant information sheet.",
+    "Free informed consent form for research interviews, covering study aims, funding disclosure, data controller details and research outputs, with a participant information sheet.",
   primaryKeyword: "informed consent form for research",
   imageAlt: "Informed consent form for research paired with a participant information sheet",
   hreflang: true,

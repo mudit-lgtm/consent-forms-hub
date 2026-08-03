@@ -49,7 +49,7 @@ export const content: PageContent = {
   h1: "Consent Form Example for Research: A Fully Completed Sample",
   metaTitle: "Consent Form Example for Research (Filled-In) | ConsentForms.xyz",
   metaDescription:
-    "See a complete, filled-in interview consent form for a real research scenario, with field-by-field notes on why each entry was written that way and common filling-in mistakes.",
+    "A filled-in consent form example for research interviews, with field-by-field notes on why each entry was written that way and the mistakes people make filling one in.",
   primaryKeyword: "consent form example for research",
   imageAlt: "Completed consent form example for research showing every field filled in",
   hreflang: true,

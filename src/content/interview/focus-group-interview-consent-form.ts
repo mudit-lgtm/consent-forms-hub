@@ -65,7 +65,7 @@ export const content: PageContent = {
   h1: "Interviewee Consent Form for Focus Group Discussions",
   metaTitle: "Interviewee Consent Form for Focus Groups | ConsentForms.xyz",
   metaDescription:
-    "Free focus group interview consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
+    "Free focus group interviewee consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
   primaryKeyword: "interviewee consent form",
   imageAlt: "Interviewee consent form signed before joining a recorded focus group discussion",
   hreflang: true,

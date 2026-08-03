@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "Informed Consent Form Example for Student Coursework Interviews",
   metaTitle: "Informed Consent Form Example for Coursework | ConsentForms.xyz",
   metaDescription:
-    "Free interview consent form for school, college and undergraduate coursework projects, with parental permission for minors, tutor oversight and public display of work.",
+    "A free informed consent form example for school, college and undergraduate coursework interviews, with parental permission for minors, tutor oversight and public display.",
   primaryKeyword: "informed consent form example",
   imageAlt: "Informed consent form example used for a school or college coursework interview",
   hreflang: true,

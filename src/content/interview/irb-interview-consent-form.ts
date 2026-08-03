@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "IRB Research Consent Form: Template and Compliance Guide",
   metaTitle: "IRB Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free IRB-ready interview consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
+    "Free IRB-ready research consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
   primaryKeyword: "research consent form",
   imageAlt: "IRB research consent form with protocol number and review category fields",
   hreflang: true,

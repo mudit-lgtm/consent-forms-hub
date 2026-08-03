@@ -48,7 +48,7 @@ export const content: PageContent = {
   h1: "Qualitative Research Consent Form: Free Template and Guide",
   metaTitle: "Qualitative Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free consent form template for semi-structured and in-depth qualitative interviews, covering emergent questions, member checking, long quotations and iterative consent.",
+    "Free qualitative research consent form for semi-structured and in-depth interviews, covering emergent questions, member checking, long quotations and iterative consent.",
   primaryKeyword: "qualitative research consent form",
   imageAlt: "Qualitative research consent form for a semi-structured interview with member checking",
   hreflang: true,

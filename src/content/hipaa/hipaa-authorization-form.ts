@@ -60,7 +60,7 @@ export const content: PageContent = {
   primaryKeyword: "hipaa consent form",
   imageAlt: "HIPAA consent form authorization page listing the core elements required under 45 CFR 164.508",
   hreflang: true,
-  h1: "HIPAA Authorization Form: The Core Elements Required Under 45 CFR 164.508",
+  h1: "HIPAA Consent Form for Authorization: The Core Elements Required Under 45 CFR 164.508",
   metaTitle: "HIPAA Authorization Form — Free HIPAA Consent Form Template | ConsentForms.xyz",
   metaDescription:
     "Free HIPAA consent form template and authorization to disclose protected health information, built around the six core elements the Privacy Rule requires at 45 CFR 164.508.",

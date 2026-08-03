@@ -37,6 +37,7 @@ import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as WaiverFormsIndexRouteImport } from './routes/waiver-forms.index'
 import { Route as TravelConsentFormsIndexRouteImport } from './routes/travel-consent-forms.index'
+import { Route as PhotoReleaseFormsIndexRouteImport } from './routes/photo-release-forms.index'
 import { Route as NhsConsentFormsIndexRouteImport } from './routes/nhs-consent-forms.index'
 import { Route as MedicalConsentFormsIndexRouteImport } from './routes/medical-consent-forms.index'
 import { Route as HipaaConsentFormsIndexRouteImport } from './routes/hipaa-consent-forms.index'
@@ -48,6 +49,11 @@ import { Route as TravelConsentFormsPassportConsentFormForMinorRouteImport } fro
 import { Route as TravelConsentFormsParentalConsentFormForTravelRouteImport } from './routes/travel-consent-forms.parental-consent-form-for-travel'
 import { Route as TravelConsentFormsMinorTravelConsentFormRouteImport } from './routes/travel-consent-forms.minor-travel-consent-form'
 import { Route as TravelConsentFormsChildTravelConsentFormRouteImport } from './routes/travel-consent-forms.child-travel-consent-form'
+import { Route as PhotoReleaseFormsVideoReleaseFormRouteImport } from './routes/photo-release-forms.video-release-form'
+import { Route as PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport } from './routes/photo-release-forms.social-media-photo-consent-form'
+import { Route as PhotoReleaseFormsPhotographyConsentFormRouteImport } from './routes/photo-release-forms.photography-consent-form'
+import { Route as PhotoReleaseFormsPhotoReleaseFormRouteImport } from './routes/photo-release-forms.photo-release-form'
+import { Route as PhotoReleaseFormsModelReleaseFormRouteImport } from './routes/photo-release-forms.model-release-form'
 import { Route as NhsConsentFormsNhsConsentForm4RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-4'
 import { Route as NhsConsentFormsNhsConsentForm3RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-3'
 import { Route as NhsConsentFormsNhsConsentForm2RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-2'
@@ -220,6 +226,11 @@ const TravelConsentFormsIndexRoute = TravelConsentFormsIndexRouteImport.update({
   path: '/travel-consent-forms/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PhotoReleaseFormsIndexRoute = PhotoReleaseFormsIndexRouteImport.update({
+  id: '/photo-release-forms/',
+  path: '/photo-release-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NhsConsentFormsIndexRoute = NhsConsentFormsIndexRouteImport.update({
   id: '/nhs-consent-forms/',
   path: '/nhs-consent-forms/',
@@ -282,6 +293,36 @@ const TravelConsentFormsChildTravelConsentFormRoute =
   TravelConsentFormsChildTravelConsentFormRouteImport.update({
     id: '/travel-consent-forms/child-travel-consent-form',
     path: '/travel-consent-forms/child-travel-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsVideoReleaseFormRoute =
+  PhotoReleaseFormsVideoReleaseFormRouteImport.update({
+    id: '/photo-release-forms/video-release-form',
+    path: '/photo-release-forms/video-release-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsSocialMediaPhotoConsentFormRoute =
+  PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport.update({
+    id: '/photo-release-forms/social-media-photo-consent-form',
+    path: '/photo-release-forms/social-media-photo-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsPhotographyConsentFormRoute =
+  PhotoReleaseFormsPhotographyConsentFormRouteImport.update({
+    id: '/photo-release-forms/photography-consent-form',
+    path: '/photo-release-forms/photography-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsPhotoReleaseFormRoute =
+  PhotoReleaseFormsPhotoReleaseFormRouteImport.update({
+    id: '/photo-release-forms/photo-release-form',
+    path: '/photo-release-forms/photo-release-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsModelReleaseFormRoute =
+  PhotoReleaseFormsModelReleaseFormRouteImport.update({
+    id: '/photo-release-forms/model-release-form',
+    path: '/photo-release-forms/model-release-form',
     getParentRoute: () => rootRouteImport,
   } as any)
 const NhsConsentFormsNhsConsentForm4Route =
@@ -403,6 +444,11 @@ export interface FileRoutesByFullPath {
   '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
   '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
   '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
+  '/photo-release-forms/model-release-form': typeof PhotoReleaseFormsModelReleaseFormRoute
+  '/photo-release-forms/photo-release-form': typeof PhotoReleaseFormsPhotoReleaseFormRoute
+  '/photo-release-forms/photography-consent-form': typeof PhotoReleaseFormsPhotographyConsentFormRoute
+  '/photo-release-forms/social-media-photo-consent-form': typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRoute
+  '/photo-release-forms/video-release-form': typeof PhotoReleaseFormsVideoReleaseFormRoute
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
@@ -414,6 +460,7 @@ export interface FileRoutesByFullPath {
   '/hipaa-consent-forms/': typeof HipaaConsentFormsIndexRoute
   '/medical-consent-forms/': typeof MedicalConsentFormsIndexRoute
   '/nhs-consent-forms/': typeof NhsConsentFormsIndexRoute
+  '/photo-release-forms/': typeof PhotoReleaseFormsIndexRoute
   '/travel-consent-forms/': typeof TravelConsentFormsIndexRoute
   '/waiver-forms/': typeof WaiverFormsIndexRoute
 }
@@ -457,6 +504,11 @@ export interface FileRoutesByTo {
   '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
   '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
   '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
+  '/photo-release-forms/model-release-form': typeof PhotoReleaseFormsModelReleaseFormRoute
+  '/photo-release-forms/photo-release-form': typeof PhotoReleaseFormsPhotoReleaseFormRoute
+  '/photo-release-forms/photography-consent-form': typeof PhotoReleaseFormsPhotographyConsentFormRoute
+  '/photo-release-forms/social-media-photo-consent-form': typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRoute
+  '/photo-release-forms/video-release-form': typeof PhotoReleaseFormsVideoReleaseFormRoute
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
@@ -468,6 +520,7 @@ export interface FileRoutesByTo {
   '/hipaa-consent-forms': typeof HipaaConsentFormsIndexRoute
   '/medical-consent-forms': typeof MedicalConsentFormsIndexRoute
   '/nhs-consent-forms': typeof NhsConsentFormsIndexRoute
+  '/photo-release-forms': typeof PhotoReleaseFormsIndexRoute
   '/travel-consent-forms': typeof TravelConsentFormsIndexRoute
   '/waiver-forms': typeof WaiverFormsIndexRoute
 }
@@ -512,6 +565,11 @@ export interface FileRoutesById {
   '/nhs-consent-forms/nhs-consent-form-2': typeof NhsConsentFormsNhsConsentForm2Route
   '/nhs-consent-forms/nhs-consent-form-3': typeof NhsConsentFormsNhsConsentForm3Route
   '/nhs-consent-forms/nhs-consent-form-4': typeof NhsConsentFormsNhsConsentForm4Route
+  '/photo-release-forms/model-release-form': typeof PhotoReleaseFormsModelReleaseFormRoute
+  '/photo-release-forms/photo-release-form': typeof PhotoReleaseFormsPhotoReleaseFormRoute
+  '/photo-release-forms/photography-consent-form': typeof PhotoReleaseFormsPhotographyConsentFormRoute
+  '/photo-release-forms/social-media-photo-consent-form': typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRoute
+  '/photo-release-forms/video-release-form': typeof PhotoReleaseFormsVideoReleaseFormRoute
   '/travel-consent-forms/child-travel-consent-form': typeof TravelConsentFormsChildTravelConsentFormRoute
   '/travel-consent-forms/minor-travel-consent-form': typeof TravelConsentFormsMinorTravelConsentFormRoute
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
@@ -523,6 +581,7 @@ export interface FileRoutesById {
   '/hipaa-consent-forms/': typeof HipaaConsentFormsIndexRoute
   '/medical-consent-forms/': typeof MedicalConsentFormsIndexRoute
   '/nhs-consent-forms/': typeof NhsConsentFormsIndexRoute
+  '/photo-release-forms/': typeof PhotoReleaseFormsIndexRoute
   '/travel-consent-forms/': typeof TravelConsentFormsIndexRoute
   '/waiver-forms/': typeof WaiverFormsIndexRoute
 }
@@ -568,6 +627,11 @@ export interface FileRouteTypes {
     | '/nhs-consent-forms/nhs-consent-form-2'
     | '/nhs-consent-forms/nhs-consent-form-3'
     | '/nhs-consent-forms/nhs-consent-form-4'
+    | '/photo-release-forms/model-release-form'
+    | '/photo-release-forms/photo-release-form'
+    | '/photo-release-forms/photography-consent-form'
+    | '/photo-release-forms/social-media-photo-consent-form'
+    | '/photo-release-forms/video-release-form'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
@@ -579,6 +643,7 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms/'
     | '/medical-consent-forms/'
     | '/nhs-consent-forms/'
+    | '/photo-release-forms/'
     | '/travel-consent-forms/'
     | '/waiver-forms/'
   fileRoutesByTo: FileRoutesByTo
@@ -622,6 +687,11 @@ export interface FileRouteTypes {
     | '/nhs-consent-forms/nhs-consent-form-2'
     | '/nhs-consent-forms/nhs-consent-form-3'
     | '/nhs-consent-forms/nhs-consent-form-4'
+    | '/photo-release-forms/model-release-form'
+    | '/photo-release-forms/photo-release-form'
+    | '/photo-release-forms/photography-consent-form'
+    | '/photo-release-forms/social-media-photo-consent-form'
+    | '/photo-release-forms/video-release-form'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
@@ -633,6 +703,7 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms'
     | '/medical-consent-forms'
     | '/nhs-consent-forms'
+    | '/photo-release-forms'
     | '/travel-consent-forms'
     | '/waiver-forms'
   id:
@@ -676,6 +747,11 @@ export interface FileRouteTypes {
     | '/nhs-consent-forms/nhs-consent-form-2'
     | '/nhs-consent-forms/nhs-consent-form-3'
     | '/nhs-consent-forms/nhs-consent-form-4'
+    | '/photo-release-forms/model-release-form'
+    | '/photo-release-forms/photo-release-form'
+    | '/photo-release-forms/photography-consent-form'
+    | '/photo-release-forms/social-media-photo-consent-form'
+    | '/photo-release-forms/video-release-form'
     | '/travel-consent-forms/child-travel-consent-form'
     | '/travel-consent-forms/minor-travel-consent-form'
     | '/travel-consent-forms/parental-consent-form-for-travel'
@@ -687,6 +763,7 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms/'
     | '/medical-consent-forms/'
     | '/nhs-consent-forms/'
+    | '/photo-release-forms/'
     | '/travel-consent-forms/'
     | '/waiver-forms/'
   fileRoutesById: FileRoutesById
@@ -731,6 +808,11 @@ export interface RootRouteChildren {
   NhsConsentFormsNhsConsentForm2Route: typeof NhsConsentFormsNhsConsentForm2Route
   NhsConsentFormsNhsConsentForm3Route: typeof NhsConsentFormsNhsConsentForm3Route
   NhsConsentFormsNhsConsentForm4Route: typeof NhsConsentFormsNhsConsentForm4Route
+  PhotoReleaseFormsModelReleaseFormRoute: typeof PhotoReleaseFormsModelReleaseFormRoute
+  PhotoReleaseFormsPhotoReleaseFormRoute: typeof PhotoReleaseFormsPhotoReleaseFormRoute
+  PhotoReleaseFormsPhotographyConsentFormRoute: typeof PhotoReleaseFormsPhotographyConsentFormRoute
+  PhotoReleaseFormsSocialMediaPhotoConsentFormRoute: typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRoute
+  PhotoReleaseFormsVideoReleaseFormRoute: typeof PhotoReleaseFormsVideoReleaseFormRoute
   TravelConsentFormsChildTravelConsentFormRoute: typeof TravelConsentFormsChildTravelConsentFormRoute
   TravelConsentFormsMinorTravelConsentFormRoute: typeof TravelConsentFormsMinorTravelConsentFormRoute
   TravelConsentFormsParentalConsentFormForTravelRoute: typeof TravelConsentFormsParentalConsentFormForTravelRoute
@@ -742,6 +824,7 @@ export interface RootRouteChildren {
   HipaaConsentFormsIndexRoute: typeof HipaaConsentFormsIndexRoute
   MedicalConsentFormsIndexRoute: typeof MedicalConsentFormsIndexRoute
   NhsConsentFormsIndexRoute: typeof NhsConsentFormsIndexRoute
+  PhotoReleaseFormsIndexRoute: typeof PhotoReleaseFormsIndexRoute
   TravelConsentFormsIndexRoute: typeof TravelConsentFormsIndexRoute
   WaiverFormsIndexRoute: typeof WaiverFormsIndexRoute
 }
@@ -944,6 +1027,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TravelConsentFormsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/photo-release-forms/': {
+      id: '/photo-release-forms/'
+      path: '/photo-release-forms'
+      fullPath: '/photo-release-forms/'
+      preLoaderRoute: typeof PhotoReleaseFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/nhs-consent-forms/': {
       id: '/nhs-consent-forms/'
       path: '/nhs-consent-forms'
@@ -1019,6 +1109,41 @@ declare module '@tanstack/react-router' {
       path: '/travel-consent-forms/child-travel-consent-form'
       fullPath: '/travel-consent-forms/child-travel-consent-form'
       preLoaderRoute: typeof TravelConsentFormsChildTravelConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/video-release-form': {
+      id: '/photo-release-forms/video-release-form'
+      path: '/photo-release-forms/video-release-form'
+      fullPath: '/photo-release-forms/video-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsVideoReleaseFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/social-media-photo-consent-form': {
+      id: '/photo-release-forms/social-media-photo-consent-form'
+      path: '/photo-release-forms/social-media-photo-consent-form'
+      fullPath: '/photo-release-forms/social-media-photo-consent-form'
+      preLoaderRoute: typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/photography-consent-form': {
+      id: '/photo-release-forms/photography-consent-form'
+      path: '/photo-release-forms/photography-consent-form'
+      fullPath: '/photo-release-forms/photography-consent-form'
+      preLoaderRoute: typeof PhotoReleaseFormsPhotographyConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/photo-release-form': {
+      id: '/photo-release-forms/photo-release-form'
+      path: '/photo-release-forms/photo-release-form'
+      fullPath: '/photo-release-forms/photo-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsPhotoReleaseFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/model-release-form': {
+      id: '/photo-release-forms/model-release-form'
+      path: '/photo-release-forms/model-release-form'
+      fullPath: '/photo-release-forms/model-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsModelReleaseFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/nhs-consent-forms/nhs-consent-form-4': {
@@ -1164,6 +1289,16 @@ const rootRouteChildren: RootRouteChildren = {
   NhsConsentFormsNhsConsentForm2Route: NhsConsentFormsNhsConsentForm2Route,
   NhsConsentFormsNhsConsentForm3Route: NhsConsentFormsNhsConsentForm3Route,
   NhsConsentFormsNhsConsentForm4Route: NhsConsentFormsNhsConsentForm4Route,
+  PhotoReleaseFormsModelReleaseFormRoute:
+    PhotoReleaseFormsModelReleaseFormRoute,
+  PhotoReleaseFormsPhotoReleaseFormRoute:
+    PhotoReleaseFormsPhotoReleaseFormRoute,
+  PhotoReleaseFormsPhotographyConsentFormRoute:
+    PhotoReleaseFormsPhotographyConsentFormRoute,
+  PhotoReleaseFormsSocialMediaPhotoConsentFormRoute:
+    PhotoReleaseFormsSocialMediaPhotoConsentFormRoute,
+  PhotoReleaseFormsVideoReleaseFormRoute:
+    PhotoReleaseFormsVideoReleaseFormRoute,
   TravelConsentFormsChildTravelConsentFormRoute:
     TravelConsentFormsChildTravelConsentFormRoute,
   TravelConsentFormsMinorTravelConsentFormRoute:
@@ -1179,6 +1314,7 @@ const rootRouteChildren: RootRouteChildren = {
   HipaaConsentFormsIndexRoute: HipaaConsentFormsIndexRoute,
   MedicalConsentFormsIndexRoute: MedicalConsentFormsIndexRoute,
   NhsConsentFormsIndexRoute: NhsConsentFormsIndexRoute,
+  PhotoReleaseFormsIndexRoute: PhotoReleaseFormsIndexRoute,
   TravelConsentFormsIndexRoute: TravelConsentFormsIndexRoute,
   WaiverFormsIndexRoute: WaiverFormsIndexRoute,
 }

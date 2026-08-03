@@ -98,7 +98,7 @@ export const content: PageContent = {
   templates: [oneParentTemplate, noParentTemplate],
   sections: [
     {
-      h2: "Why single-parent travel gets extra scrutiny",
+      h2: "Why a minor travel consent form matters when one parent travels",
       body: [
         "A child travelling with only one parent is indistinguishable from potential parental abduction, which is exactly why many countries and airlines ask for written consent from the absent parent as a standard [travel consent forms](/travel-consent-forms/) requirement.",
         "A consent form for minor to travel with one parent must identify the travelling parent by name, confirm the non-travelling parent's relationship and legal authority to consent, and give specific dates and destinations rather than a general statement of permission.",

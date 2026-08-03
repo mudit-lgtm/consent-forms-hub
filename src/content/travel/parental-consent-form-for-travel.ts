@@ -65,7 +65,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "Organised group travel versus simple travel letters",
+      h2: "When a parental consent form for travel replaces a simple letter",
       body: [
         "A basic [child travel consent form](/travel-consent-forms/child-travel-consent-form/) exists to satisfy border officials and identifies who the child is travelling with. Organised group travel involves a very different relationship between parents and organisers.",
         "Schools or clubs take on day-to-day responsibility for children across multiple days, activities and locations, and often neither parent is present, which requires a broader [travel consent forms](/travel-consent-forms/) approach than a standard letter.",

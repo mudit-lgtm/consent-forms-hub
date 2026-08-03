@@ -58,7 +58,7 @@ export const content: PageContent = {
   templates: [template],
   sections: [
     {
-      h2: "What makes dental consent distinctive",
+      h2: "What makes a dental treatment consent form distinctive",
       body: [
         "Three things separate a dental consent form from [general medical consent](/medical-consent-forms/general-medical-consent-form/). A good form should reflect all three rather than borrowing generic medical wording.",
       ],

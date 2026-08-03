@@ -17,7 +17,7 @@ export const content: PageContent = {
   ],
   sections: [
     {
-      h2: "Why written travel consent exists",
+      h2: "Why a written travel consent form for minor travellers exists",
       body: [
         "Most countries do not have a single global requirement for consent documents, but many border agencies and airlines actively request a free travel consent form for minor travellers. This is common when a child travels with only one parent or alone.",
         "The document reduces the risk of parental child abduction and trafficking. It gives officials an easy way to confirm the trip was agreed by legal guardians, making it a practical [travel consent forms](/travel-consent-forms/child-travel-consent-form/) tool rather than a uniform global statute.",

@@ -67,7 +67,7 @@ export const content: PageContent = {
   ],
   sections: [
     {
-      h2: "When to use the NHS best-interests form",
+      h2: "When to use NHS consent form 4 for best-interests decisions",
       body: [
         "Form 4 applies to adults aged 16 and over who cannot make this particular decision at this particular time. Capacity is never assumed to be absent because of a diagnosis, age or behaviour.",
       ],

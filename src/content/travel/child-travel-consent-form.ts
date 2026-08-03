@@ -66,7 +66,7 @@ export const content: PageContent = {
   fillOnline: true,
   sections: [
     {
-      h2: "Domestic travel requirements",
+      h2: "When a child travel consent form is needed for domestic travel",
       body: [
         "Most attention around a [travel consent forms](/travel-consent-forms/) request focuses on international trips, but some domestic contexts still benefit from a written letter, such as a child flying alone on a domestic route.",
         "Airlines may require proof of permission for unaccompanied minors even when travelling with a relative; local identification checks might ask for documentation when parents are not present for the journey.",

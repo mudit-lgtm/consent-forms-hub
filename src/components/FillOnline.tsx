@@ -112,7 +112,7 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
   );
 
   const previewPane = (
-    <div className="lg:sticky lg:top-24">
+    <div className="lg:sticky lg:top-24 rounded-2xl border border-border bg-secondary/70 p-3 shadow-card">
       <FilledDoc template={template} fields={fields} values={values} showExamples={!started} />
       <p className="mt-2 text-center text-xs text-muted-foreground">
         Live preview — this is exactly what the PDF and Word files contain.

@@ -86,12 +86,8 @@ export function ContentPage({ content }: { content: PageContent }) {
 
               <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
                 <span className="flex items-center gap-1.5">
-                  <span className="flex" aria-hidden>
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="size-4 fill-accent text-accent" />
-                    ))}
-                  </span>
-                  <span className="text-ink-foreground">Rated for clarity by our readers</span>
+                  <FileCheck2 className="size-4 text-accent" />
+                  <span className="text-ink-foreground">Plain-English, ready to use</span>
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Users className="size-4" />

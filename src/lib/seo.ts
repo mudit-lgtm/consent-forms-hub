@@ -38,11 +38,15 @@ export function buildHead({
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
+      // Page-scoped identity: @id and url are ALWAYS this page's own canonical,
+      // never the root domain. Only the isPartOf WebSite node points at "/".
+      "@id": `${url}#webpage`,
       name: title,
       description,
       url,
       isPartOf: {
         "@type": "WebSite",
+        "@id": `${canonical("/")}#website`,
         name: SITE_NAME,
         url: canonical("/"),
       },
@@ -53,6 +57,7 @@ export function buildHead({
     schemas.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
+      "@id": `${url}#breadcrumb`,
       itemListElement: breadcrumbs.map((b, i) => ({
         "@type": "ListItem",
         position: i + 1,
@@ -66,6 +71,9 @@ export function buildHead({
     schemas.push({
       "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@id": `${url}#faq`,
+      url,
+      isPartOf: { "@id": `${url}#webpage` },
       mainEntity: faqs.map((f) => ({
         "@type": "Question",
         name: f.q,
@@ -76,6 +84,7 @@ export function buildHead({
       })),
     });
   }
+
 
   return {
     meta: [

@@ -8,6 +8,7 @@ import { RelatedForms } from "./RelatedForms";
 import { Disclaimer } from "./Disclaimer";
 import { DocPreview } from "./DocPreview";
 import { HowItWorks } from "./HowItWorks";
+import { TrustStrip } from "./TrustStrip";
 import { TableOfContents, type TocItem } from "./TableOfContents";
 import { RichText } from "./RichText";
 import { FillOnline } from "./FillOnline";
@@ -134,10 +135,12 @@ export function ContentPage({ content }: { content: PageContent }) {
         </div>
       </div>
 
+      <TrustStrip />
+
       <HowItWorks />
 
       {/* ---------- Body + sticky TOC ---------- */}
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
+      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0">
           <TableOfContents items={toc} variant="mobile" />
 
@@ -151,7 +154,7 @@ export function ContentPage({ content }: { content: PageContent }) {
 
           <article className="prose-cf mt-10">
             {content.sections.map((s, si) => (
-              <section key={s.h2} id={slug(s.h2)} className="mt-10 scroll-mt-24">
+              <section key={s.h2} id={slug(s.h2)} className="mt-14 scroll-mt-24">
                 <h2>{s.h2}</h2>
                 {s.body?.map((p, i) =>
                   si === 0 && i === 0 ? (

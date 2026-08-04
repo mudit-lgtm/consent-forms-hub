@@ -120,13 +120,49 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
     </div>
   );
 
+  // Progress: how many of the fields the user has actually answered.
+  const answerable = fields.filter((f) => f.type !== "checkbox");
+  const done = answerable.filter((f) => String(values[f.id] ?? "").trim() !== "").length;
+  const pct = answerable.length ? Math.round((done / answerable.length) * 100) : 0;
+
   return (
-    <section id="fill-online" className="mt-14 scroll-mt-24">
+    <section id="fill-online" className="mt-16 scroll-mt-24">
       <h2 className="font-display text-3xl">Fill out the {template.title} online</h2>
       <p className="mt-2 text-sm text-muted-foreground">
         Complete the fields below and download a finished document. Everything stays in your browser —
         no signup, no account, and nothing is sent to a server.
       </p>
+
+      {/* Progress indicator */}
+      <div className="mt-5 rounded-xl border border-border bg-secondary/60 p-4">
+        <div className="flex items-center justify-between text-sm font-semibold">
+          <span>
+            {done} of {answerable.length} fields complete
+          </span>
+          <span className={complete ? "text-primary" : "text-muted-foreground"}>
+            {complete ? "Ready to download" : `${pct}%`}
+          </span>
+        </div>
+        <div
+          className="mt-2 h-2 w-full overflow-hidden rounded-full bg-border"
+          role="progressbar"
+          aria-valuenow={pct}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-label="Form completion"
+        >
+          <div
+            className="h-full rounded-full bg-accent transition-[width] duration-300"
+            style={{ width: `${pct}%` }}
+          />
+        </div>
+        {!complete && missing.length > 0 && (
+          <p className="mt-2 text-xs text-muted-foreground">
+            Still required: {missing.map((m) => m.label).join(", ")}.
+          </p>
+        )}
+      </div>
+
 
       {/* Mobile tabs */}
       <div className="mt-6 flex gap-1 rounded-lg border border-border bg-secondary p-1 lg:hidden">

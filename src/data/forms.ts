@@ -403,6 +403,12 @@ export const silos: Silo[] = [
         "Field Trip Waiver Form",
         "School excursion permission, transport and emergency medical authorisation.",
       ),
+      f(
+        "waiver",
+        "/waiver-forms/general-authorization-form/",
+        "General Authorization Form",
+        "Authorise another person or organisation to act or release information.",
+      ),
     ],
     guides: [],
   },

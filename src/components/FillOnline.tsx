@@ -188,13 +188,13 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
       </div>
 
       {started && (
-        <div className="mt-8 rounded-2xl border border-border bg-card p-5 shadow-card">
-          <div className="flex flex-wrap gap-3">
+        <div className="sticky bottom-3 z-30 mt-8 rounded-2xl border border-border bg-card/95 p-5 shadow-lift backdrop-blur supports-[backdrop-filter]:bg-card/80">
+          <div className="flex flex-wrap items-center gap-3">
             <button
               type="button"
               onClick={() => download("pdf")}
               disabled={busy !== null}
-              className="inline-flex items-center gap-2 cta rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground disabled:opacity-60"
+              className="cta inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground disabled:opacity-60"
             >
               {busy === "pdf" ? <Loader2 className="size-4 animate-spin" /> : <FileText className="size-4" />}
               Download as PDF
@@ -203,14 +203,17 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
               type="button"
               onClick={() => download("docx")}
               disabled={busy !== null}
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold transition-colors hover:bg-secondary disabled:opacity-60"
+              className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:bg-secondary hover:shadow-card disabled:opacity-60"
             >
               {busy === "docx" ? <Loader2 className="size-4 animate-spin" /> : <FileType2 className="size-4" />}
               Download as Word (.docx)
             </button>
+            <span className="ml-auto hidden text-xs font-medium text-muted-foreground sm:block">
+              {done}/{answerable.length} complete
+            </span>
           </div>
           {errors.length > 0 && missing.length > 0 && (
-            <p className="mt-3 text-sm text-destructive">
+            <p className="mt-3 text-sm font-medium text-destructive">
               Please complete: {missing.map((m) => m.label).join(", ")}.
             </p>
           )}
@@ -220,6 +223,7 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
           </p>
         </div>
       )}
+
     </section>
   );
 }

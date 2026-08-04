@@ -1,7 +1,7 @@
 import type { PageContent } from "@/lib/page-content";
 import type { ConsentTemplate } from "@/lib/template-types";
 
-const template: ConsentTemplate = {
+export const interviewTemplate: ConsentTemplate = {
   title: "Interview Consent Form",
   subtitle: "General-purpose consent to take part in a recorded interview",
   fileStem: "interview-consent-form",
@@ -74,7 +74,7 @@ export const content: PageContent = {
     "An interview consent form is the short written record that proves the person you interviewed understood what the conversation was for, agreed to be recorded, and knew what would happen to their words afterwards. It protects the participant first and the interviewer second.",
     "Below you can download a free general-purpose template in PDF and editable Word format, then read the full guide to adapting it — or jump straight to the specialised version for your situation, whether that is academic research, a podcast, a newsroom interview or a UX study.",
   ],
-  templates: [template],
+  templates: [interviewTemplate],
   sections: [
     {
       h2: "What an interview consent form is",

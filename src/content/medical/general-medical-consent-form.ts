@@ -45,12 +45,12 @@ export const content: PageContent = {
   path: "/medical-consent-forms/general-medical-consent-form/",
   crumb: "General medical consent form",
   siloId: "medical",
-  h1: "Patient Consent Form: Template for Routine Examination and Treatment",
-  metaTitle: "Patient Consent Form Template | General Medical Consent",
+  h1: "General Medical Consent Form: Template for Routine Examination and Treatment",
+  metaTitle: "General Medical Consent Form Template | Free Download",
   metaDescription:
-    "Free patient consent form template covering routine examination and treatment, plus guidance on scope, wording, and the medical consent form for minor patients.",
-  primaryKeyword: "patient consent form",
-  imageAlt: "Patient consent form template showing scope of treatment and signature fields",
+    "Free general medical consent form template covering routine examination and treatment, plus guidance on scope, wording, and the medical consent form for a minor.",
+  primaryKeyword: "general medical consent form",
+  imageAlt: "General medical consent form template showing scope of treatment and signature fields",
   hreflang: true,
   lede: [
     "A patient consent form covers the everyday clinical contact that makes up most of a patient's time with a doctor's office, walk-in clinic or outpatient department: examinations, minor procedures, prescribing decisions and routine follow-up. It is deliberately broad, which means it is also deliberately limited — it should never be stretched to cover anything with a material risk of serious harm.",

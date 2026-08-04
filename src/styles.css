@@ -200,3 +200,54 @@
     linear-gradient(90deg, var(--color-ink-border) 1px, transparent 1px);
   background-size: 56px 56px;
 }
+
+/* ---------- Interaction polish (site-wide) ---------- */
+
+/* Subtle lift + shadow for cards and link tiles. */
+@utility lift {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lift);
+    border-color: color-mix(in oklab, var(--color-accent) 45%, transparent);
+  }
+
+  &:active {
+    transform: translateY(-1px);
+  }
+}
+
+/* Primary call-to-action: stronger accent, press feedback. */
+@utility cta {
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    filter 150ms ease;
+  box-shadow: 0 6px 18px color-mix(in oklab, var(--color-accent) 35%, transparent);
+
+  &:hover {
+    transform: translateY(-2px);
+    filter: saturate(1.08) brightness(1.04);
+    box-shadow: 0 10px 26px color-mix(in oklab, var(--color-accent) 45%, transparent);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px color-mix(in oklab, var(--color-accent) 35%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lift,
+  .cta {
+    transition: none;
+  }
+  .lift:hover,
+  .cta:hover {
+    transform: none;
+  }
+}

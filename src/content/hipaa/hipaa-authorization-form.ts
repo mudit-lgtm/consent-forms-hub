@@ -74,7 +74,7 @@ export const content: PageContent = {
     {
       h2: "When you actually need a HIPAA authorization form",
       body: [
-        "HIPAA permits providers to use and disclose protected health information for treatment, payment and healthcare operations without a separate authorization. A HIPAA consent form is required only when a disclosure falls outside those three routine categories.",
+        "HIPAA permits providers to use and disclose protected health information for treatment, payment and healthcare operations without a separate authorization. A HIPAA consent form template is required only when a disclosure falls outside those routine categories.",
         "Typical triggers include sending records to a life or disability insurer, releasing a chart to an attorney for a personal injury claim, sharing information with an employer, or disclosing to a family member who is not the patient's legal representative.",
         "If you are simply requesting your own chart from your doctor, a narrower [medical records release form](/hipaa-consent-forms/medical-records-release-form/) is usually the more direct document to use instead.",
       ],
@@ -82,7 +82,7 @@ export const content: PageContent = {
     {
       h2: "The six core elements of a valid authorization",
       body: [
-        "The Privacy Rule sets out specific content requirements, and covered entities are expected to reject or return a form that leaves any of them blank or vague.",
+        "The Privacy Rule sets out specific content requirements, and covered entities are expected to reject or return any HIPAA consent form PDF that leaves core elements blank or vague.",
       ],
       list: [
         "A specific and meaningful description of the information to be disclosed",
@@ -106,7 +106,7 @@ export const content: PageContent = {
       body: [
         "Every authorization needs an expiration date or a defined expiration event, such as 'end of current treatment episode.' An authorization with no end point at all does not meet the Privacy Rule's requirements.",
         "A patient can revoke a signed authorization in writing at any time. Revocation does not undo disclosures the provider already made in good-faith reliance on the form before receiving the written revocation.",
-        "Practices should date-stamp both the original authorization and any revocation received, since the timing determines exactly what disclosures were, and were not, covered by patient consent.",
+        "Practices should date-stamp both the original HIPAA consent form template and any revocation received, since the timing determines exactly what disclosures were, and were not, covered by patient consent.",
       ],
     },
     {
@@ -158,7 +158,7 @@ export const content: PageContent = {
     {
       h2: "Using the free HIPAA consent form template",
       body: [
-        "The fillable hipaa consent form pdf above already contains the six required core elements, plus the standard acknowledgements about revocation and redisclosure that most compliance officers expect to see on file.",
+        "The fillable HIPAA consent form PDF above already contains the six required core elements, plus the standard acknowledgements about revocation and redisclosure that most compliance officers expect to see on file.",
         "Complete it online or print it, and pair it with our [medical records release form](/hipaa-consent-forms/medical-records-release-form/) guide if the immediate need is simply obtaining your own chart. See the [HIPAA & Medical Release pillar](/hipaa-consent-forms/) for the full silo, or the broader [medical consent forms](/medical-consent-forms/) library for treatment-related paperwork.",
       ],
     },

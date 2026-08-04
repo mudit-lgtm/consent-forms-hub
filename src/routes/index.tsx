@@ -262,7 +262,7 @@ export default function Home() {
           <div className="flex shrink-0 flex-wrap gap-3">
             <AppLink
               to="/interview-consent-form-template/"
-              className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground"
+              className="cta inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground"
             >
               <FileText className="size-4" /> Get the PDF
             </AppLink>

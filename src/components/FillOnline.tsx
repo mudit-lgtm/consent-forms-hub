@@ -112,7 +112,7 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
   );
 
   const previewPane = (
-    <div className="lg:sticky lg:top-24">
+    <div className="lg:sticky lg:top-24 rounded-2xl border border-border bg-secondary/70 p-3 shadow-card">
       <FilledDoc template={template} fields={fields} values={values} showExamples={!started} />
       <p className="mt-2 text-center text-xs text-muted-foreground">
         Live preview — this is exactly what the PDF and Word files contain.
@@ -120,13 +120,49 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
     </div>
   );
 
+  // Progress: how many of the fields the user has actually answered.
+  const answerable = fields.filter((f) => f.type !== "checkbox");
+  const done = answerable.filter((f) => String(values[f.id] ?? "").trim() !== "").length;
+  const pct = answerable.length ? Math.round((done / answerable.length) * 100) : 0;
+
   return (
-    <section id="fill-online" className="mt-14 scroll-mt-24">
+    <section id="fill-online" className="mt-16 scroll-mt-24">
       <h2 className="font-display text-3xl">Fill out the {template.title} online</h2>
       <p className="mt-2 text-sm text-muted-foreground">
         Complete the fields below and download a finished document. Everything stays in your browser —
         no signup, no account, and nothing is sent to a server.
       </p>
+
+      {/* Progress indicator */}
+      <div className="mt-5 rounded-xl border border-border bg-secondary/60 p-4">
+        <div className="flex items-center justify-between text-sm font-semibold">
+          <span>
+            {done} of {answerable.length} fields complete
+          </span>
+          <span className={complete ? "text-primary" : "text-muted-foreground"}>
+            {complete ? "Ready to download" : `${pct}%`}
+          </span>
+        </div>
+        <div
+          className="mt-2 h-2 w-full overflow-hidden rounded-full bg-border"
+          role="progressbar"
+          aria-valuenow={pct}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-label="Form completion"
+        >
+          <div
+            className="h-full rounded-full bg-accent transition-[width] duration-300"
+            style={{ width: `${pct}%` }}
+          />
+        </div>
+        {!complete && missing.length > 0 && (
+          <p className="mt-2 text-xs text-muted-foreground">
+            Still required: {missing.map((m) => m.label).join(", ")}.
+          </p>
+        )}
+      </div>
+
 
       {/* Mobile tabs */}
       <div className="mt-6 flex gap-1 rounded-lg border border-border bg-secondary p-1 lg:hidden">
@@ -152,13 +188,13 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
       </div>
 
       {started && (
-        <div className="mt-8 rounded-2xl border border-border bg-card p-5 shadow-card">
-          <div className="flex flex-wrap gap-3">
+        <div className="sticky bottom-3 z-30 mt-8 rounded-2xl border border-border bg-card/95 p-5 shadow-lift backdrop-blur supports-[backdrop-filter]:bg-card/80">
+          <div className="flex flex-wrap items-center gap-3">
             <button
               type="button"
               onClick={() => download("pdf")}
               disabled={busy !== null}
-              className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
+              className="cta inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground disabled:opacity-60"
             >
               {busy === "pdf" ? <Loader2 className="size-4 animate-spin" /> : <FileText className="size-4" />}
               Download as PDF
@@ -167,14 +203,17 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
               type="button"
               onClick={() => download("docx")}
               disabled={busy !== null}
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold transition-colors hover:bg-secondary disabled:opacity-60"
+              className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-5 py-3 text-sm font-semibold transition-all hover:-translate-y-0.5 hover:bg-secondary hover:shadow-card disabled:opacity-60"
             >
               {busy === "docx" ? <Loader2 className="size-4 animate-spin" /> : <FileType2 className="size-4" />}
               Download as Word (.docx)
             </button>
+            <span className="ml-auto hidden text-xs font-medium text-muted-foreground sm:block">
+              {done}/{answerable.length} complete
+            </span>
           </div>
           {errors.length > 0 && missing.length > 0 && (
-            <p className="mt-3 text-sm text-destructive">
+            <p className="mt-3 text-sm font-medium text-destructive">
               Please complete: {missing.map((m) => m.label).join(", ")}.
             </p>
           )}
@@ -184,6 +223,7 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
           </p>
         </div>
       )}
+
     </section>
   );
 }

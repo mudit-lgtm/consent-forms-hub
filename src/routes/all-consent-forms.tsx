@@ -54,7 +54,7 @@ function AllForms() {
               <li key={f.path}>
                 <AppLink
                   to={f.path}
-                  className="group block h-full rounded-xl border border-border bg-card p-4 transition-shadow hover:shadow-card"
+                  className="lift group block h-full rounded-xl border border-border bg-card p-4 shadow-card"
                 >
                   <span className="block text-sm font-semibold">{f.name}</span>
                   <span className="mt-1 block text-xs text-muted-foreground">{f.blurb}</span>

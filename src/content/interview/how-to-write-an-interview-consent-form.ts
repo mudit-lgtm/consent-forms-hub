@@ -1,4 +1,5 @@
 import type { PageContent } from "@/lib/page-content";
+import { interviewTemplate } from "./pillar";
 
 export const content: PageContent = {
   path: "/how-to-write-an-interview-consent-form/",
@@ -15,6 +16,7 @@ export const content: PageContent = {
     "Learning how to write an interview consent form is mostly a question of order and precision: say who is asking, what they want to do, what the participant can refuse, and how to prove it happened. This guide walks through each clause in order, with example wording you can adapt.",
     "It assumes you are building your own form rather than using a ready-made template, perhaps because your project has unusual requirements. If a standard template will do, our other pages cover research, journalism, podcasts and other specific contexts.",
   ],
+  templates: [interviewTemplate],
   sections: [
     {
       h2: "How to write an interview consent form: start with the identification block",

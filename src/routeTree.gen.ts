@@ -44,6 +44,7 @@ import { Route as HipaaConsentFormsIndexRouteImport } from './routes/hipaa-conse
 import { Route as WaiverFormsSportsWaiverFormRouteImport } from './routes/waiver-forms.sports-waiver-form'
 import { Route as WaiverFormsLiabilityWaiverFormRouteImport } from './routes/waiver-forms.liability-waiver-form'
 import { Route as WaiverFormsGeneralWaiverFormRouteImport } from './routes/waiver-forms.general-waiver-form'
+import { Route as WaiverFormsGeneralAuthorizationFormRouteImport } from './routes/waiver-forms.general-authorization-form'
 import { Route as WaiverFormsFieldTripWaiverFormRouteImport } from './routes/waiver-forms.field-trip-waiver-form'
 import { Route as TravelConsentFormsPassportConsentFormForMinorRouteImport } from './routes/travel-consent-forms.passport-consent-form-for-minor'
 import { Route as TravelConsentFormsParentalConsentFormForTravelRouteImport } from './routes/travel-consent-forms.parental-consent-form-for-travel'
@@ -61,7 +62,14 @@ import { Route as NhsConsentFormsNhsConsentForm1RouteImport } from './routes/nhs
 import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
 import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
 import { Route as MedicalConsentFormsSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.surgery-consent-form'
+import { Route as MedicalConsentFormsRootCanalConsentFormRouteImport } from './routes/medical-consent-forms.root-canal-consent-form'
+import { Route as MedicalConsentFormsPatientConsentFormRouteImport } from './routes/medical-consent-forms.patient-consent-form'
+import { Route as MedicalConsentFormsOrthodonticConsentFormRouteImport } from './routes/medical-consent-forms.orthodontic-consent-form'
+import { Route as MedicalConsentFormsOralSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.oral-surgery-consent-form'
+import { Route as MedicalConsentFormsMedicalConsentFormForMinorRouteImport } from './routes/medical-consent-forms.medical-consent-form-for-minor'
 import { Route as MedicalConsentFormsGeneralMedicalConsentFormRouteImport } from './routes/medical-consent-forms.general-medical-consent-form'
+import { Route as MedicalConsentFormsExtractionConsentFormRouteImport } from './routes/medical-consent-forms.extraction-consent-form'
+import { Route as MedicalConsentFormsEndoscopyConsentFormRouteImport } from './routes/medical-consent-forms.endoscopy-consent-form'
 import { Route as MedicalConsentFormsDentalTreatmentConsentFormRouteImport } from './routes/medical-consent-forms.dental-treatment-consent-form'
 import { Route as MedicalConsentFormsBloodTransfusionConsentFormRouteImport } from './routes/medical-consent-forms.blood-transfusion-consent-form'
 import { Route as HipaaConsentFormsMedicalRecordsReleaseFormRouteImport } from './routes/hipaa-consent-forms.medical-records-release-form'
@@ -265,6 +273,12 @@ const WaiverFormsGeneralWaiverFormRoute =
     path: '/waiver-forms/general-waiver-form',
     getParentRoute: () => rootRouteImport,
   } as any)
+const WaiverFormsGeneralAuthorizationFormRoute =
+  WaiverFormsGeneralAuthorizationFormRouteImport.update({
+    id: '/waiver-forms/general-authorization-form',
+    path: '/waiver-forms/general-authorization-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WaiverFormsFieldTripWaiverFormRoute =
   WaiverFormsFieldTripWaiverFormRouteImport.update({
     id: '/waiver-forms/field-trip-waiver-form',
@@ -367,10 +381,52 @@ const MedicalConsentFormsSurgeryConsentFormRoute =
     path: '/medical-consent-forms/surgery-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
+const MedicalConsentFormsRootCanalConsentFormRoute =
+  MedicalConsentFormsRootCanalConsentFormRouteImport.update({
+    id: '/medical-consent-forms/root-canal-consent-form',
+    path: '/medical-consent-forms/root-canal-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsPatientConsentFormRoute =
+  MedicalConsentFormsPatientConsentFormRouteImport.update({
+    id: '/medical-consent-forms/patient-consent-form',
+    path: '/medical-consent-forms/patient-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsOrthodonticConsentFormRoute =
+  MedicalConsentFormsOrthodonticConsentFormRouteImport.update({
+    id: '/medical-consent-forms/orthodontic-consent-form',
+    path: '/medical-consent-forms/orthodontic-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsOralSurgeryConsentFormRoute =
+  MedicalConsentFormsOralSurgeryConsentFormRouteImport.update({
+    id: '/medical-consent-forms/oral-surgery-consent-form',
+    path: '/medical-consent-forms/oral-surgery-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsMedicalConsentFormForMinorRoute =
+  MedicalConsentFormsMedicalConsentFormForMinorRouteImport.update({
+    id: '/medical-consent-forms/medical-consent-form-for-minor',
+    path: '/medical-consent-forms/medical-consent-form-for-minor',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const MedicalConsentFormsGeneralMedicalConsentFormRoute =
   MedicalConsentFormsGeneralMedicalConsentFormRouteImport.update({
     id: '/medical-consent-forms/general-medical-consent-form',
     path: '/medical-consent-forms/general-medical-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsExtractionConsentFormRoute =
+  MedicalConsentFormsExtractionConsentFormRouteImport.update({
+    id: '/medical-consent-forms/extraction-consent-form',
+    path: '/medical-consent-forms/extraction-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsEndoscopyConsentFormRoute =
+  MedicalConsentFormsEndoscopyConsentFormRouteImport.update({
+    id: '/medical-consent-forms/endoscopy-consent-form',
+    path: '/medical-consent-forms/endoscopy-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
 const MedicalConsentFormsDentalTreatmentConsentFormRoute =
@@ -436,7 +492,14 @@ export interface FileRoutesByFullPath {
   '/hipaa-consent-forms/medical-records-release-form': typeof HipaaConsentFormsMedicalRecordsReleaseFormRoute
   '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
   '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/endoscopy-consent-form': typeof MedicalConsentFormsEndoscopyConsentFormRoute
+  '/medical-consent-forms/extraction-consent-form': typeof MedicalConsentFormsExtractionConsentFormRoute
   '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/medical-consent-form-for-minor': typeof MedicalConsentFormsMedicalConsentFormForMinorRoute
+  '/medical-consent-forms/oral-surgery-consent-form': typeof MedicalConsentFormsOralSurgeryConsentFormRoute
+  '/medical-consent-forms/orthodontic-consent-form': typeof MedicalConsentFormsOrthodonticConsentFormRoute
+  '/medical-consent-forms/patient-consent-form': typeof MedicalConsentFormsPatientConsentFormRoute
+  '/medical-consent-forms/root-canal-consent-form': typeof MedicalConsentFormsRootCanalConsentFormRoute
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
@@ -454,6 +517,7 @@ export interface FileRoutesByFullPath {
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/waiver-forms/field-trip-waiver-form': typeof WaiverFormsFieldTripWaiverFormRoute
+  '/waiver-forms/general-authorization-form': typeof WaiverFormsGeneralAuthorizationFormRoute
   '/waiver-forms/general-waiver-form': typeof WaiverFormsGeneralWaiverFormRoute
   '/waiver-forms/liability-waiver-form': typeof WaiverFormsLiabilityWaiverFormRoute
   '/waiver-forms/sports-waiver-form': typeof WaiverFormsSportsWaiverFormRoute
@@ -496,7 +560,14 @@ export interface FileRoutesByTo {
   '/hipaa-consent-forms/medical-records-release-form': typeof HipaaConsentFormsMedicalRecordsReleaseFormRoute
   '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
   '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/endoscopy-consent-form': typeof MedicalConsentFormsEndoscopyConsentFormRoute
+  '/medical-consent-forms/extraction-consent-form': typeof MedicalConsentFormsExtractionConsentFormRoute
   '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/medical-consent-form-for-minor': typeof MedicalConsentFormsMedicalConsentFormForMinorRoute
+  '/medical-consent-forms/oral-surgery-consent-form': typeof MedicalConsentFormsOralSurgeryConsentFormRoute
+  '/medical-consent-forms/orthodontic-consent-form': typeof MedicalConsentFormsOrthodonticConsentFormRoute
+  '/medical-consent-forms/patient-consent-form': typeof MedicalConsentFormsPatientConsentFormRoute
+  '/medical-consent-forms/root-canal-consent-form': typeof MedicalConsentFormsRootCanalConsentFormRoute
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
@@ -514,6 +585,7 @@ export interface FileRoutesByTo {
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/waiver-forms/field-trip-waiver-form': typeof WaiverFormsFieldTripWaiverFormRoute
+  '/waiver-forms/general-authorization-form': typeof WaiverFormsGeneralAuthorizationFormRoute
   '/waiver-forms/general-waiver-form': typeof WaiverFormsGeneralWaiverFormRoute
   '/waiver-forms/liability-waiver-form': typeof WaiverFormsLiabilityWaiverFormRoute
   '/waiver-forms/sports-waiver-form': typeof WaiverFormsSportsWaiverFormRoute
@@ -557,7 +629,14 @@ export interface FileRoutesById {
   '/hipaa-consent-forms/medical-records-release-form': typeof HipaaConsentFormsMedicalRecordsReleaseFormRoute
   '/medical-consent-forms/blood-transfusion-consent-form': typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
   '/medical-consent-forms/dental-treatment-consent-form': typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  '/medical-consent-forms/endoscopy-consent-form': typeof MedicalConsentFormsEndoscopyConsentFormRoute
+  '/medical-consent-forms/extraction-consent-form': typeof MedicalConsentFormsExtractionConsentFormRoute
   '/medical-consent-forms/general-medical-consent-form': typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  '/medical-consent-forms/medical-consent-form-for-minor': typeof MedicalConsentFormsMedicalConsentFormForMinorRoute
+  '/medical-consent-forms/oral-surgery-consent-form': typeof MedicalConsentFormsOralSurgeryConsentFormRoute
+  '/medical-consent-forms/orthodontic-consent-form': typeof MedicalConsentFormsOrthodonticConsentFormRoute
+  '/medical-consent-forms/patient-consent-form': typeof MedicalConsentFormsPatientConsentFormRoute
+  '/medical-consent-forms/root-canal-consent-form': typeof MedicalConsentFormsRootCanalConsentFormRoute
   '/medical-consent-forms/surgery-consent-form': typeof MedicalConsentFormsSurgeryConsentFormRoute
   '/medical-consent-forms/vaccine-consent-form': typeof MedicalConsentFormsVaccineConsentFormRoute
   '/medical-consent-forms/x-ray-consent-form': typeof MedicalConsentFormsXRayConsentFormRoute
@@ -575,6 +654,7 @@ export interface FileRoutesById {
   '/travel-consent-forms/parental-consent-form-for-travel': typeof TravelConsentFormsParentalConsentFormForTravelRoute
   '/travel-consent-forms/passport-consent-form-for-minor': typeof TravelConsentFormsPassportConsentFormForMinorRoute
   '/waiver-forms/field-trip-waiver-form': typeof WaiverFormsFieldTripWaiverFormRoute
+  '/waiver-forms/general-authorization-form': typeof WaiverFormsGeneralAuthorizationFormRoute
   '/waiver-forms/general-waiver-form': typeof WaiverFormsGeneralWaiverFormRoute
   '/waiver-forms/liability-waiver-form': typeof WaiverFormsLiabilityWaiverFormRoute
   '/waiver-forms/sports-waiver-form': typeof WaiverFormsSportsWaiverFormRoute
@@ -619,7 +699,14 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms/medical-records-release-form'
     | '/medical-consent-forms/blood-transfusion-consent-form'
     | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/endoscopy-consent-form'
+    | '/medical-consent-forms/extraction-consent-form'
     | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/medical-consent-form-for-minor'
+    | '/medical-consent-forms/oral-surgery-consent-form'
+    | '/medical-consent-forms/orthodontic-consent-form'
+    | '/medical-consent-forms/patient-consent-form'
+    | '/medical-consent-forms/root-canal-consent-form'
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
@@ -637,6 +724,7 @@ export interface FileRouteTypes {
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/waiver-forms/field-trip-waiver-form'
+    | '/waiver-forms/general-authorization-form'
     | '/waiver-forms/general-waiver-form'
     | '/waiver-forms/liability-waiver-form'
     | '/waiver-forms/sports-waiver-form'
@@ -679,7 +767,14 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms/medical-records-release-form'
     | '/medical-consent-forms/blood-transfusion-consent-form'
     | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/endoscopy-consent-form'
+    | '/medical-consent-forms/extraction-consent-form'
     | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/medical-consent-form-for-minor'
+    | '/medical-consent-forms/oral-surgery-consent-form'
+    | '/medical-consent-forms/orthodontic-consent-form'
+    | '/medical-consent-forms/patient-consent-form'
+    | '/medical-consent-forms/root-canal-consent-form'
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
@@ -697,6 +792,7 @@ export interface FileRouteTypes {
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/waiver-forms/field-trip-waiver-form'
+    | '/waiver-forms/general-authorization-form'
     | '/waiver-forms/general-waiver-form'
     | '/waiver-forms/liability-waiver-form'
     | '/waiver-forms/sports-waiver-form'
@@ -739,7 +835,14 @@ export interface FileRouteTypes {
     | '/hipaa-consent-forms/medical-records-release-form'
     | '/medical-consent-forms/blood-transfusion-consent-form'
     | '/medical-consent-forms/dental-treatment-consent-form'
+    | '/medical-consent-forms/endoscopy-consent-form'
+    | '/medical-consent-forms/extraction-consent-form'
     | '/medical-consent-forms/general-medical-consent-form'
+    | '/medical-consent-forms/medical-consent-form-for-minor'
+    | '/medical-consent-forms/oral-surgery-consent-form'
+    | '/medical-consent-forms/orthodontic-consent-form'
+    | '/medical-consent-forms/patient-consent-form'
+    | '/medical-consent-forms/root-canal-consent-form'
     | '/medical-consent-forms/surgery-consent-form'
     | '/medical-consent-forms/vaccine-consent-form'
     | '/medical-consent-forms/x-ray-consent-form'
@@ -757,6 +860,7 @@ export interface FileRouteTypes {
     | '/travel-consent-forms/parental-consent-form-for-travel'
     | '/travel-consent-forms/passport-consent-form-for-minor'
     | '/waiver-forms/field-trip-waiver-form'
+    | '/waiver-forms/general-authorization-form'
     | '/waiver-forms/general-waiver-form'
     | '/waiver-forms/liability-waiver-form'
     | '/waiver-forms/sports-waiver-form'
@@ -800,7 +904,14 @@ export interface RootRouteChildren {
   HipaaConsentFormsMedicalRecordsReleaseFormRoute: typeof HipaaConsentFormsMedicalRecordsReleaseFormRoute
   MedicalConsentFormsBloodTransfusionConsentFormRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRoute
   MedicalConsentFormsDentalTreatmentConsentFormRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRoute
+  MedicalConsentFormsEndoscopyConsentFormRoute: typeof MedicalConsentFormsEndoscopyConsentFormRoute
+  MedicalConsentFormsExtractionConsentFormRoute: typeof MedicalConsentFormsExtractionConsentFormRoute
   MedicalConsentFormsGeneralMedicalConsentFormRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRoute
+  MedicalConsentFormsMedicalConsentFormForMinorRoute: typeof MedicalConsentFormsMedicalConsentFormForMinorRoute
+  MedicalConsentFormsOralSurgeryConsentFormRoute: typeof MedicalConsentFormsOralSurgeryConsentFormRoute
+  MedicalConsentFormsOrthodonticConsentFormRoute: typeof MedicalConsentFormsOrthodonticConsentFormRoute
+  MedicalConsentFormsPatientConsentFormRoute: typeof MedicalConsentFormsPatientConsentFormRoute
+  MedicalConsentFormsRootCanalConsentFormRoute: typeof MedicalConsentFormsRootCanalConsentFormRoute
   MedicalConsentFormsSurgeryConsentFormRoute: typeof MedicalConsentFormsSurgeryConsentFormRoute
   MedicalConsentFormsVaccineConsentFormRoute: typeof MedicalConsentFormsVaccineConsentFormRoute
   MedicalConsentFormsXRayConsentFormRoute: typeof MedicalConsentFormsXRayConsentFormRoute
@@ -818,6 +929,7 @@ export interface RootRouteChildren {
   TravelConsentFormsParentalConsentFormForTravelRoute: typeof TravelConsentFormsParentalConsentFormForTravelRoute
   TravelConsentFormsPassportConsentFormForMinorRoute: typeof TravelConsentFormsPassportConsentFormForMinorRoute
   WaiverFormsFieldTripWaiverFormRoute: typeof WaiverFormsFieldTripWaiverFormRoute
+  WaiverFormsGeneralAuthorizationFormRoute: typeof WaiverFormsGeneralAuthorizationFormRoute
   WaiverFormsGeneralWaiverFormRoute: typeof WaiverFormsGeneralWaiverFormRoute
   WaiverFormsLiabilityWaiverFormRoute: typeof WaiverFormsLiabilityWaiverFormRoute
   WaiverFormsSportsWaiverFormRoute: typeof WaiverFormsSportsWaiverFormRoute
@@ -1076,6 +1188,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WaiverFormsGeneralWaiverFormRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/waiver-forms/general-authorization-form': {
+      id: '/waiver-forms/general-authorization-form'
+      path: '/waiver-forms/general-authorization-form'
+      fullPath: '/waiver-forms/general-authorization-form'
+      preLoaderRoute: typeof WaiverFormsGeneralAuthorizationFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/waiver-forms/field-trip-waiver-form': {
       id: '/waiver-forms/field-trip-waiver-form'
       path: '/waiver-forms/field-trip-waiver-form'
@@ -1195,11 +1314,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MedicalConsentFormsSurgeryConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/medical-consent-forms/root-canal-consent-form': {
+      id: '/medical-consent-forms/root-canal-consent-form'
+      path: '/medical-consent-forms/root-canal-consent-form'
+      fullPath: '/medical-consent-forms/root-canal-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsRootCanalConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/patient-consent-form': {
+      id: '/medical-consent-forms/patient-consent-form'
+      path: '/medical-consent-forms/patient-consent-form'
+      fullPath: '/medical-consent-forms/patient-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsPatientConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/orthodontic-consent-form': {
+      id: '/medical-consent-forms/orthodontic-consent-form'
+      path: '/medical-consent-forms/orthodontic-consent-form'
+      fullPath: '/medical-consent-forms/orthodontic-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsOrthodonticConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/oral-surgery-consent-form': {
+      id: '/medical-consent-forms/oral-surgery-consent-form'
+      path: '/medical-consent-forms/oral-surgery-consent-form'
+      fullPath: '/medical-consent-forms/oral-surgery-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsOralSurgeryConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/medical-consent-form-for-minor': {
+      id: '/medical-consent-forms/medical-consent-form-for-minor'
+      path: '/medical-consent-forms/medical-consent-form-for-minor'
+      fullPath: '/medical-consent-forms/medical-consent-form-for-minor'
+      preLoaderRoute: typeof MedicalConsentFormsMedicalConsentFormForMinorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/medical-consent-forms/general-medical-consent-form': {
       id: '/medical-consent-forms/general-medical-consent-form'
       path: '/medical-consent-forms/general-medical-consent-form'
       fullPath: '/medical-consent-forms/general-medical-consent-form'
       preLoaderRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/extraction-consent-form': {
+      id: '/medical-consent-forms/extraction-consent-form'
+      path: '/medical-consent-forms/extraction-consent-form'
+      fullPath: '/medical-consent-forms/extraction-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsExtractionConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/endoscopy-consent-form': {
+      id: '/medical-consent-forms/endoscopy-consent-form'
+      path: '/medical-consent-forms/endoscopy-consent-form'
+      fullPath: '/medical-consent-forms/endoscopy-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsEndoscopyConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/medical-consent-forms/dental-treatment-consent-form': {
@@ -1277,8 +1445,22 @@ const rootRouteChildren: RootRouteChildren = {
     MedicalConsentFormsBloodTransfusionConsentFormRoute,
   MedicalConsentFormsDentalTreatmentConsentFormRoute:
     MedicalConsentFormsDentalTreatmentConsentFormRoute,
+  MedicalConsentFormsEndoscopyConsentFormRoute:
+    MedicalConsentFormsEndoscopyConsentFormRoute,
+  MedicalConsentFormsExtractionConsentFormRoute:
+    MedicalConsentFormsExtractionConsentFormRoute,
   MedicalConsentFormsGeneralMedicalConsentFormRoute:
     MedicalConsentFormsGeneralMedicalConsentFormRoute,
+  MedicalConsentFormsMedicalConsentFormForMinorRoute:
+    MedicalConsentFormsMedicalConsentFormForMinorRoute,
+  MedicalConsentFormsOralSurgeryConsentFormRoute:
+    MedicalConsentFormsOralSurgeryConsentFormRoute,
+  MedicalConsentFormsOrthodonticConsentFormRoute:
+    MedicalConsentFormsOrthodonticConsentFormRoute,
+  MedicalConsentFormsPatientConsentFormRoute:
+    MedicalConsentFormsPatientConsentFormRoute,
+  MedicalConsentFormsRootCanalConsentFormRoute:
+    MedicalConsentFormsRootCanalConsentFormRoute,
   MedicalConsentFormsSurgeryConsentFormRoute:
     MedicalConsentFormsSurgeryConsentFormRoute,
   MedicalConsentFormsVaccineConsentFormRoute:
@@ -1308,6 +1490,8 @@ const rootRouteChildren: RootRouteChildren = {
   TravelConsentFormsPassportConsentFormForMinorRoute:
     TravelConsentFormsPassportConsentFormForMinorRoute,
   WaiverFormsFieldTripWaiverFormRoute: WaiverFormsFieldTripWaiverFormRoute,
+  WaiverFormsGeneralAuthorizationFormRoute:
+    WaiverFormsGeneralAuthorizationFormRoute,
   WaiverFormsGeneralWaiverFormRoute: WaiverFormsGeneralWaiverFormRoute,
   WaiverFormsLiabilityWaiverFormRoute: WaiverFormsLiabilityWaiverFormRoute,
   WaiverFormsSportsWaiverFormRoute: WaiverFormsSportsWaiverFormRoute,

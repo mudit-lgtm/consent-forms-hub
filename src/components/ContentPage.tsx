@@ -1,13 +1,14 @@
 import type { PageContent } from "@/lib/page-content";
 import { buildHead } from "@/lib/seo";
 import { siloById } from "@/data/forms";
-import { Star, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
+import { FileCheck2, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DownloadCard } from "./DownloadCard";
 import { RelatedForms } from "./RelatedForms";
 import { Disclaimer } from "./Disclaimer";
 import { DocPreview } from "./DocPreview";
 import { HowItWorks } from "./HowItWorks";
+import { TrustStrip } from "./TrustStrip";
 import { TableOfContents, type TocItem } from "./TableOfContents";
 import { RichText } from "./RichText";
 import { FillOnline } from "./FillOnline";
@@ -45,7 +46,7 @@ const slug = (s: string) =>
 const BADGES = [
   { icon: PencilLine, label: "Editable" },
   { icon: Printer, label: "Print & export" },
-  { icon: ScrollText, label: "Professionally drafted" },
+  { icon: ScrollText, label: "Lawyer-style wording" },
 ];
 
 export function ContentPage({ content }: { content: PageContent }) {
@@ -85,12 +86,8 @@ export function ContentPage({ content }: { content: PageContent }) {
 
               <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
                 <span className="flex items-center gap-1.5">
-                  <span className="flex" aria-hidden>
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="size-4 fill-accent text-accent" />
-                    ))}
-                  </span>
-                  <span className="text-ink-foreground">Rated for clarity by our readers</span>
+                  <FileCheck2 className="size-4 text-accent" />
+                  <span className="text-ink-foreground">Plain-English, ready to use</span>
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Users className="size-4" />
@@ -101,7 +98,7 @@ export function ContentPage({ content }: { content: PageContent }) {
               {template && (
                 <a
                   href={fillable ? "#fill-online" : "#download"}
-                  className="mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground transition-opacity hover:opacity-90"
+                  className="cta mt-7 inline-flex items-center gap-2 rounded-lg bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground"
                 >
                   {fillable ? "Create Document" : "Get this template"}
                 </a>
@@ -134,10 +131,12 @@ export function ContentPage({ content }: { content: PageContent }) {
         </div>
       </div>
 
+      <TrustStrip />
+
       <HowItWorks />
 
       {/* ---------- Body + sticky TOC ---------- */}
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
+      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0">
           <TableOfContents items={toc} variant="mobile" />
 
@@ -151,7 +150,7 @@ export function ContentPage({ content }: { content: PageContent }) {
 
           <article className="prose-cf mt-10">
             {content.sections.map((s, si) => (
-              <section key={s.h2} id={slug(s.h2)} className="mt-10 scroll-mt-24">
+              <section key={s.h2} id={slug(s.h2)} className="mt-14 scroll-mt-24">
                 <h2>{s.h2}</h2>
                 {s.body?.map((p, i) =>
                   si === 0 && i === 0 ? (

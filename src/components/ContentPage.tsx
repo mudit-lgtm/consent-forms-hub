@@ -1,7 +1,7 @@
 import type { PageContent } from "@/lib/page-content";
 import { buildHead } from "@/lib/seo";
 import { siloById } from "@/data/forms";
-import { Star, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
+import { FileCheck2, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DownloadCard } from "./DownloadCard";
 import { RelatedForms } from "./RelatedForms";
@@ -46,7 +46,7 @@ const slug = (s: string) =>
 const BADGES = [
   { icon: PencilLine, label: "Editable" },
   { icon: Printer, label: "Print & export" },
-  { icon: ScrollText, label: "Professionally drafted" },
+  { icon: ScrollText, label: "Lawyer-style wording" },
 ];
 
 export function ContentPage({ content }: { content: PageContent }) {

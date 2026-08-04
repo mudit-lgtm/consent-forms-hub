@@ -45,11 +45,11 @@ export const content: PageContent = {
   path: "/medical-consent-forms/general-medical-consent-form/",
   crumb: "General medical consent form",
   siloId: "medical",
-  h1: "Patient Consent Form: Template for Routine Examination and Treatment",
-  metaTitle: "Patient Consent Form Template | General Medical Consent",
+  h1: "General Medical Consent Form: Template for Routine Examination and Treatment",
+  metaTitle: "General Medical Consent Form Template | Free Download",
   metaDescription:
-    "Free patient consent form template covering routine examination and treatment, plus guidance on scope, wording, and the medical consent form for minor patients.",
-  primaryKeyword: "patient consent form",
+    "Free general medical consent form template covering routine examination and treatment, plus guidance on scope, wording, and the medical consent form for a minor.",
+  primaryKeyword: "general medical consent form",
   imageAlt: "Patient consent form template showing scope of treatment and signature fields",
   hreflang: true,
   lede: [

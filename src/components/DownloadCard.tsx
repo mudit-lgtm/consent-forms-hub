@@ -41,7 +41,7 @@ export function DownloadCard({ template }: { template: ConsentTemplate }) {
           type="button"
           onClick={() => run("pdf")}
           disabled={busy !== null}
-          className="inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
+          className="inline-flex items-center gap-2 cta rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground disabled:opacity-60"
         >
           {busy === "pdf" ? (
             <Loader2 className="size-4 animate-spin" />

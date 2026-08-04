@@ -74,7 +74,7 @@ export const content: PageContent = {
     {
       h2: "Requesting your own chart versus authorizing a disclosure",
       body: [
-        "A medical records release form is typically used when the patient wants their own copy — to bring to a new doctor, for a personal file, or to review test results. The information flows to the patient, not to a third party.",
+        "A medical records release form or consent to release medical information form is used when the patient wants their own copy to bring to a new doctor, rather than to a third party.",
         "When the goal instead is releasing information to someone else, such as an insurer or attorney, the correct document is usually the broader [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/), which carries the specific core elements the Privacy Rule requires for third-party disclosures.",
         "Many practices use one combined release of information form for both purposes, so read the recipient field carefully before assuming which category your request falls into.",
       ],

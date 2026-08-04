@@ -72,7 +72,7 @@ export const content: PageContent = {
       h2: "What a photo release form actually grants",
       body: [
         "Signing a photo release form does not transfer copyright in the image, which normally stays with the photographer; it grants the organisation permission to use the subject's likeness in agreed ways.",
-        "A well-drafted image consent form separates categories of use, such as website display, printed materials, and paid advertising, so the subject knows exactly where their photo might appear.",
+        "A well-drafted image consent form, also known as a picture consent form or media consent form, separates categories of use so the subject knows exactly where their likeness might appear in print or online.",
         "Vague wording like 'any purpose' is harder to enforce and more likely to be challenged later, so list specific channels rather than relying on a single blanket clause.",
       ],
     },
@@ -95,7 +95,7 @@ export const content: PageContent = {
       body: [
         "A business collecting customer testimonial photos usually wants marketing-focused usage rights and may offer a small incentive or discount in exchange for a signed image consent form.",
         "A school photographing pupils for a website or prospectus instead needs guardian consent, often layered so that internal use, printed materials, and public website photos each require a separate checkbox.",
-        "Clubs and gyms sit somewhere between the two, frequently reusing a photo consent form annually rather than for each individual event.",
+        "Clubs and gyms sit somewhere between the two, frequently reusing a media consent form or general release annually rather than obtaining a fresh signature for every individual event or training session.",
       ],
     },
     {

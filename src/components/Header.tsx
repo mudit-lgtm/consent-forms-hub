@@ -18,9 +18,8 @@ export function Header() {
           <span className="flex size-9 items-center justify-center rounded-lg bg-ink text-ink-foreground">
             <FileText className="size-4" />
           </span>
-          <span className="font-display text-xl leading-none">
-            ConsentForms<span className="text-muted-foreground">.xyz</span>
-          </span>
+          <span className="font-display text-xl leading-none">Consent Forms</span>
+
         </AppLink>
 
         <nav className="hidden items-center gap-0.5 lg:flex">

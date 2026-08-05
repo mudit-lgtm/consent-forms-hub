@@ -6,10 +6,21 @@ import { silos } from "@/data/forms";
 export function Header() {
   const [open, setOpen] = useState(false);
 
+  const shortLabels: Record<string, string> = {
+    "Interview Consent Forms": "Interview",
+    "Medical Consent Forms": "Medical",
+    "Travel & Minor Consent Forms": "Travel",
+    "NHS Consent Forms": "NHS",
+    "Photo & Video Release": "Photo & Video",
+    "Waiver & Release Forms": "Waivers",
+    "HIPAA & Medical Release": "HIPAA",
+  };
+
   const links = [
-    ...silos.map((s) => ({ to: s.pillarPath, label: s.navLabel.replace(/ Consent Forms$/, "") })),
+    ...silos.map((s) => ({ to: s.pillarPath, label: shortLabels[s.navLabel] ?? s.navLabel })),
     { to: "/all-consent-forms/", label: "Browse all" },
   ];
+
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md">

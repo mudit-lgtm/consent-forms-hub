@@ -27,7 +27,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Do I need to create an account to download a template?",
-    a: "No. There is no signup, no email wall and no payment. Every template on ConsentForms.xyz downloads instantly in your browser when you press the button. We do not run a user account system at all.",
+    a: "No. There is no signup, no email wall and no payment. Every template on Consent Forms downloads instantly in your browser when you press the button. We do not run a user account system at all.",
   },
   {
     q: "Can I edit the template after downloading?",
@@ -400,13 +400,13 @@ export default function Home() {
       {/* SEO content */}
       <section className="mx-auto max-w-3xl px-4 pb-20">
         <div className="prose-cf">
-          <h2>Why People Choose ConsentForms.xyz</h2>
+          <h2>Why People Choose Consent Forms</h2>
           <p>
             Finding a usable consent form is unreasonably hard. The good examples are buried inside
             university PDFs, hospital intranets or government guidance documents that were never
             meant to be reused. The convenient ones sit behind a template site that asks for your
             email, then your card details, then locks the editable file behind a subscription you
-            have to remember to cancel. ConsentForms.xyz exists because a piece of paper that says
+            have to remember to cancel. Consent Forms exists because a piece of paper that says
             "I agree, and here is what I am agreeing to" should not cost money.
           </p>
           <p>

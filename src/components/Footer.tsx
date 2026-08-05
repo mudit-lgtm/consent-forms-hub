@@ -12,7 +12,7 @@ export function Footer() {
               <span className="flex size-9 items-center justify-center rounded-lg bg-white/10">
                 <FileText className="size-4" />
               </span>
-              <span className="font-display text-lg leading-none">ConsentForms.xyz</span>
+              <span className="font-display text-lg leading-none">Consent Forms</span>
             </span>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted">
               Free, ready-to-use consent form templates. No signup, no payment, instant PDF and Word
@@ -48,7 +48,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-ink-border pt-6 text-sm text-ink-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {new Date().getFullYear()} ConsentForms.xyz. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Consent Forms. All rights reserved.</p>
           <div className="flex flex-wrap gap-5">
             <AppLink to="/all-consent-forms/" className="hover:text-ink-foreground">
               Browse all

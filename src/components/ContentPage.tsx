@@ -250,6 +250,18 @@ export function ContentPage({ content }: { content: PageContent }) {
           <TableOfContents items={toc} variant="desktop" />
         </div>
       </div>
+
+      {/* ---------- Fill online (full-width band, form left / preview right) ---------- */}
+      {fillable && template && (
+        <div className="border-y border-border bg-surface py-14">
+          <div className="mx-auto max-w-6xl px-4">
+            <div className="rounded-2xl border border-border bg-card p-5 shadow-card sm:p-8">
+              <FillOnline template={template} />
+            </div>
+          </div>
+        </div>
+      )}
+
     </div>
   );
 }

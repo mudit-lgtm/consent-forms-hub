@@ -6,10 +6,21 @@ import { silos } from "@/data/forms";
 export function Header() {
   const [open, setOpen] = useState(false);
 
+  const shortLabels: Record<string, string> = {
+    "Interview Consent Forms": "Interview",
+    "Medical Consent Forms": "Medical",
+    "Travel & Minor Consent Forms": "Travel",
+    "NHS Consent Forms": "NHS",
+    "Photo & Video Release": "Photo & Video",
+    "Waiver & Release Forms": "Waivers",
+    "HIPAA & Medical Release": "HIPAA",
+  };
+
   const links = [
-    ...silos.map((s) => ({ to: s.pillarPath, label: s.navLabel.replace(/ Consent Forms$/, "") })),
+    ...silos.map((s) => ({ to: s.pillarPath, label: shortLabels[s.navLabel] ?? s.navLabel })),
     { to: "/all-consent-forms/", label: "Browse all" },
   ];
+
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md">
@@ -18,9 +29,8 @@ export function Header() {
           <span className="flex size-9 items-center justify-center rounded-lg bg-ink text-ink-foreground">
             <FileText className="size-4" />
           </span>
-          <span className="font-display text-xl leading-none">
-            ConsentForms<span className="text-muted-foreground">.xyz</span>
-          </span>
+          <span className="font-display text-xl leading-none">Consent Forms</span>
+
         </AppLink>
 
         <nav className="hidden items-center gap-0.5 lg:flex">
@@ -28,7 +38,7 @@ export function Header() {
             <AppLink
               key={l.to}
               to={l.to}
-              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+              className="rounded-md px-3 py-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
               activeProps={{
                 className: "rounded-md px-3 py-2 text-sm font-medium text-foreground bg-secondary",
               }}

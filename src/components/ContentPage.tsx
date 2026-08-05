@@ -192,12 +192,17 @@ export function ContentPage({ content }: { content: PageContent }) {
             ))}
           </article>
 
-          {/* ---------- Fill online (replaces the static sample) ---------- */}
+          {/* ---------- Fill online (full-width break-out band) ---------- */}
           {fillable && template && (
-            <div className="rounded-2xl border border-border bg-surface p-4 sm:p-8">
-              <FillOnline template={template} />
+            <div className="relative left-1/2 mt-14 w-screen max-w-[100vw] -translate-x-1/2 border-y border-border bg-surface py-12">
+              <div className="mx-auto max-w-6xl px-4 sm:px-6">
+                <div className="rounded-2xl border border-border bg-card p-4 shadow-card sm:p-8">
+                  <FillOnline template={template} />
+                </div>
+              </div>
             </div>
           )}
+
 
           {/* ---------- Sample document ---------- */}
           {!fillable && template && (

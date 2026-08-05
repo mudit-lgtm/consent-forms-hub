@@ -38,7 +38,7 @@ export function Header() {
             <AppLink
               key={l.to}
               to={l.to}
-              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+              className="rounded-md px-3 py-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
               activeProps={{
                 className: "rounded-md px-3 py-2 text-sm font-medium text-foreground bg-secondary",
               }}

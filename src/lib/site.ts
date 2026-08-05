@@ -1,5 +1,5 @@
 export const SITE_URL = "https://consentforms.xyz";
-export const SITE_NAME = "ConsentForms.xyz";
+export const SITE_NAME = "Consent Forms";
 
 /**
  * Canonical URL for a path. Always absolute, always trailing-slash.

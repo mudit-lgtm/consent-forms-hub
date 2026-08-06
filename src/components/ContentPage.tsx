@@ -12,6 +12,8 @@ import { TrustStrip } from "./TrustStrip";
 import { TableOfContents, type TocItem } from "./TableOfContents";
 import { RichText } from "./RichText";
 import { FillOnline } from "./FillOnline";
+import { FurtherReading } from "./FurtherReading";
+import { SiloIndex } from "./SiloIndex";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];
@@ -51,6 +53,7 @@ const BADGES = [
 
 export function ContentPage({ content }: { content: PageContent }) {
   const template = content.templates?.[0];
+  const isPillar = content.path === siloById[content.siloId].pillarPath;
   // Fill-online is on for every page that ships a template; set
   // `fillOnline: false` on a page to opt out.
   const fillable = Boolean(template && content.fillOnline !== false);
@@ -73,7 +76,8 @@ export function ContentPage({ content }: { content: PageContent }) {
       {/* ---------- Hero ---------- */}
       <div className="relative overflow-hidden bg-hero text-ink-foreground">
         <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
-        <div className="relative mx-auto max-w-6xl px-4 pt-8 pb-14">
+        <div className="pointer-events-none absolute -top-32 -right-24 size-[34rem] rounded-full bg-accent/20 blur-3xl" aria-hidden />
+        <div className="relative mx-auto max-w-7xl px-4 pt-8 pb-14">
           <Breadcrumbs trail={crumbsFor(content)} tone="dark" />
 
           <div className="grid gap-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start">
@@ -136,7 +140,7 @@ export function ContentPage({ content }: { content: PageContent }) {
       <HowItWorks />
 
       {/* ---------- Body + sticky TOC ---------- */}
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-16 lg:grid-cols-[minmax(0,1fr)_18rem]">
+      <div className="mx-auto grid max-w-7xl gap-12 px-4 py-16 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0">
           <TableOfContents items={toc} variant="mobile" />
 
@@ -241,9 +245,11 @@ export function ContentPage({ content }: { content: PageContent }) {
             </section>
           )}
 
-
+          {isPillar && <SiloIndex siloId={content.siloId} />}
+          <FurtherReading siloId={content.siloId} />
           <Disclaimer />
           <RelatedForms path={content.path} siloId={content.siloId} />
+
         </div>
 
         <div className="hidden lg:block">
@@ -254,7 +260,7 @@ export function ContentPage({ content }: { content: PageContent }) {
       {/* ---------- Fill online (full-width band, form left / preview right) ---------- */}
       {fillable && template && (
         <div className="border-y border-border bg-surface py-14">
-          <div className="mx-auto max-w-6xl px-4">
+          <div className="mx-auto max-w-7xl px-4">
             <div className="rounded-2xl border border-border bg-card p-5 shadow-card sm:p-8">
               <FillOnline template={template} />
             </div>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, FileText, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
 import { AppLink } from "./AppLink";
 import { silos } from "@/data/forms";
 
@@ -21,26 +21,29 @@ export function Header() {
     { to: "/all-consent-forms/", label: "Browse all" },
   ];
 
-
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+    <header className="sticky top-0 z-40 border-b border-border bg-background/95 shadow-card backdrop-blur-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
         <AppLink to="/" className="flex shrink-0 items-center gap-2.5">
-          <span className="flex size-9 items-center justify-center rounded-lg bg-ink text-ink-foreground">
-            <FileText className="size-4" />
-          </span>
-          <span className="font-display text-xl leading-none">Consent Forms</span>
-
+          <img
+            src="/logo.png"
+            alt="Consent Forms logo"
+            width={36}
+            height={36}
+            className="size-9 rounded-lg"
+          />
+          <span className="font-display text-xl leading-none font-semibold">Consent Forms</span>
         </AppLink>
 
-        <nav className="hidden items-center gap-0.5 lg:flex">
+        <nav className="hidden items-center gap-1 lg:flex">
           {links.map((l) => (
             <AppLink
               key={l.to}
               to={l.to}
-              className="rounded-md px-3 py-2 text-sm font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+              className="rounded-md px-3 py-2 text-[0.95rem] font-semibold whitespace-nowrap text-foreground transition-colors hover:bg-secondary hover:text-primary"
               activeProps={{
-                className: "rounded-md px-3 py-2 text-sm font-medium text-foreground bg-secondary",
+                className:
+                  "rounded-md px-3 py-2 text-[0.95rem] font-semibold text-primary bg-secondary",
               }}
             >
               {l.label}
@@ -51,7 +54,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <AppLink
             to="/interview-consent-form-template/"
-            className="hidden items-center gap-1.5 rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 sm:inline-flex"
+            className="cta hidden items-center gap-1.5 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-foreground sm:inline-flex"
           >
             Free template <ArrowRight className="size-3.5" />
           </AppLink>
@@ -75,7 +78,7 @@ export function Header() {
               key={l.to}
               to={l.to}
               onClick={() => setOpen(false)}
-              className="block rounded-md px-2 py-2.5 text-sm text-foreground"
+              className="block rounded-md px-2 py-2.5 text-sm font-semibold text-foreground"
             >
               {l.label}
             </AppLink>

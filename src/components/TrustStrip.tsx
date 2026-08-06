@@ -14,7 +14,7 @@ const ITEMS = [
 export function TrustStrip() {
   return (
     <div className="border-b border-border bg-secondary/50">
-      <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-4 px-4 py-5 sm:grid-cols-4">
+      <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-4 px-4 py-5 sm:grid-cols-4">
         {ITEMS.map((i) => (
           <li key={i.label} className="flex items-start gap-2.5">
             <i.icon className="mt-0.5 size-5 shrink-0 text-accent" aria-hidden />

@@ -22,7 +22,7 @@ const STEPS = [
 export function HowItWorks() {
   return (
     <section className="border-y border-border bg-surface">
-      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3">
+      <div className="mx-auto grid max-w-7xl gap-6 px-4 py-8 sm:grid-cols-3">
         {STEPS.map((s, i) => (
           <div key={s.title} className="flex items-start gap-3">
             <span className="relative flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">

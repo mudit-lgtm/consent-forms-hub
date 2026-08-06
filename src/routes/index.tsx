@@ -19,6 +19,7 @@ import { buildHead, type Faq } from "@/lib/seo";
 import { silos, popularForms, allForms } from "@/data/forms";
 import { AppLink } from "@/components/AppLink";
 import { FaqSection } from "@/components/FaqSection";
+import { siloChip } from "@/lib/silo-style";
 
 const faqs: Faq[] = [
   {
@@ -125,7 +126,8 @@ export default function Home() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-hero text-ink-foreground">
         <div className="absolute inset-0 hairline-grid opacity-40" aria-hidden />
-        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-28">
+        <div className="pointer-events-none absolute -top-32 -right-24 size-[34rem] rounded-full bg-accent/20 blur-3xl" aria-hidden />
+        <div className="relative mx-auto max-w-7xl px-4 py-20 sm:py-28">
           <p className="inline-flex items-center gap-2 rounded-full border border-ink-border bg-white/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink-muted uppercase">
             <Sparkles className="size-3.5" /> {allForms.length} templates · {silos.length} categories · PDF &amp; Word
           </p>
@@ -156,7 +158,7 @@ export default function Home() {
 
         {/* Trust strip */}
         <div className="relative border-t border-ink-border bg-black/15">
-          <ul className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-2 px-4 py-4 text-xs font-medium text-ink-muted sm:text-sm">
+          <ul className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-8 gap-y-2 px-4 py-4 text-xs font-medium text-ink-muted sm:text-sm">
             {trustPoints.map((t) => (
               <li key={t} className="flex items-center gap-1.5">
                 <CheckCircle2 className="size-4 shrink-0 text-accent" /> {t}
@@ -167,7 +169,7 @@ export default function Home() {
       </section>
 
       {/* Category grid */}
-      <section className="mx-auto max-w-6xl px-4 py-20">
+      <section className="mx-auto max-w-7xl px-4 py-20">
         <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
           {silos.length} silos
         </p>
@@ -185,8 +187,10 @@ export default function Home() {
                 to={s.pillarPath}
                 className="group relative flex flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card transition-all hover:-translate-y-1 hover:shadow-lift"
               >
-                <span className="flex size-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-                  <Icon className="size-5" />
+                <span
+                  className={`flex size-12 items-center justify-center rounded-xl ${siloChip[s.id]}`}
+                >
+                  <Icon className="size-6" />
                 </span>
                 <span className="mt-5 font-display text-2xl leading-tight">{s.name}</span>
                 <span className="mt-2.5 flex-1 text-sm leading-relaxed text-muted-foreground">
@@ -204,7 +208,7 @@ export default function Home() {
 
       {/* Popular templates */}
       <section className="border-y border-border bg-surface">
-        <div className="mx-auto max-w-6xl px-4 py-20">
+        <div className="mx-auto max-w-7xl px-4 py-20">
           <h2 className="font-display text-4xl">Most downloaded templates</h2>
           <p className="mt-3 text-muted-foreground">
             The consent forms people reach for most, across every category.
@@ -217,8 +221,13 @@ export default function Home() {
                 className="group flex flex-col rounded-2xl border border-border bg-card p-5 transition-all hover:-translate-y-0.5 hover:shadow-lift"
               >
                 <span className="flex items-start gap-3">
-                  <span className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-lg bg-secondary text-secondary-foreground">
-                    <FileText className="size-4" />
+                  <span
+                    className={`mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-lg ${siloChip[f.siloId]}`}
+                  >
+                    {(() => {
+                      const Icon = siloIcons[f.siloId];
+                      return <Icon className="size-4.5" />;
+                    })()}
                   </span>
                   <span>
                     <span className="block text-sm font-semibold">{f.name}</span>
@@ -248,7 +257,7 @@ export default function Home() {
       </section>
 
       {/* Download banner */}
-      <section className="mx-auto max-w-6xl px-4 py-16">
+      <section className="mx-auto max-w-7xl px-4 py-16">
         <div className="flex flex-col gap-6 rounded-3xl bg-primary px-8 py-10 text-primary-foreground shadow-lift sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-display text-3xl leading-tight">
@@ -278,7 +287,7 @@ export default function Home() {
 
       {/* What a consent form must include */}
       <section className="border-y border-border bg-surface">
-        <div className="mx-auto grid max-w-6xl gap-12 px-4 py-20 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 lg:grid-cols-2">
           <div>
             <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
               The basics
@@ -336,7 +345,7 @@ export default function Home() {
       </section>
 
       {/* Three steps */}
-      <section className="mx-auto max-w-6xl px-4 py-20 text-center">
+      <section className="mx-auto max-w-7xl px-4 py-20 text-center">
         <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
           How it works
         </p>
@@ -368,7 +377,7 @@ export default function Home() {
       </section>
 
       {/* Complete library */}
-      <section className="mx-auto max-w-6xl px-4 py-20">
+      <section className="mx-auto max-w-7xl px-4 py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">

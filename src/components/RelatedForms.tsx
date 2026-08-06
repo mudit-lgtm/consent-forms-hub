@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { AppLink } from "./AppLink";
 import { PaperThumb } from "./DocPreview";
 import { relatedFor, siloById, type SiloId } from "@/data/forms";
+import { siloTint } from "@/lib/silo-style";
 
 export function RelatedForms({ path, siloId }: { path: string; siloId: SiloId }) {
   const related = relatedFor(path, siloId).slice(0, 3);
@@ -14,11 +15,11 @@ export function RelatedForms({ path, siloId }: { path: string; siloId: SiloId })
           <AppLink
             key={f.path}
             to={f.path}
-            className="group flex flex-col rounded-xl border border-border bg-card p-4 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lift"
+            className="lift group flex flex-col rounded-xl border border-border bg-card p-4 shadow-card"
           >
-            <PaperThumb label={f.name} />
+            <PaperThumb label={f.name} tint={siloTint[f.siloId]} />
             <span className="mt-4 block text-sm font-semibold">{f.name}</span>
-            <span className="mt-1 block text-xs leading-relaxed text-muted-foreground">
+            <span className="mt-1 block flex-1 text-xs leading-relaxed text-muted-foreground">
               {f.blurb}
             </span>
             <span className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">

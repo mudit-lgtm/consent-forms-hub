@@ -69,23 +69,28 @@ export function DocPreview({
   );
 }
 
-/** Generic paper thumbnail for links where no template blocks are available. */
-export function PaperThumb({ label }: { label: string }) {
+/**
+ * Consistent paper thumbnail used on related/index cards where no template
+ * blocks are available. Fixed 4:3 crop so every card in a grid matches.
+ */
+export function PaperThumb({ label, tint = "bg-primary" }: { label: string; tint?: string }) {
   return (
-    <div
-      aria-hidden
-      className="flex h-32 flex-col gap-1.5 overflow-hidden rounded-md border border-border bg-card px-3 py-3"
-    >
-      <span className="mx-auto block h-1.5 w-2/3 rounded-full bg-primary/70" />
-      <span className="mx-auto mb-1 block h-1 w-1/3 rounded-full bg-border" />
-      {[...Array(7)].map((_, i) => (
-        <span
-          key={i}
-          className="block h-1 rounded-full bg-border"
-          style={{ width: `${[95, 88, 70, 92, 60, 84, 45][i]}%` }}
-        />
-      ))}
+    <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md border border-border bg-card">
+      <div className={`absolute inset-x-0 top-0 h-1.5 ${tint}`} aria-hidden />
+      <div className="flex h-full flex-col gap-[6px] px-4 pt-5 pb-4">
+        <span className="mx-auto block h-2 w-2/3 rounded-full bg-foreground/25" aria-hidden />
+        <span className="mx-auto mb-1.5 block h-1.5 w-1/3 rounded-full bg-border" aria-hidden />
+        {[95, 88, 70, 92, 60, 84, 45].map((w, i) => (
+          <span
+            key={i}
+            aria-hidden
+            className="block h-[5px] rounded-full bg-border"
+            style={{ width: `${w}%` }}
+          />
+        ))}
+      </div>
       <span className="sr-only">{label}</span>
     </div>
   );
 }
+

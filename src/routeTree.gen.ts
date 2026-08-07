@@ -26,6 +26,7 @@ import { Route as InterviewConsentFormRouteImport } from './routes/interview-con
 import { Route as InformedInterviewConsentFormRouteImport } from './routes/informed-interview-consent-form'
 import { Route as HowToWriteAnInterviewConsentFormRouteImport } from './routes/how-to-write-an-interview-consent-form'
 import { Route as FocusGroupInterviewConsentFormRouteImport } from './routes/focus-group-interview-consent-form'
+import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
 import { Route as DissertationInterviewConsentFormRouteImport } from './routes/dissertation-interview-consent-form'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
@@ -169,6 +170,11 @@ const FocusGroupInterviewConsentFormRoute =
     path: '/focus-group-interview-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
+  id: '/editorial-policy',
+  path: '/editorial-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DissertationInterviewConsentFormRoute =
   DissertationInterviewConsentFormRouteImport.update({
     id: '/dissertation-interview-consent-form',
@@ -437,6 +443,7 @@ export interface FileRoutesByFullPath {
   '/all-consent-forms': typeof AllConsentFormsRoute
   '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
   '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
@@ -501,6 +508,7 @@ export interface FileRoutesByTo {
   '/all-consent-forms': typeof AllConsentFormsRoute
   '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
   '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
@@ -566,6 +574,7 @@ export interface FileRoutesById {
   '/all-consent-forms': typeof AllConsentFormsRoute
   '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
+  '/editorial-policy': typeof EditorialPolicyRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
   '/informed-interview-consent-form': typeof InformedInterviewConsentFormRoute
@@ -632,6 +641,7 @@ export interface FileRouteTypes {
     | '/all-consent-forms'
     | '/contact'
     | '/dissertation-interview-consent-form'
+    | '/editorial-policy'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
     | '/informed-interview-consent-form'
@@ -696,6 +706,7 @@ export interface FileRouteTypes {
     | '/all-consent-forms'
     | '/contact'
     | '/dissertation-interview-consent-form'
+    | '/editorial-policy'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
     | '/informed-interview-consent-form'
@@ -760,6 +771,7 @@ export interface FileRouteTypes {
     | '/all-consent-forms'
     | '/contact'
     | '/dissertation-interview-consent-form'
+    | '/editorial-policy'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
     | '/informed-interview-consent-form'
@@ -825,6 +837,7 @@ export interface RootRouteChildren {
   AllConsentFormsRoute: typeof AllConsentFormsRoute
   ContactRoute: typeof ContactRoute
   DissertationInterviewConsentFormRoute: typeof DissertationInterviewConsentFormRoute
+  EditorialPolicyRoute: typeof EditorialPolicyRoute
   FocusGroupInterviewConsentFormRoute: typeof FocusGroupInterviewConsentFormRoute
   HowToWriteAnInterviewConsentFormRoute: typeof HowToWriteAnInterviewConsentFormRoute
   InformedInterviewConsentFormRoute: typeof InformedInterviewConsentFormRoute
@@ -1003,6 +1016,13 @@ declare module '@tanstack/react-router' {
       path: '/focus-group-interview-consent-form'
       fullPath: '/focus-group-interview-consent-form'
       preLoaderRoute: typeof FocusGroupInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/editorial-policy': {
+      id: '/editorial-policy'
+      path: '/editorial-policy'
+      fullPath: '/editorial-policy'
+      preLoaderRoute: typeof EditorialPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/dissertation-interview-consent-form': {
@@ -1329,6 +1349,7 @@ const rootRouteChildren: RootRouteChildren = {
   AllConsentFormsRoute: AllConsentFormsRoute,
   ContactRoute: ContactRoute,
   DissertationInterviewConsentFormRoute: DissertationInterviewConsentFormRoute,
+  EditorialPolicyRoute: EditorialPolicyRoute,
   FocusGroupInterviewConsentFormRoute: FocusGroupInterviewConsentFormRoute,
   HowToWriteAnInterviewConsentFormRoute: HowToWriteAnInterviewConsentFormRoute,
   InformedInterviewConsentFormRoute: InformedInterviewConsentFormRoute,

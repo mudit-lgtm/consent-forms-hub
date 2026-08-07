@@ -27,6 +27,7 @@ import { Route as InformedInterviewConsentFormRouteImport } from './routes/infor
 import { Route as HowToWriteAnInterviewConsentFormRouteImport } from './routes/how-to-write-an-interview-consent-form'
 import { Route as FocusGroupInterviewConsentFormRouteImport } from './routes/focus-group-interview-consent-form'
 import { Route as DissertationInterviewConsentFormRouteImport } from './routes/dissertation-interview-consent-form'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
 import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
@@ -174,6 +175,11 @@ const DissertationInterviewConsentFormRoute =
     path: '/dissertation-interview-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
   id: '/all-consent-forms',
   path: '/all-consent-forms',
@@ -429,6 +435,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
@@ -492,6 +499,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
@@ -556,6 +564,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
   '/all-consent-forms': typeof AllConsentFormsRoute
+  '/contact': typeof ContactRoute
   '/dissertation-interview-consent-form': typeof DissertationInterviewConsentFormRoute
   '/focus-group-interview-consent-form': typeof FocusGroupInterviewConsentFormRoute
   '/how-to-write-an-interview-consent-form': typeof HowToWriteAnInterviewConsentFormRoute
@@ -621,6 +630,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/contact'
     | '/dissertation-interview-consent-form'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
@@ -684,6 +694,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/contact'
     | '/dissertation-interview-consent-form'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
@@ -747,6 +758,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about-us'
     | '/all-consent-forms'
+    | '/contact'
     | '/dissertation-interview-consent-form'
     | '/focus-group-interview-consent-form'
     | '/how-to-write-an-interview-consent-form'
@@ -811,6 +823,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
   AllConsentFormsRoute: typeof AllConsentFormsRoute
+  ContactRoute: typeof ContactRoute
   DissertationInterviewConsentFormRoute: typeof DissertationInterviewConsentFormRoute
   FocusGroupInterviewConsentFormRoute: typeof FocusGroupInterviewConsentFormRoute
   HowToWriteAnInterviewConsentFormRoute: typeof HowToWriteAnInterviewConsentFormRoute
@@ -997,6 +1010,13 @@ declare module '@tanstack/react-router' {
       path: '/dissertation-interview-consent-form'
       fullPath: '/dissertation-interview-consent-form'
       preLoaderRoute: typeof DissertationInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/all-consent-forms': {
@@ -1307,6 +1327,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
   AllConsentFormsRoute: AllConsentFormsRoute,
+  ContactRoute: ContactRoute,
   DissertationInterviewConsentFormRoute: DissertationInterviewConsentFormRoute,
   FocusGroupInterviewConsentFormRoute: FocusGroupInterviewConsentFormRoute,
   HowToWriteAnInterviewConsentFormRoute: HowToWriteAnInterviewConsentFormRoute,

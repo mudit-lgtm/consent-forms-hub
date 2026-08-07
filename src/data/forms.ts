@@ -78,8 +78,6 @@ export const silos: Silo[] = [
         "Structured to match typical Institutional Review Board requirements.",
       ),
       f(
-
-      f(
         "interview",
         "/focus-group-interview-consent-form/",
         "Focus Group Consent Form",
@@ -99,33 +97,15 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/interview-consent-form-template/",
-        "Participant Interview Consent Form",
-        "Participant-facing wording in plain, non-academic English.",
-      ),
-      f(
-        "interview",
         "/journalism-interview-consent-form/",
         "Journalism Interview Consent Form",
-        "On-the-record status, attribution and the right to quote.",
+        "On-the-record status, attribution and the right to quote — including broadcast and media interviews.",
       ),
       f(
         "interview",
         "/podcast-interview-consent-form/",
         "Podcast Interview Consent Form",
         "Audio publishing, distribution platforms and episode release rights.",
-      ),
-      f(
-        "interview",
-        "/journalism-interview-consent-form/",
-        "Media Interview Consent Form",
-        "Broadcast, TV and news usage rights, including likeness in footage.",
-      ),
-      f(
-        "interview",
-        "/recording-interview-consent-form/",
-        "Online Interview Consent Form",
-        "Remote interviews on Zoom or Teams, data transmission and screen recording.",
       ),
       f(
         "interview",
@@ -137,7 +117,7 @@ export const silos: Silo[] = [
         "interview",
         "/recording-interview-consent-form/",
         "Recording Consent Form",
-        "The act of recording itself: capture, storage and deletion policy.",
+        "The act of recording itself — including remote Zoom and Teams calls: capture, storage and deletion.",
       ),
       f(
         "interview",
@@ -145,12 +125,7 @@ export const silos: Silo[] = [
         "UX Research Interview Consent Form",
         "Product research sessions, screen plus voice capture and anonymised reporting.",
       ),
-      f(
-        "interview",
-        "/interview-consent-form-template/",
-        "Simple Interview Consent Form",
-        "A one-page form when you need consent fast and without jargon.",
-      ),
+
     ],
     guides: [
       g(

@@ -78,11 +78,7 @@ export const silos: Silo[] = [
         "Structured to match typical Institutional Review Board requirements.",
       ),
       f(
-        "interview",
-        "/interview-consent-form-for-research/",
-        "Qualitative Interview Consent Form",
-        "For semi-structured and in-depth qualitative interviews.",
-      ),
+
       f(
         "interview",
         "/focus-group-interview-consent-form/",

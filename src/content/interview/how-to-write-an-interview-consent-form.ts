@@ -22,7 +22,7 @@ export const content: PageContent = {
       h2: "How to write an interview consent form: start with the identification block",
       body: [
         "Every form opens with who is asking and how to reach them. This is not filler. It is what lets a participant check your credentials or raise a concern later. This is a core part of an [interview consent form](/interview-consent-form/).",
-        "Clearly stating your affiliation and contact information builds trust. It ensures that the [participant interview consent form](/participant-interview-consent-form/) feels professional and accountable from the very first line.",
+        "Clearly stating your affiliation and contact information builds trust. It ensures that the [participant interview consent form](/interview-consent-form-template/) feels professional and accountable from the very first line.",
       ],
       subs: [
         {
@@ -98,7 +98,7 @@ export const content: PageContent = {
       h2: "Explain storage and access honestly",
       body: [
         "Write down where the recording will be kept and who can open it. If you do not yet know these details precisely, decide before you send the form. Participants have a right to know how their data is secured.",
-        "Whether you are using a [qualitative interview consent form](/qualitative-interview-consent-form/) or a simpler version, data safety is paramount. Specify the retention period and the destruction method to be used.",
+        "Whether you are using a [qualitative interview consent form](/interview-consent-form-for-research/) or a simpler version, data safety is paramount. Specify the retention period and the destruction method to be used.",
       ],
       subs: [
         {

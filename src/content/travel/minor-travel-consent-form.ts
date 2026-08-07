@@ -146,7 +146,7 @@ export const content: PageContent = {
       body: [
         "A child travelling with a relative or family friend sits at the higher end of border scrutiny, since neither parent is present to be asked if anything seems amiss. Both parents or all legal guardians should sign this version.",
         "Consent from only one parent may not be considered sufficient when neither is present. This [child travel consent form](/travel-consent-forms/child-travel-consent-form/) variant needs more practical detail, including accommodation addresses and explicit authorisation for emergency medical decisions.",
-        "Trip leaders also need clear instructions, similar to how researchers handle [participant interview consent](/participant-interview-consent-form/) for minors. Airlines running unaccompanied minor programmes have their own separate paperwork and fee structures.",
+        "Trip leaders also need clear instructions, similar to how researchers handle [participant interview consent](/interview-consent-form-template/) for minors. Airlines running unaccompanied minor programmes have their own separate paperwork and fee structures.",
       ],
     },
     {

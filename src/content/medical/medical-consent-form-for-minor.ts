@@ -90,7 +90,7 @@ export const content: PageContent = {
         "The form should name the delegated caregiver specifically, state the exact dates the authorization applies to, and confirm what type of treatment the caregiver can consent to on the parent's behalf.",
       ],
       after: [
-        "This is closely related to a [child travel consent form](/simple-interview-consent-form/) used for travel, but the medical version focuses on treatment authority rather than travel permission.",
+        "This is closely related to a [child travel consent form](/interview-consent-form-template/) used for travel, but the medical version focuses on treatment authority rather than travel permission.",
       ],
     },
     {

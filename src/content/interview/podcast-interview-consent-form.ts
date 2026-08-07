@@ -74,7 +74,7 @@ export const content: PageContent = {
       h2: "Distribution across Spotify, Apple Podcasts and RSS",
       body: [
         "Once an episode is published to a show\'s RSS feed, it is automatically pulled into every platform that subscribes to that feed. This includes Spotify, Apple Podcasts, and dozens of smaller aggregators.",
-        "A guest signing a [media interview consent form](/media-interview-consent-form/) should understand that consenting to publication means consenting to this wide distribution. It is not just appearing on a single website.",
+        "A guest signing a [media interview consent form](/journalism-interview-consent-form/) should understand that consenting to publication means consenting to this wide distribution. It is not just appearing on a single website.",
       ],
     },
     {

@@ -75,7 +75,7 @@ export const content: PageContent = {
       body: [
         "Every defensible [interview consent form](/interview-consent-form/) contains the same handful of elements. You must define who is asking and what recording will happen. You also need to explain what happens to the material and how someone withdraws.",
         "Writing that from scratch each time invites you to forget one of them. Usually, this is the withdrawal deadline or the storage period. Using a template ensures all elements are present and grouped under clear headings.",
-        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing, and it works just as well as a starting point for a general [research consent form](/interview-consent-form-for-research/) or a [participant consent form](/participant-interview-consent-form/).",
+        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing, and it works just as well as a starting point for a general [research consent form](/interview-consent-form-for-research/) or a [participant consent form](/interview-consent-form-template/).",
       ],
     },
     {
@@ -92,7 +92,7 @@ export const content: PageContent = {
       h2: "What you can safely delete",
       body: [
         "Most interviews do not need every clause in the master template. Deleting rows that do not apply makes the form shorter. It also removes any ambiguity about permissions you never intended to ask for.",
-        "If you find this template too long, you might prefer a [simple interview consent form](/simple-interview-consent-form/) for low-risk projects, or the shorter [interviewee consent form](/participant-interview-consent-form/) wording. Trimming the master is usually the safest approach for most users.",
+        "If you find this template too long, you might prefer a [simple interview consent form](/interview-consent-form-template/) for low-risk projects, or the shorter [interviewee consent form](/interview-consent-form-template/) wording. Trimming the master is usually the safest approach for most users.",
       ],
       list: [
         "Video recording permission, if you are only ever recording audio",

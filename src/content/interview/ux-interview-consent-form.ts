@@ -70,7 +70,7 @@ export const content: PageContent = {
     {
       h2: "Think-aloud commentary is recorded speech",
       body: [
-        "The think-aloud method asks participants to narrate their thoughts. It can feel informal, but it is recorded and analysed. Explain this plainly to every [participant interview consent form](/participant-interview-consent-form/) signer.",
+        "The think-aloud method asks participants to narrate their thoughts. It can feel informal, but it is recorded and analysed. Explain this plainly to every [participant interview consent form](/interview-consent-form-template/) signer.",
         "Running commentary, including frustrated asides, will be part of the research record. These may be quoted even if they don\'t feel like considered statements.",
       ],
     },
@@ -84,7 +84,7 @@ export const content: PageContent = {
     {
       h2: "Observers and note-takers watching live",
       body: [
-        "Managers, designers, or engineers often observe sessions live. This can happen through a shared video link or from another room during an [online interview consent form](/online-interview-consent-form/) session.",
+        "Managers, designers, or engineers often observe sessions live. This can happen through a shared video link or from another room during an [online interview consent form](/recording-interview-consent-form/) session.",
         "Participants are entitled to know that others are watching. You should state roughly who those people are and what their roles are in the project.",
       ],
       list: [

@@ -61,7 +61,7 @@ export const content: PageContent = {
       h2: "Why a short informed consent form example is usually enough here",
       body: [
         "A funded academic study needs data controllers and ethics committee references. A school or undergraduate assignment does not. The risk profile and audience are different.",
-        "Using a heavyweight form for a classroom project confuses everyone. A [simple interview consent form](/simple-interview-consent-form/) that covers the essentials — purpose, recording, and supervision — works much better for students.",
+        "Using a heavyweight form for a classroom project confuses everyone. A [simple interview consent form](/interview-consent-form-template/) that covers the essentials — purpose, recording, and supervision — works much better for students.",
         "This approach ensures that an [informed consent form](/informed-interview-consent-form/) is obtained without overwhelming the participant with technical jargon that they don\'t need to know, unlike a full [research consent form](/interview-consent-form-for-research/).",
       ],
     },

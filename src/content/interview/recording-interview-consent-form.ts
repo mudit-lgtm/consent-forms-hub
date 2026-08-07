@@ -59,14 +59,14 @@ export const content: PageContent = {
       h2: "A recording consent form for interviews starts with a separate decision to capture",
       body: [
         "Someone can agree to talk to you and still decline to be recorded. Treat \'will you speak with me\' and \'may I record this\' as two different questions asked in order.",
-        "If the answer to the second is no, you can still take handwritten notes. However, you should confirm that is acceptable. This is a [simple interview consent form](/simple-interview-consent-form/) approach that works for low-risk chats.",
+        "If the answer to the second is no, you can still take handwritten notes. However, you should confirm that is acceptable. This is a [simple interview consent form](/interview-consent-form-template/) approach that works for low-risk chats.",
         "Record the format separately: audio only, video only, or both. A participant who is comfortable with their voice may not want their face on file. See our [video interview consent form](/video-interview-consent-form/) for visual-specific details.",
       ],
     },
     {
       h2: "One-party and two-party consent",
       body: [
-        "In some places, one person can lawfully record without telling others. In other jurisdictions, every party must agree. Rules vary by location and whether the call is in-person or a [online interview consent form](/online-interview-consent-form/) situation.",
+        "In some places, one person can lawfully record without telling others. In other jurisdictions, every party must agree. Rules vary by location and whether the call is in-person or a [online interview consent form](/recording-interview-consent-form/) situation.",
         "Whatever the legal minimum is, asking for recorded consent is the safer practice. It produces evidence you will want later if anyone asks whether they agreed to the session.",
       ],
     },

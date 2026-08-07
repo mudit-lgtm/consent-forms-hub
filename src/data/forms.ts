@@ -79,7 +79,7 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/qualitative-interview-consent-form/",
+        "/interview-consent-form-for-research/",
         "Qualitative Interview Consent Form",
         "For semi-structured and in-depth qualitative interviews.",
       ),
@@ -103,7 +103,7 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/participant-interview-consent-form/",
+        "/interview-consent-form-template/",
         "Participant Interview Consent Form",
         "Participant-facing wording in plain, non-academic English.",
       ),
@@ -121,13 +121,13 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/media-interview-consent-form/",
+        "/journalism-interview-consent-form/",
         "Media Interview Consent Form",
         "Broadcast, TV and news usage rights, including likeness in footage.",
       ),
       f(
         "interview",
-        "/online-interview-consent-form/",
+        "/recording-interview-consent-form/",
         "Online Interview Consent Form",
         "Remote interviews on Zoom or Teams, data transmission and screen recording.",
       ),
@@ -151,7 +151,7 @@ export const silos: Silo[] = [
       ),
       f(
         "interview",
-        "/simple-interview-consent-form/",
+        "/interview-consent-form-template/",
         "Simple Interview Consent Form",
         "A one-page form when you need consent fast and without jargon.",
       ),

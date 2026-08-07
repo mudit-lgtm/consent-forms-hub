@@ -108,6 +108,7 @@ export function ContentPage({ content }: { content: PageContent }) {
                 </a>
               )}
 
+              <Byline siloId={content.siloId} tone="dark" />
             </div>
 
             {template && (
@@ -121,16 +122,9 @@ export function ContentPage({ content }: { content: PageContent }) {
                     <DocPreview template={template} variant="thumb" />
                   </div>
                 </div>
-                <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-ink-muted">
-                  {BADGES.map((b) => (
-                    <li key={b.label} className="flex items-center gap-1.5">
-                      <b.icon className="size-3.5" />
-                      {b.label}
-                    </li>
-                  ))}
-                </ul>
               </div>
             )}
+
           </div>
         </div>
       </div>

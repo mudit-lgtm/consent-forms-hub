@@ -100,8 +100,10 @@ function mergedRedirect(request: Request): Response | undefined {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
-      const redirect = trailingSlashRedirect(request);
+      const redirect =
+        hostRedirect(request) ?? mergedRedirect(request) ?? trailingSlashRedirect(request);
       if (redirect) return redirect;
+
 
       const handler = await getServerEntry();
 

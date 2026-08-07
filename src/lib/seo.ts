@@ -1,4 +1,5 @@
 import { SITE_NAME, canonical } from "./site";
+import { AUTHOR, LAST_UPDATED_ISO } from "./author";
 
 export interface Faq {
   q: string;
@@ -14,6 +15,8 @@ interface HeadOptions {
   type?: "website" | "article";
   /** Emit en-us/en-gb/en-ca/en-au hreflang alternates + x-default. */
   hreflang?: boolean;
+  /** Emit HowTo JSON-LD for the three-step "create your form" block. */
+  howTo?: boolean;
 }
 
 /** Tier-1 English markets this site targets. */
@@ -31,6 +34,7 @@ export function buildHead({
   breadcrumbs,
   type = "website",
   hreflang = false,
+  howTo = false,
 }: HeadOptions) {
   const url = canonical(path);
 
@@ -44,6 +48,15 @@ export function buildHead({
       name: title,
       description,
       url,
+      dateModified: LAST_UPDATED_ISO,
+      author: {
+        "@type": "Person",
+        name: AUTHOR.name,
+        jobTitle: AUTHOR.role,
+        url: canonical("/about-us/"),
+        sameAs: [AUTHOR.linkedin],
+      },
+      publisher: { "@id": `${canonical("/")}#organization` },
       isPartOf: {
         "@type": "WebSite",
         "@id": `${canonical("/")}#website`,
@@ -64,6 +77,36 @@ export function buildHead({
         name: b.name,
         item: canonical(b.path),
       })),
+    });
+  }
+
+  if (howTo) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "@id": `${url}#howto`,
+      name: "Create your consent form in three steps",
+      totalTime: "PT5M",
+      step: [
+        {
+          "@type": "HowToStep",
+          position: 1,
+          name: "Review the guidance",
+          text: "Read what this consent form must cover before you fill it in.",
+        },
+        {
+          "@type": "HowToStep",
+          position: 2,
+          name: "Preview the template",
+          text: "See every field, checkbox and signature block laid out in full.",
+        },
+        {
+          "@type": "HowToStep",
+          position: 3,
+          name: "Download or print",
+          text: "Take it as a PDF or an editable Word file — free, no signup.",
+        },
+      ],
     });
   }
 
@@ -98,6 +141,9 @@ export function buildHead({
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
+      { name: "author", content: AUTHOR.name },
+      { property: "article:published_time", content: LAST_UPDATED_ISO },
+      { property: "article:modified_time", content: LAST_UPDATED_ISO },
     ],
     links: [
       { rel: "canonical", href: url },

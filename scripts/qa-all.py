@@ -12,7 +12,7 @@ LOCALES = ["en-us", "en-gb", "en-ca", "en-au", "en-nz", "x-default"]
 BANNED = ["amosup", "aadhaar", "nsfas", "sassa", "hdfc", "gpsc", "kseb", "apaar",
           "laxmi bhandar", "ojas", "ircc", "rupee", "\u20b9", "lakh", "crore"]
 # Hub / informational routes with no single document -> fill-online exempt.
-EXEMPT = {"/", "/about-us/", "/all-consent-forms/", "/privacy-policy/",
+EXEMPT = {"/", "/about-us/", "/all-consent-forms/", "/privacy-policy/", "/contact/", "/editorial-policy/", "/terms-of-use/",
           "/hipaa-consent-forms/", "/photo-release-forms/",
           "/travel-consent-forms/", "/waiver-forms/"}
 

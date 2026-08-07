@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as WhatIsAnInterviewConsentFormRouteImport } from './routes/what-is-an-interview-consent-form'
 import { Route as VideoInterviewConsentFormRouteImport } from './routes/video-interview-consent-form'
 import { Route as UxInterviewConsentFormRouteImport } from './routes/ux-interview-consent-form'
+import { Route as TermsOfUseRouteImport } from './routes/terms-of-use'
 import { Route as StudentInterviewConsentFormRouteImport } from './routes/student-interview-consent-form'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as RecordingInterviewConsentFormRouteImport } from './routes/recording-interview-consent-form'
@@ -88,6 +89,11 @@ const VideoInterviewConsentFormRoute =
 const UxInterviewConsentFormRoute = UxInterviewConsentFormRouteImport.update({
   id: '/ux-interview-consent-form',
   path: '/ux-interview-consent-form',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsOfUseRoute = TermsOfUseRouteImport.update({
+  id: '/terms-of-use',
+  path: '/terms-of-use',
   getParentRoute: () => rootRouteImport,
 } as any)
 const StudentInterviewConsentFormRoute =
@@ -458,6 +464,7 @@ export interface FileRoutesByFullPath {
   '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/terms-of-use': typeof TermsOfUseRoute
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
@@ -523,6 +530,7 @@ export interface FileRoutesByTo {
   '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/terms-of-use': typeof TermsOfUseRoute
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
@@ -589,6 +597,7 @@ export interface FileRoutesById {
   '/recording-interview-consent-form': typeof RecordingInterviewConsentFormRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/student-interview-consent-form': typeof StudentInterviewConsentFormRoute
+  '/terms-of-use': typeof TermsOfUseRoute
   '/ux-interview-consent-form': typeof UxInterviewConsentFormRoute
   '/video-interview-consent-form': typeof VideoInterviewConsentFormRoute
   '/what-is-an-interview-consent-form': typeof WhatIsAnInterviewConsentFormRoute
@@ -656,6 +665,7 @@ export interface FileRouteTypes {
     | '/recording-interview-consent-form'
     | '/sitemap.xml'
     | '/student-interview-consent-form'
+    | '/terms-of-use'
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
@@ -721,6 +731,7 @@ export interface FileRouteTypes {
     | '/recording-interview-consent-form'
     | '/sitemap.xml'
     | '/student-interview-consent-form'
+    | '/terms-of-use'
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
@@ -786,6 +797,7 @@ export interface FileRouteTypes {
     | '/recording-interview-consent-form'
     | '/sitemap.xml'
     | '/student-interview-consent-form'
+    | '/terms-of-use'
     | '/ux-interview-consent-form'
     | '/video-interview-consent-form'
     | '/what-is-an-interview-consent-form'
@@ -852,6 +864,7 @@ export interface RootRouteChildren {
   RecordingInterviewConsentFormRoute: typeof RecordingInterviewConsentFormRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   StudentInterviewConsentFormRoute: typeof StudentInterviewConsentFormRoute
+  TermsOfUseRoute: typeof TermsOfUseRoute
   UxInterviewConsentFormRoute: typeof UxInterviewConsentFormRoute
   VideoInterviewConsentFormRoute: typeof VideoInterviewConsentFormRoute
   WhatIsAnInterviewConsentFormRoute: typeof WhatIsAnInterviewConsentFormRoute
@@ -918,6 +931,13 @@ declare module '@tanstack/react-router' {
       path: '/ux-interview-consent-form'
       fullPath: '/ux-interview-consent-form'
       preLoaderRoute: typeof UxInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-of-use': {
+      id: '/terms-of-use'
+      path: '/terms-of-use'
+      fullPath: '/terms-of-use'
+      preLoaderRoute: typeof TermsOfUseRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/student-interview-consent-form': {
@@ -1364,6 +1384,7 @@ const rootRouteChildren: RootRouteChildren = {
   RecordingInterviewConsentFormRoute: RecordingInterviewConsentFormRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   StudentInterviewConsentFormRoute: StudentInterviewConsentFormRoute,
+  TermsOfUseRoute: TermsOfUseRoute,
   UxInterviewConsentFormRoute: UxInterviewConsentFormRoute,
   VideoInterviewConsentFormRoute: VideoInterviewConsentFormRoute,
   WhatIsAnInterviewConsentFormRoute: WhatIsAnInterviewConsentFormRoute,

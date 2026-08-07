@@ -1,16 +1,27 @@
 import { ArrowRight } from "lucide-react";
 import { AppLink } from "./AppLink";
 import { silos } from "@/data/forms";
+import { AUTHOR } from "@/lib/author";
 
-/** Every silo column shows the same number of links so the grid stays even. */
-const PER_COLUMN = 6;
+const LEGAL = [
+  { path: "/about-us/", label: "About us" },
+  { path: "/editorial-policy/", label: "Editorial policy" },
+  { path: "/contact/", label: "Contact" },
+  { path: "/terms-of-use/", label: "Terms of use" },
+  { path: "/privacy-policy/", label: "Privacy policy" },
+];
 
+/**
+ * Deliberately condensed: one link per category plus a browse-all link. The
+ * per-category template lists live on each category hub, not in a sitewide
+ * mega-footer repeated on every page.
+ */
 export function Footer() {
   return (
     <footer className="mt-24 bg-ink text-ink-foreground">
-      <div className="mx-auto max-w-7xl px-4 py-16">
-        <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-8">
-          <div className="sm:col-span-2 xl:col-span-1">
+      <div className="mx-auto max-w-7xl px-4 py-14">
+        <div className="grid gap-x-10 gap-y-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,2fr)]">
+          <div>
             <span className="flex items-center gap-2.5">
               <img
                 src="/logo.png"
@@ -22,67 +33,70 @@ export function Footer() {
               />
               <span className="font-display text-lg leading-none">Consent Forms</span>
             </span>
-            <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
               Free, ready-to-use consent form templates. No signup, no payment, instant PDF and Word
               download.
+            </p>
+            <p className="mt-3 text-sm text-ink-muted">
+              Published by{" "}
+              <a
+                href={AUTHOR.linkedin}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="text-ink-foreground underline underline-offset-2"
+              >
+                {AUTHOR.name}
+              </a>{" "}
+              · <a href={`mailto:${AUTHOR.email}`} className="hover:text-ink-foreground">{AUTHOR.email}</a>
             </p>
             <AppLink
               to="/all-consent-forms/"
               className="cta mt-5 inline-flex items-center gap-1.5 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-accent-foreground"
             >
-              Browse all forms <ArrowRight className="size-3.5" />
+              Browse all templates <ArrowRight className="size-3.5" />
             </AppLink>
           </div>
 
-          {silos.map((s) => {
-            const items = [...s.forms, ...s.guides].slice(0, PER_COLUMN);
-            return (
-              <div key={s.id} className="min-w-0">
-                <p className="text-xs font-semibold tracking-[0.14em] uppercase">{s.navLabel}</p>
-                <ul className="mt-4 space-y-2.5">
-                  {items.map((f) => (
-                    <li key={f.path}>
-                      <AppLink
-                        to={f.path}
-                        className="text-sm leading-snug text-ink-muted transition-colors hover:text-ink-foreground"
-                      >
-                        {f.name}
-                      </AppLink>
-                    </li>
-                  ))}
-                  <li>
+          <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
+            <div>
+              <p className="text-xs font-semibold tracking-[0.14em] uppercase">Categories</p>
+              <ul className="mt-4 space-y-2.5">
+                {silos.map((s) => (
+                  <li key={s.id}>
                     <AppLink
                       to={s.pillarPath}
-                      className="text-sm font-semibold text-ink-foreground hover:underline"
+                      className="text-sm text-ink-muted transition-colors hover:text-ink-foreground"
                     >
-                      All {s.navLabel.toLowerCase()}
+                      {s.navLabel}
                     </AppLink>
                   </li>
-                </ul>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className="mt-14 flex flex-col gap-3 border-t border-ink-border pt-6 text-sm text-ink-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {new Date().getFullYear()} Consent Forms. All rights reserved.</p>
-          <div className="flex flex-wrap gap-5">
-            <AppLink to="/all-consent-forms/" className="hover:text-ink-foreground">
-              Browse all
-            </AppLink>
-            <AppLink to="/about-us/" className="hover:text-ink-foreground">
-              About us
-            </AppLink>
-            <AppLink to="/privacy-policy/" className="hover:text-ink-foreground">
-              Privacy policy
-            </AppLink>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className="text-xs font-semibold tracking-[0.14em] uppercase">Site</p>
+              <ul className="mt-4 space-y-2.5">
+                {LEGAL.map((l) => (
+                  <li key={l.path}>
+                    <AppLink
+                      to={l.path}
+                      className="text-sm text-ink-muted transition-colors hover:text-ink-foreground"
+                    >
+                      {l.label}
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
 
-        <p className="mt-6 text-xs leading-relaxed text-ink-muted/80">
-          This document is a general template and does not constitute legal or medical advice.
-          Consult a qualified professional for advice specific to your situation and jurisdiction.
-        </p>
+        <div className="mt-12 flex flex-col gap-3 border-t border-ink-border pt-6 text-sm text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>&copy; {new Date().getFullYear()} Consent Forms. All rights reserved.</p>
+          <p className="text-xs">
+            Independently researched · not legal or medical advice
+          </p>
+        </div>
       </div>
     </footer>
   );

@@ -85,13 +85,13 @@ export const content: PageContent = {
       h2: "Data retention after the student graduates",
       body: [
         "A student\'s access to university systems typically ends when they graduate. However, the data they collected does not simply disappear. It is usually retained by the university under its normal research data policy, sometimes for several years.",
-        "A [participant interview consent form](/participant-interview-consent-form/) should make this clear. Participants should know that the person they spoke to may no longer be the person responsible for their data, and who the university\'s continuing point of contact will be.",
+        "A [participant interview consent form](/interview-consent-form-template/) should make this clear. Participants should know that the person they spoke to may no longer be the person responsible for their data, and who the university\'s continuing point of contact will be.",
       ],
     },
     {
       h2: "Discussion at the viva",
       body: [
-        "For PhD research specifically, findings may be discussed at the viva voce examination. This includes anonymised material drawn from [qualitative interview consent form](/qualitative-interview-consent-form/) sessions. The examination is conducted in front of internal and external examiners.",
+        "For PhD research specifically, findings may be discussed at the viva voce examination. This includes anonymised material drawn from [qualitative interview consent form](/interview-consent-form-for-research/) sessions. The examination is conducted in front of internal and external examiners.",
         "This is a limited, professional audience rather than public disclosure. However, it is still a use of the participant\'s material that is worth naming explicitly. It ensures the participant is fully aware of how their contributions will be evaluated.",
       ],
     },

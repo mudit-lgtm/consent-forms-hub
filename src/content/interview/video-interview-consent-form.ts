@@ -76,7 +76,7 @@ export const content: PageContent = {
       h2: "Blurring and anonymised appearance",
       body: [
         "Some interviewees want to contribute but not be identifiable. Blurring the face or using silhouette are standard techniques. These must be applied consistently.",
-        "State on the form if blurring is a firm requirement. It should be treated as non-negotiable by the editor. This is common in sensitive [media interview consent form](/media-interview-consent-form/) situations.",
+        "State on the form if blurring is a firm requirement. It should be treated as non-negotiable by the editor. This is common in sensitive [media interview consent form](/journalism-interview-consent-form/) situations.",
       ],
     },
     {

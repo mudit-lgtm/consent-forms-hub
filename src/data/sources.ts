@@ -38,7 +38,7 @@ export const sourcesBySilo: Record<SiloId, Source[]> = {
   travel: [
     {
       label: "U.S. Customs and Border Protection — travelling with children",
-      href: "https://www.cbp.gov/travel/international-visitors/know-before-you-go",
+      href: "https://www.cbp.gov/travel/us-citizens/know-before-you-go",
       note: "What US border officers expect when a child travels without both parents.",
     },
     {

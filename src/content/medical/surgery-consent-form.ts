@@ -82,7 +82,7 @@ export const content: PageContent = {
         "Confirmation on the day — a safety check that the patient still wishes to proceed and the site is correct",
       ],
       after: [
-        "If time has passed, the discussion should be repeated as fresh consent rather than a formality, similar to how [qualitative interview consent](/qualitative-interview-consent-form/) is re-confirmed when participants may change their minds over a long study.",
+        "If time has passed, the discussion should be repeated as fresh consent rather than a formality, similar to how [qualitative interview consent](/interview-consent-form-for-research/) is re-confirmed when participants may change their minds over a long study.",
       ],
     },
     {

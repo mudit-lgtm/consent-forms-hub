@@ -1,7 +1,7 @@
 import type { PageContent } from "@/lib/page-content";
 import { buildHead } from "@/lib/seo";
 import { siloById } from "@/data/forms";
-import { FileCheck2, Users, PencilLine, Printer, ScrollText, Info } from "lucide-react";
+import { FileCheck2, Users, Info } from "lucide-react";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DownloadCard } from "./DownloadCard";
 import { RelatedForms } from "./RelatedForms";
@@ -14,6 +14,7 @@ import { RichText } from "./RichText";
 import { FillOnline } from "./FillOnline";
 import { FurtherReading } from "./FurtherReading";
 import { SiloIndex } from "./SiloIndex";
+import { Byline } from "./Byline";
 
 export function crumbsFor(content: PageContent) {
   const silo = siloById[content.siloId];
@@ -35,6 +36,7 @@ export function headFor(content: PageContent) {
     breadcrumbs: crumbsFor(content),
     type: "article",
     hreflang: content.hreflang,
+    howTo: content.path === siloById[content.siloId].pillarPath,
   });
 }
 
@@ -44,12 +46,6 @@ const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "")
     .slice(0, 60);
-
-const BADGES = [
-  { icon: PencilLine, label: "Editable" },
-  { icon: Printer, label: "Print & export" },
-  { icon: ScrollText, label: "Lawyer-style wording" },
-];
 
 export function ContentPage({ content }: { content: PageContent }) {
   const template = content.templates?.[0];
@@ -108,6 +104,7 @@ export function ContentPage({ content }: { content: PageContent }) {
                 </a>
               )}
 
+              <Byline siloId={content.siloId} tone="dark" />
             </div>
 
             {template && (
@@ -121,16 +118,9 @@ export function ContentPage({ content }: { content: PageContent }) {
                     <DocPreview template={template} variant="thumb" />
                   </div>
                 </div>
-                <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-ink-muted">
-                  {BADGES.map((b) => (
-                    <li key={b.label} className="flex items-center gap-1.5">
-                      <b.icon className="size-3.5" />
-                      {b.label}
-                    </li>
-                  ))}
-                </ul>
               </div>
             )}
+
           </div>
         </div>
       </div>

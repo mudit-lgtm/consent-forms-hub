@@ -52,6 +52,8 @@ export const Route = createFileRoute("/")({
         "Download free consent form templates for interviews, research, medical treatment, child travel, NHS care, photo and video releases, liability waivers and HIPAA medical records releases. No signup, instant PDF and Word download.",
       path: "/",
       faqs,
+      howTo: true,
+
     }),
   component: Home,
 });

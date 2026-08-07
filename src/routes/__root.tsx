@@ -14,6 +14,7 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { AppLink } from "../components/AppLink";
 import { SITE_NAME, canonical } from "../lib/site";
+import { AUTHOR } from "../lib/author";
 
 function NotFoundComponent() {
   return (
@@ -84,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "author", content: SITE_NAME },
+      { name: "author", content: AUTHOR.name },
       { property: "og:site_name", content: SITE_NAME },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -106,10 +107,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
+          "@id": `${canonical("/")}#organization`,
           name: SITE_NAME,
           url: canonical("/"),
+          logo: `${canonical("/")}logo.png`,
+          email: AUTHOR.email,
           description:
-            "Free consent form templates for research, medical, travel and NHS use. No signup required.",
+            "Free consent form templates for research, medical, travel, NHS, photo, waiver and HIPAA use. No signup required.",
+          founder: {
+            "@type": "Person",
+            name: AUTHOR.name,
+            jobTitle: AUTHOR.role,
+            description: AUTHOR.credential,
+            url: canonical("/about-us/"),
+            sameAs: [AUTHOR.linkedin],
+          },
+          sameAs: [AUTHOR.linkedin],
+          contactPoint: {
+            "@type": "ContactPoint",
+            contactType: "customer support",
+            email: AUTHOR.email,
+            url: canonical("/contact/"),
+          },
         }),
       },
       {
@@ -117,8 +136,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebSite",
+          "@id": `${canonical("/")}#website`,
           name: SITE_NAME,
           url: canonical("/"),
+          publisher: { "@id": `${canonical("/")}#organization` },
         }),
       },
     ],

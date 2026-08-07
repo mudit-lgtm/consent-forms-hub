@@ -69,7 +69,7 @@ export const content: PageContent = {
       body: [
         "Every IRB-approved study is assigned a protocol number once submitted. That number should appear on the consent form used in the field. It is how the form is traced back to its approved version.",
         "The review category (exempt, expedited or full board) affects what the form needs to contain. Exempt studies typically carry lighter documentation requirements. Full board review usually means a more detailed risk discussion is expected.",
-        "If you are conducting a [qualitative interview](/qualitative-interview-consent-form/), ensure your category matches your data collection method. Using the wrong category can lead to delays in your approval process.",
+        "If you are conducting a [qualitative interview](/interview-consent-form-for-research/), ensure your category matches your data collection method. Using the wrong category can lead to delays in your approval process.",
       ],
       list: [
         "Exempt: minimal risk, limited procedural detail usually required on the form",
@@ -97,7 +97,7 @@ export const content: PageContent = {
       h2: "Naming the IRB office, not just the research team",
       body: [
         "Participants must be given a way to contact the IRB office directly. This must be separate from the research team. This allows them to raise concerns about their rights independently.",
-        "Leaving this off the form is a common mistake. Boards often send applications back for revision for this reason. Provide the participant with a [participant interview consent form](/participant-interview-consent-form/) guide so they understand these rights.",
+        "Leaving this off the form is a common mistake. Boards often send applications back for revision for this reason. Provide the participant with a [participant interview consent form](/interview-consent-form-template/) guide so they understand these rights.",
       ],
     },
     {

@@ -48,7 +48,7 @@ export const content: PageContent = {
     {
       h2: "When you need one",
       body: [
-        "You need a form whenever an interview is recorded or published. This covers research, journalism, podcasts, and UX sessions. You can start with a [simple interview consent form](/simple-interview-consent-form/) for low-risk projects.",
+        "You need a form whenever an interview is recorded or published. This covers research, journalism, podcasts, and UX sessions. You can start with a [simple interview consent form](/interview-consent-form-template/) for low-risk projects.",
       ],
       list: [
         "Interviews for university ethics committees or IRBs",

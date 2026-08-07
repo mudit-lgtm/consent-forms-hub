@@ -79,7 +79,7 @@ export const content: PageContent = {
       h2: "Why an interviewee consent form for a group is different",
       body: [
         "In a one-to-one interview, only two people know what was said. The participant and the interviewer both sign an [interview consent form](/interview-consent-form/) setting out the rules. In a focus group, every participant hears everyone else\'s contribution.",
-        "The facilitator can control what they do with the recording. However, they cannot control what a participant repeats to a colleague after leaving the room. A [recording interview consent form](/recording-interview-consent-form/) or [participant consent form](/participant-interview-consent-form/) for a group must reflect this shared environment.",
+        "The facilitator can control what they do with the recording. However, they cannot control what a participant repeats to a colleague after leaving the room. A [recording interview consent form](/recording-interview-consent-form/) or [participant consent form](/interview-consent-form-template/) for a group must reflect this shared environment.",
       ],
     },
     {
@@ -93,7 +93,7 @@ export const content: PageContent = {
       h2: "Recording multiple voices",
       body: [
         "Audio recording a group is technically harder than recording a single voice. The consent form should reflect this reality. It is not identical to a one-to-one recording where only one microphone is used.",
-        "If you are conducting this session remotely, you may need an [online interview consent form](/online-interview-consent-form/) that covers digital privacy. For in-person groups, specify the hardware used to capture the discussion and how voices are attributed.",
+        "If you are conducting this session remotely, you may need an [online interview consent form](/recording-interview-consent-form/) that covers digital privacy. For in-person groups, specify the hardware used to capture the discussion and how voices are attributed.",
       ],
       list: [
         "State whether one microphone will capture the whole room or each participant will be recorded individually",
@@ -106,7 +106,7 @@ export const content: PageContent = {
       h2: "Identifying speakers in a transcript",
       body: [
         "Decide in advance how speakers will be labelled once the recording is transcribed. Common approaches are anonymous letters like Participant A or B. You might also use role-based labels such as Nurse 1 or Manager 2.",
-        "Whichever method you choose, tell participants that their voice may still be recognisable. Other people in the room might identify them even if the written transcript uses a neutral label. This is a common risk in [qualitative interview consent form](/qualitative-interview-consent-form/) scenarios.",
+        "Whichever method you choose, tell participants that their voice may still be recognisable. Other people in the room might identify them even if the written transcript uses a neutral label. This is a common risk in [qualitative interview consent form](/interview-consent-form-for-research/) scenarios.",
       ],
     },
     {

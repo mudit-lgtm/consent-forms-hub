@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildHead } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { AppLink } from "@/components/AppLink";
+import { AUTHOR, LAST_UPDATED_ISO, LAST_UPDATED_LABEL } from "@/lib/author";
 
 export const Route = createFileRoute("/privacy-policy")({
   head: () =>
@@ -27,6 +29,9 @@ function Privacy() {
         ]}
       />
       <h1 className="font-display text-4xl sm:text-5xl">Privacy Policy</h1>
+      <p className="mt-3 text-sm text-muted-foreground">
+        Last updated: <time dateTime={LAST_UPDATED_ISO}>{LAST_UPDATED_LABEL}</time>
+      </p>
       <div className="prose-cf mt-6">
         <p>
           This policy explains what data ConsentForms.xyz does and does not collect. The short
@@ -76,11 +81,53 @@ function Privacy() {
           applies once you leave ConsentForms.xyz.
         </p>
 
-        <h2>Your rights</h2>
+        <h2>Your rights under the GDPR and UK GDPR</h2>
         <p>
-          Because we do not hold personal data about visitors, there is normally nothing for us to
-          access, correct or erase on request. If you believe we hold information about you, contact
-          us and we will investigate and respond.
+          If you are in the UK, EU or EEA you have the right to access, rectify, erase, restrict or
+          object to processing of your personal data, and the right to data portability. Our lawful
+          basis for the minimal technical logging described above is legitimate interest in keeping
+          the site secure and available.
+        </p>
+        <p>
+          Because we do not run accounts, forms or advertising trackers, we normally hold nothing
+          that identifies you. If you believe we do, email{" "}
+          <a href={`mailto:${AUTHOR.email}`}>{AUTHOR.email}</a> and we will investigate and respond
+          within 30 days. You may also complain to your national supervisory authority, such as the
+          ICO in the UK.
+        </p>
+
+        <h2>Your rights under the CCPA/CPRA (California)</h2>
+        <p>
+          California residents have the right to know what personal information is collected, to
+          request deletion or correction, and to opt out of sale or sharing. We{" "}
+          <strong>do not sell or share personal information</strong>, we do not use it for
+          cross-context behavioural advertising, and we do not knowingly collect data from children
+          under 16. Exercising these rights will never result in different treatment.
+        </p>
+        <p>
+          To make any request, email <a href={`mailto:${AUTHOR.email}`}>{AUTHOR.email}</a>. Since we
+          hold no account data, we may be unable to link a request to any stored record — that is
+          the expected outcome, not a refusal.
+        </p>
+
+        <h2>Data retention and international transfers</h2>
+        <p>
+          Technical request logs are held by our hosting provider for a short operational period and
+          then discarded. Because our host and font provider operate global networks, a request may
+          be served from a data centre outside your country under those providers' own safeguards.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          This site is aimed at adults completing consent paperwork. We do not knowingly collect any
+          information from children.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Data controller: {AUTHOR.name}, {AUTHOR.role} of Consent Forms. Contact:{" "}
+          <a href={`mailto:${AUTHOR.email}`}>{AUTHOR.email}</a>. See also our{" "}
+          <AppLink to="/terms-of-use/">terms of use</AppLink>.
         </p>
 
         <h2>Changes to this policy</h2>

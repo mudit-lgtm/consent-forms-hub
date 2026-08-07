@@ -85,7 +85,7 @@ export const content: PageContent = {
       h2: "Storage and access considerations",
       body: [
         "Access is limited to two named people. This makes the commitment checkable. If a participant asks who has heard their recording, a vague team reference is much harder to answer honestly.",
-        "Retention is tied to university policy rather than a guess, much like a [participant consent form](/participant-interview-consent-form/) or a [simple interview consent form](/simple-interview-consent-form/) would handle basic data. The destruction method is also explicitly stated for clarity.",
+        "Retention is tied to university policy rather than a guess, much like a [participant consent form](/interview-consent-form-template/) or a [simple interview consent form](/interview-consent-form-template/) would handle basic data. The destruction method is also explicitly stated for clarity.",
       ],
       list: [
         "Access is limited to two named people — Priya and her supervisor",

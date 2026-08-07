@@ -83,7 +83,7 @@ export const content: PageContent = {
     {
       h2: "What border and airline checks typically look for",
       body: [
-        "While practices vary, most authorities look for core elements in a free travel consent form for minor travellers to verify the legitimacy of the trip, similar to the detail required in a [qualitative interview consent form](/qualitative-interview-consent-form/).",
+        "While practices vary, most authorities look for core elements in a free travel consent form for minor travellers to verify the legitimacy of the trip, similar to the detail required in a [qualitative interview consent form](/interview-consent-form-for-research/).",
       ],
       list: [
         "The full legal name and date of birth of the travelling child",

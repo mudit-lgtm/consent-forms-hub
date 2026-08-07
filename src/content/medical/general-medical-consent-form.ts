@@ -93,7 +93,7 @@ export const content: PageContent = {
       h2: "Wording the scope of consent clearly",
       body: [
         "The most important line on a general form states what it covers. Vague language such as 'consent to treatment as required' invites disputes; be concrete about the visit and the presenting problem.",
-        "Instead of 'I consent to treatment', write 'I consent to examination and the treatment of [specific problem]'. This produces the same kind of clarity as a [simple interview consent](/simple-interview-consent-form/) form for the patient and clinician alike.",
+        "Instead of 'I consent to treatment', write 'I consent to examination and the treatment of [specific problem]'. This produces the same kind of clarity as a [simple interview consent](/interview-consent-form-template/) form for the patient and clinician alike.",
         "Treat each new problem as requiring its own fresh confirmation. Even under a broad structure, specifics matter, and the form should state explicitly that surgery and higher-risk procedures are excluded.",
       ],
     },

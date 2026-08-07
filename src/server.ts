@@ -45,6 +45,34 @@ function isH3SwallowedErrorBody(body: string): boolean {
 }
 
 /**
+ * Merged near-duplicate pages. Permanent (301) so the old URLs drop out of the
+ * index and consolidate into the surviving page.
+ */
+const MERGED: Record<string, string> = {
+  "/participant-interview-consent-form/": "/interview-consent-form-template/",
+  "/simple-interview-consent-form/": "/interview-consent-form-template/",
+  "/media-interview-consent-form/": "/journalism-interview-consent-form/",
+  "/qualitative-interview-consent-form/": "/interview-consent-form-for-research/",
+  "/online-interview-consent-form/": "/recording-interview-consent-form/",
+};
+
+/**
+ * The old Vercel deployment served this exact site on a second crawlable host.
+ * A canonical tag is only a hint — enforce one host with a permanent redirect.
+ */
+const CANONICAL_HOST = "consentforms.xyz";
+const DUPLICATE_HOSTS = ["consentforms.vercel.app", "www.consentforms.vercel.app"];
+
+function hostRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  if (!DUPLICATE_HOSTS.includes(url.hostname)) return;
+  return Response.redirect(
+    `https://${CANONICAL_HOST}${url.pathname}${url.search}`,
+    308,
+  );
+}
+
+/**
  * Indexed URLs all end in a trailing slash. Any page request without one gets a
  * permanent redirect so we never serve the same content on two URLs.
  * Skips files (anything with an extension) and API routes.
@@ -60,11 +88,22 @@ function trailingSlashRedirect(request: Request): Response | undefined {
   return Response.redirect(url.toString(), 301);
 }
 
+function mergedRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  const target = MERGED[url.pathname];
+  if (!target) return;
+  url.pathname = target;
+  return Response.redirect(url.toString(), 301);
+}
+
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
-      const redirect = trailingSlashRedirect(request);
+      const redirect =
+        hostRedirect(request) ?? mergedRedirect(request) ?? trailingSlashRedirect(request);
       if (redirect) return redirect;
+
 
       const handler = await getServerEntry();
 

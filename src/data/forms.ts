@@ -457,5 +457,9 @@ export const staticPages = [
   { path: "/", priority: "1.0" },
   { path: "/all-consent-forms/", priority: "0.8" },
   { path: "/about-us/", priority: "0.5" },
+  { path: "/editorial-policy/", priority: "0.5" },
+  { path: "/contact/", priority: "0.5" },
+  { path: "/terms-of-use/", priority: "0.3" },
   { path: "/privacy-policy/", priority: "0.3" },
 ];
+

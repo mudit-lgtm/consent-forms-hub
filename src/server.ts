@@ -96,12 +96,32 @@ function mergedRedirect(request: Request): Response | undefined {
   return Response.redirect(url.toString(), 301);
 }
 
+/**
+ * Legacy static downloads (/assets/templates/<slug>.docx|.pdf) no longer exist —
+ * downloads are generated in-browser. Send those crawled URLs to the page that
+ * offers the same template instead of returning 404s.
+ */
+function legacyAssetRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  const match = /^\/assets\/templates\/(.+)\.(docx|pdf)$/.exec(url.pathname);
+  if (!match) return;
+
+  const slug = match[1].replace(/-template$/, "");
+  const candidate = `/${slug}/`;
+  url.pathname = MERGED[candidate] ?? candidate;
+  url.search = "";
+  return Response.redirect(url.toString(), 301);
+}
+
 
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const redirect =
-        hostRedirect(request) ?? mergedRedirect(request) ?? trailingSlashRedirect(request);
+        hostRedirect(request) ??
+        legacyAssetRedirect(request) ??
+        mergedRedirect(request) ??
+        trailingSlashRedirect(request);
       if (redirect) return redirect;
 
 

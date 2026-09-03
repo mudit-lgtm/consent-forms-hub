@@ -3,7 +3,7 @@ import type { ConsentTemplate } from "@/lib/template-types";
 
 const template: ConsentTemplate = {
   title: "Child Travel Consent Form",
-  subtitle: "Standard letter of permission for domestic and international travel",
+  subtitle: "Standard letter of permission for domestic and international travel, including family trips and grandparent travel",
   fileStem: "child-travel-consent-form",
   blocks: [
     { t: "h", text: "Child's details" },

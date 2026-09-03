@@ -3,7 +3,7 @@ import type { ConsentTemplate } from "@/lib/template-types";
 
 const oneParentTemplate: ConsentTemplate = {
   title: "Minor Travel Consent Form — Travelling With One Parent",
-  subtitle: "Consent from the non-travelling parent or guardian",
+  subtitle: "Consent from the non-travelling parent or guardian for single-parent and international travel",
   fileStem: "minor-travel-consent-form-one-parent",
   blocks: [
     { t: "h", text: "Child's details" },

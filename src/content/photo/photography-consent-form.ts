@@ -71,6 +71,13 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "Photography permission before a session",
+      body: [
+        "A consent for photography form should be offered before a session, event, or appointment begins. It gives the subject a genuine choice about being photographed and records the purpose in plain language instead of relying on a sign at the venue entrance.",
+        "A photography permission form is especially useful for school portraits, clinic documentation, workplace headshots, and community events. Ask separately about public publication, because consent to take a photograph does not automatically grant every later usage right; a [photo release form](/photo-release-forms/photo-release-form/) handles that broader decision.",
+      ],
+    },
+    {
       h2: "United States, United Kingdom, Canada, Australia and New Zealand",
       body: [
         "Expectations around consent for photography vary sharply by jurisdiction and setting, so check the framework relevant to your school, clinic or workplace before an event.",
@@ -169,6 +176,14 @@ export const content: PageContent = {
     {
       q: "Are photography consent rules different for children?",
       a: "Yes. A parent or guardian typically signs on a child's behalf, and schools often separate internal use from any public website or social media use for extra protection.",
+    },
+    {
+      q: "What is a photograph consent form?",
+      a: "It is a written record that a person, or their parent or guardian, agreed to be photographed for a stated purpose. It is normally completed before the camera is used and should not be confused with a later publication release.",
+    },
+    {
+      q: "When should I use a photography permission form?",
+      a: "Use one before a school, clinic, workplace, event, or portrait session when an identifiable person will be photographed. State whether the images are for records, internal communications, marketing, social media, or another specific purpose.",
     },
   ],
 };

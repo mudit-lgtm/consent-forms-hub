@@ -77,6 +77,13 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "Photo release waivers and common names",
+      body: [
+        "A photo release waiver is another common name for a short agreement that records permission to use an identifiable person's likeness. Organisations may also call it a picture release form, photo authorization, or consent form for photographs; the important question is what use the signer actually approves.",
+        "This free photo release form is designed for general print, web, advertising, and social media permissions. If the purpose is permission to take photographs during a session, use the more specific [photography consent form](/photo-release-forms/photography-consent-form/) instead. If both still images and filming are involved, review the [photo and video release form](/photo-release-forms/video-release-form/) option.",
+      ],
+    },
+    {
       h2: "Scope, duration and geographic reach",
       body: [
         "A picture consent form should state whether rights are worldwide or limited to a specific country, and whether use is indefinite or tied to a campaign with a defined end date.",
@@ -148,6 +155,18 @@ export const content: PageContent = {
     {
       q: "Is a witness required on a photo release form?",
       a: "Not usually for general use, but higher-value commercial deals benefit from a witness signature, similar to the extra formality used in a [model release form](/photo-release-forms/model-release-form/).",
+    },
+    {
+      q: "Is a photo release waiver the same as a photo release form?",
+      a: "Usually, yes. Photo release waiver, picture release form, and photo release form are often used for the same general permission document. Read the actual usage clauses rather than relying on the title alone.",
+    },
+    {
+      q: "What are consent forms for photographs used for?",
+      a: "They record permission before an organisation publishes or otherwise uses an identifiable person's image. The form should name the intended channels, such as a website, print campaign, advertising, or social media.",
+    },
+    {
+      q: "Can I use a free photo release form for both photographs and video?",
+      a: "Only if it clearly covers moving images, audio, editing, and the intended distribution. For a project involving filming, use a dedicated [video release form](/photo-release-forms/video-release-form/) so those rights are not left unclear.",
     },
   ],
 };

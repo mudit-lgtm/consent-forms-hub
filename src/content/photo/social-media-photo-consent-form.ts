@@ -74,6 +74,14 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "Photo consent for social media and GDPR-style wording",
+      body: [
+        "A photo release form for social media should name the platforms and explain that public posts may be copied, screenshotted, or reshared. This is more specific than a general photography consent form for social media because the audience can change quickly after publication.",
+        "For organisations handling identifiable people in the UK or Europe, a photo consent form for social media should state the purpose, audience, retention approach, and withdrawal route in clear language. That is GDPR-style transparency, not a promise that a template is legally compliant in every situation; ask a qualified privacy professional to review the wording for your organisation and jurisdiction.",
+        "Use the platform-specific [social media photo consent form](/photo-release-forms/social-media-photo-consent-form/) when posting is the main purpose, and keep general website or print permission separate where the audience and risks differ.",
+      ],
+    },
+    {
       h2: "United States, United Kingdom, Canada, Australia and New Zealand",
       body: [
         "Because social platforms are global but privacy law is not, a social media photo consent form should reflect the framework relevant to the organisation posting the content.",
@@ -172,6 +180,14 @@ export const content: PageContent = {
     {
       q: "What should the consent form say about screenshots and reposts?",
       a: "It should note honestly that withdrawal stops future organisational posting but cannot remove screenshots or reposts already made by third parties.",
+    },
+    {
+      q: "Do I need a photo consent form for social media?",
+      a: "For identifiable people, written permission is a strong practical safeguard and is especially important for children, customers, and public marketing. Name each platform and explain the possibility of resharing before the subject signs.",
+    },
+    {
+      q: "Is a GDPR-compliant photo consent form guaranteed by using a template?",
+      a: "No. A template can help document specific consent, but compliance depends on the organisation, purpose, jurisdiction, retention, withdrawal process, and other facts. Have a qualified privacy professional review the final process where GDPR applies.",
     },
   ],
 };

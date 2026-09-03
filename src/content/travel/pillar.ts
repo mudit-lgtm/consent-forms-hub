@@ -101,6 +101,48 @@ export const content: PageContent = {
         "A child travel consent form should be consistent with these orders. If there is a dispute, a consent letter cannot substitute for a legal resolution, and border officials cannot adjudicate custody disagreements at the point of travel.",
       ],
     },
+    {
+      h2: "International travel consent for a minor",
+      body: [
+        "An international travel consent form for a minor should identify every country on the itinerary, including transit countries, and explain who is responsible for the child during the journey. A letter of consent to travel internationally is supporting evidence, not a replacement for a passport, visa, or custody order.",
+        "For a general trip, start with the [child travel consent form](/travel-consent-forms/child-travel-consent-form/). If the child is crossing a border with one parent or another adult, the more specific [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) usually gives officials clearer context.",
+      ],
+    },
+    {
+      h2: "Travelling with one parent",
+      body: [
+        "A sample letter of consent to travel with one parent should name the travelling parent, the non-travelling parent, the child, and the exact dates and destinations. It should also include current contact details so an airline or border officer can verify permission quickly.",
+        "Families sometimes search for a letter of consent to travel with one parent PDF, but the file format matters less than accurate, signed information. Use the [one-parent travel template](/travel-consent-forms/minor-travel-consent-form/) and print a signed copy for check-in and border checks.",
+      ],
+    },
+    {
+      h2: "Travelling with grandparents or other relatives",
+      body: [
+        "A letter for grandparents to travel with grandchildren should name each accompanying grandparent and state whether they may provide emergency contact or medical information during the trip. Since neither parent is present, both parents or guardians should sign where they hold parental responsibility.",
+        "The same principle applies to a child travelling with an aunt, uncle, or family friend. Choose the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) when both parents are absent, rather than adapting a one-parent letter and leaving the accompanying adult unclear.",
+      ],
+    },
+    {
+      h2: "US Form DS-3053 and passport consent",
+      body: [
+        "Form DS-3053 is a US Department of State Statement of Consent used when one parent or guardian cannot appear in person for a child's US passport application. The absent parent normally signs before a notary, and the form is submitted with the passport application rather than at the border.",
+        "DS-3053 is different from a general travel consent letter: it authorises a passport application, while a travel consent form authorises a particular journey. Families may need both documents at different stages. See the [passport consent form for a minor](/travel-consent-forms/passport-consent-form-for-minor/) for the passport-specific situation, and check current government instructions before applying.",
+      ],
+    },
+    {
+      h2: "Notarized letters and supporting documents",
+      body: [
+        "A notarized travel consent letter is not universally mandatory, but notarisation can make the signature easier for an airline or border authority to trust. It is especially sensible when a minor travels internationally without either parent, with grandparents, or across several borders.",
+        "Carry the original signed letter, copies of the consenting parent's identification, the child's birth or adoption evidence where relevant, and any custody or guardianship orders. Requirements vary, so verify the route with the destination authority and airline before departure.",
+      ],
+    },
+    {
+      h2: "Crossing a border by car or with a vehicle",
+      body: [
+        "A letter to cross the border with a child should still identify the child, accompanying adult, dates, destination, and consenting guardians when the journey is by car rather than aircraft. Land crossings can involve the same parental-consent questions as an airport.",
+        "Permission to take a vehicle across the border is a separate issue from permission for a child to travel. If the car is borrowed, leased, or owned by someone else, carry the owner's written vehicle authorisation and insurance documents alongside the child travel consent letter.",
+      ],
+    },
   ],
   faqs: [
     {
@@ -120,12 +162,24 @@ export const content: PageContent = {
       a: "Yes. Both parents with legal responsibility generally need to agree to international travel. Disputes should be resolved through discussion or the family court.",
     },
     {
-      q: "Do older teenagers travelling alone still need a consent letter?",
-      a: "Often yes. Thresholds vary by airline and country. Some destinations expect written parental consent for anyone under 18 travel consent needs. Check your airline's unaccompanied minor policy.",
+      q: "How does passport consent differ from travel consent?",
+      a: "Passport consent authorises a passport application, while a travel consent letter authorises a specific journey. For a US application, the absent parent may need Form DS-3053. See the [passport consent form for a minor](/travel-consent-forms/passport-consent-form-for-minor/) page for that separate process.",
     },
     {
       q: "How long before travel should the consent letter be signed?",
       a: "Sign it as close to the travel date as possible. It should state the specific dates of the trip. Reissue the travel consent if your itinerary changes significantly.",
+    },
+    {
+      q: "What should grandparents carry when travelling with grandchildren?",
+      a: "Grandparents should carry a signed travel consent form naming them as the accompanying adults, the child's travel documents, parent contact details, and any relevant custody or guardianship papers. Both parents should sign where they hold parental responsibility.",
+    },
+    {
+      q: "What is Form DS-3053?",
+      a: "DS-3053 is the US Statement of Consent for a child's passport application when one parent cannot appear in person. It is not a substitute for a travel consent letter, which covers a specific trip after the passport has been issued.",
+    },
+    {
+      q: "Do I need separate permission to take a vehicle across a border?",
+      a: "Often yes when the vehicle is borrowed, leased, or registered to another person. Carry the owner's written authorisation and insurance documents in addition to a letter giving permission for the child to travel.",
     },
   ],
 };

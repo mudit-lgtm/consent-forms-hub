@@ -77,6 +77,13 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "Copyright release for photographs and authorization wording",
+      body: [
+        "People searching for a copyright release form for photographs may be looking for a model release, a copyright assignment, or permission to use a particular image. Those are different rights: this model release focuses on the person's likeness and commercial use, while copyright usually belongs to the photographer unless it is assigned separately.",
+        "A photo authorization release form should identify the images, the authorised uses, the licence period, and the parties receiving rights. For a simple publication permission rather than stock or advertising licensing, the general [photo release form](/photo-release-forms/photo-release-form/) is usually a better fit.",
+      ],
+    },
+    {
       h2: "Exclusive versus non-exclusive licensing",
       body: [
         "A model release form should state whether the images are licensed exclusively to one buyer, meaning no one else can use them, or non-exclusively, meaning the photographer can resell the same photo release form to multiple stock buyers.",
@@ -147,6 +154,14 @@ export const content: PageContent = {
     {
       q: "Is a witness signature needed on a model release form?",
       a: "Not always legally required, but recommended for higher-value commercial licensing deals to add an extra layer of verification to the signed agreement.",
+    },
+    {
+      q: "Is a copyright release form for photographs the same as a model release?",
+      a: "No. A model release gives permission to use a person's likeness. Copyright ownership and assignment concern the photographer's rights in the image itself, so a separate copyright agreement may be needed.",
+    },
+    {
+      q: "What should a photo authorization release form cover?",
+      a: "It should identify the model and images, state whether use is editorial or commercial, describe the licence scope and duration, record compensation, and address editing, resale, and any restrictions the parties agree.",
     },
   ],
 };

@@ -185,7 +185,7 @@ export const content: PageContent = {
     },
     {
       q: "Does a HIPAA consent form cover patient photos used in marketing?",
-      a: "Only if the form specifically authorizes using identifiable images, since photographs of a patient are PHI too. For non-clinical image use, a dedicated photo release form is the right document.",
+      a: "Only if the form specifically authorizes using identifiable images, since photographs of a patient are PHI too. For non-clinical image use, a dedicated [photo release form](/photo-release-forms/photo-release-form/) is the right document.",
     },
     {
       q: "Can a HIPAA compliant consent form have no expiration date?",

@@ -77,6 +77,15 @@ export const content: PageContent = {
         "A medical records release form or consent to release medical information form is used when the patient wants their own copy to bring to a new doctor, rather than to a third party.",
         "When the goal instead is releasing information to someone else, such as an insurer or attorney, the correct document is usually the broader [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/), which carries the specific core elements the Privacy Rule requires for third-party disclosures.",
         "Many practices use one combined release of information form for both purposes, so read the recipient field carefully before assuming which category your request falls into.",
+        "If a practice's own records-release process is the bottleneck, the [HIPAA compliant consent form](/hipaa-consent-forms/hipaa-compliant-consent-form/) page covers the checklist the office's paperwork should satisfy.",
+      ],
+    },
+    {
+      h2: "Release of information form wording and letter alternatives",
+      body: [
+        "A release of information form template works for most routine requests, but a short medical records release letter template can substitute where a provider accepts written requests: name, date of birth, records wanted, delivery preference and a signature are usually enough.",
+        "Some offices also offer a release of information form generic enough to cover any recipient, which is convenient but weakens the Privacy Rule's specificity expectations — a named recipient and defined date range are always safer than an open-ended blanket release.",
+        "Whether you use the form above or a letter, keep a copy of the signed request and note the date it was sent, since that date starts the provider's response clock.",
       ],
     },
     {

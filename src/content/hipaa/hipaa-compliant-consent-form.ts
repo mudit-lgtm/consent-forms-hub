@@ -163,10 +163,18 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "HIPAA consent form requirements in plain language",
+      body: [
+        "At its core, the Privacy Rule's consent and authorization requirements come down to protecting PHI — protected health information — until the patient signs a valid document. A phi consent form or hipaa compliant authorization is the mechanism that moves information from protected to shareable.",
+        "A standard hipaa form follows a predictable shape: it names the information, names who may disclose and receive it, states the purpose, sets an expiration, and carries the three required statements about revocation, voluntariness and redisclosure. Anything missing from that shape is a defect.",
+        "Practices looking for a hipaa authorization form template should start from the [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/) on this site, then run it against the checklist above before putting it into use.",
+      ],
+    },
+    {
       h2: "Auditing an existing form",
       body: [
         "Pull a sample of recently signed authorizations and check each one against the nine-point checklist above. If more than a few are missing an expiration event or a specific description, the underlying hipaa consent form template needs revision, not just staff retraining.",
-        "Pair this audit with the practical guidance on the [medical records release form](/hipaa-consent-forms/medical-records-release-form/) page if patient-facing records requests are part of the same intake process, and return to the [HIPAA & Medical Release pillar](/hipaa-consent-forms/) for the full silo.",
+        "If patient-facing records requests are part of the same intake process, the [medical records release form](/hipaa-consent-forms/medical-records-release-form/) page covers the patient's own request route — the counterpart to the third-party authorization audited here. Return to the [HIPAA & Medical Release pillar](/hipaa-consent-forms/) for the full silo.",
       ],
     },
   ],
@@ -174,6 +182,10 @@ export const content: PageContent = {
     {
       q: "What makes a HIPAA consent form non-compliant?",
       a: "Most commonly a missing expiration date, a vague description of the information, or missing required statements about revocation, voluntariness and redisclosure.",
+    },
+    {
+      q: "Does a HIPAA consent form cover patient photos used in marketing?",
+      a: "Only if the form specifically authorizes using identifiable images, since photographs of a patient are PHI too. For non-clinical image use, a dedicated [photo release form](/photo-release-forms/photo-release-form/) is the right document.",
     },
     {
       q: "Can a HIPAA compliant consent form have no expiration date?",

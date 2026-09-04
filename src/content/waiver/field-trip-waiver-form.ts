@@ -63,8 +63,8 @@ export const content: PageContent = {
     {
       h2: "Why a field trip waiver form needs more than a signature",
       body: [
-        "A field trip waiver form is really three documents combined: parental permission for the outing, a liability release similar in structure to a [general waiver form](/waiver-forms/general-waiver-form/), and a medical authorisation for emergencies.",
-        "Schools that treat it as a single-line permission slip risk missing details staff need on the day, such as an allergy, a preferred hospital, or an emergency contact who can be reached quickly.",
+        "A field trip permission form — sometimes called a school trip permission form — is really three documents combined: parental permission for the outing, a liability release similar in structure to a [general waiver form](/waiver-forms/general-waiver-form/), and a medical authorisation for emergencies.",
+        "Schools that treat a permission form for a field trip as a single-line permission slip risk missing details staff need on the day, such as an allergy, a preferred hospital, or an emergency contact who can be reached quickly.",
       ],
     },
     {

@@ -76,7 +76,8 @@ export const content: PageContent = {
     {
       h2: "What a general waiver form should say",
       body: [
-        "The strongest general waiver form names the specific activity, states the general categories of risk involved, and asks the participant to confirm they read and understood that description before signing.",
+        "The strongest template for a waiver form names the specific activity, states the general categories of risk involved, and asks the participant to confirm they read and understood that description before signing.",
+        "Waiver sample forms and waiver example forms found online are useful starting points, but every one of them needs the activity-specific details filled in before it offers real protection. A generic authorization form template left untouched describes nothing about your actual event.",
       ],
       list: [
         "Name and description of the activity or event",

@@ -126,6 +126,14 @@ export const content: PageContent = {
       ],
     },
     {
+      h2: "Parental consent letters for other situations",
+      body: [
+        "Parental consent is not limited to medical treatment. Schools, activity providers and border authorities all ask for written parental permission in their own contexts, each with a different document.",
+        "A child travelling without both parents usually needs the travel-specific documents covered in our [travel consent forms](/travel-consent-forms/) silo, while school excursions are handled by a [field trip waiver form](/waiver-forms/field-trip-waiver-form/) that combines permission with a liability release.",
+        "Keep this medical form focused on treatment authority; mixing travel or school wording into it can confuse clinicians and weaken the document's clarity in an emergency.",
+      ],
+    },
+    {
       h2: "What this form does not cover",
       body: [
         "A medical consent form for a minor is not a substitute for consent to surgery, anaesthesia or any high-risk procedure. Those situations require the parent, or a specifically authorised decision-maker, to give informed consent directly.",

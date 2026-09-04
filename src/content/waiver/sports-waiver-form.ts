@@ -86,10 +86,11 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "Junior athletes and parental signatures",
+      h2: "Junior athletes and youth sports consent",
       body: [
-        "For minors, a sports waiver form should combine the liability release with a separate parental consent section, similar in structure to the [field trip waiver form](/waiver-forms/field-trip-waiver-form/) used for school excursions.",
-        "Several US states limit how far a parent's signature can bind a minor's own future injury claim, so a sports waiver form for youth leagues should not be treated as an absolute shield against liability.",
+        "A youth sports consent form needs more than a signature line: it should combine the liability release with a separate parental consent section, similar in structure to the [field trip waiver form](/waiver-forms/field-trip-waiver-form/) used for school excursions.",
+        "Several US states limit how far a parent's signature can bind a minor's own future injury claim, so a waiver form template for sports aimed at youth leagues should not be treated as an absolute shield against liability.",
+        "An athletic waiver template for a junior programme should also capture emergency treatment authorisation, so coaches can act quickly during away fixtures when a parent is not present.",
       ],
     },
     {

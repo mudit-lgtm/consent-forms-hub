@@ -8,9 +8,9 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const Route = createFileRoute("/all-consent-forms")({
   head: () =>
     buildHead({
-      title: "All Consent Form Templates — Browse Every Category | ConsentForms.xyz",
+      title: "All Consent Form Templates — Every Category",
       description:
-        "The complete index of free consent form templates on ConsentForms.xyz, grouped by category: interview and research, medical, travel and minor, and UK NHS forms.",
+        "Browse every free consent form template by category: interview, medical, travel, NHS, photo release, waiver and HIPAA. PDF and Word, no signup.",
       path: "/all-consent-forms/",
       breadcrumbs: [
         { name: "Home", path: "/" },
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/all-consent-forms")({
 });
 
 function AllForms() {
-  const total = silos.reduce((n, s) => n + s.forms.length + 1, 0);
+  const total = silos.reduce((n, s) => n + s.forms.length, 0);
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
@@ -63,26 +63,6 @@ function AllForms() {
             ))}
           </ul>
 
-          {s.guides.length > 0 && (
-            <div className="mt-6">
-              <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-                Guides
-              </h3>
-              <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-                {s.guides.map((f) => (
-                  <li key={f.path}>
-                    <AppLink
-                      to={f.path}
-                      className="group block h-full rounded-xl border border-dashed border-border p-4 transition-colors hover:bg-secondary"
-                    >
-                      <span className="block text-sm font-semibold">{f.name}</span>
-                      <span className="mt-1 block text-xs text-muted-foreground">{f.blurb}</span>
-                    </AppLink>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </section>
 
       ))}

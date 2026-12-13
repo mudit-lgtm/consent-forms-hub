@@ -182,9 +182,9 @@ export function FillOnline({ template }: { template: ConsentTemplate }) {
         ))}
       </div>
 
-      <div className="mt-6 grid gap-8 lg:grid-cols-2">
-        <div className={tab === "form" ? "" : "hidden lg:block"}>{formPane}</div>
-        <div className={tab === "preview" ? "" : "hidden lg:block"}>{previewPane}</div>
+      <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className={`min-w-0 ${tab === "form" ? "" : "hidden lg:block"}`}>{formPane}</div>
+        <div className={`min-w-0 ${tab === "preview" ? "" : "hidden lg:block"}`}>{previewPane}</div>
       </div>
 
       {started && (

@@ -65,7 +65,7 @@ export const content: PageContent = {
   h1: "Interviewee Consent Form for Focus Group Discussions",
   metaTitle: "Interviewee Consent Form for Focus Groups | ConsentForms.xyz",
   metaDescription:
-    "Free focus group interviewee consent form covering the limits of confidentiality in a group, a mutual pledge between participants, and speaker labelling in transcripts.",
+    "Free focus group consent form covering the limits of group confidentiality, a mutual pledge between participants and speaker labelling in transcripts.",
   primaryKeyword: "interviewee consent form",
   imageAlt: "Interviewee consent form signed before joining a recorded focus group discussion",
   hreflang: true,
@@ -86,7 +86,7 @@ export const content: PageContent = {
       h2: "The mutual confidentiality pledge",
       body: [
         "A focus group form needs a clause aimed at the participants themselves. This is an agreement that whatever is said by others in the group stays in the group. This is often called a mutual non-disclosure understanding.",
-        "This is a moral commitment rather than an enforceable contract. Have every participant tick this statement separately. This ensures it is unmistakably their own promise rather than something the facilitator offers on their behalf. See [how to write an interview consent form](/how-to-write-an-interview-consent-form/) for more on specific clauses.",
+        "This is a moral commitment rather than an enforceable contract. Have every participant tick this statement separately. This ensures it is unmistakably their own promise rather than something the facilitator offers on their behalf. See the [interview consent form guide](/interview-consent-form/) for more on specific clauses.",
       ],
     },
     {
@@ -120,7 +120,7 @@ export const content: PageContent = {
       h2: "Setting ground rules before recording starts",
       body: [
         "A short set of ground rules does more to protect confidentiality than any clause. Read them aloud immediately before recording. Ask participants to speak one at a time and to avoid naming third parties who are not present.",
-        "Encourage respect for disagreement and personal privacy. These rules reinforce the [informed interview consent form](/informed-interview-consent-form/) process. They transform the written agreement into a shared social contract for the duration of the session.",
+        "Encourage respect for disagreement and personal privacy. These rules reinforce the [informed consent](/interview-consent-form-for-research/) process. They transform the written agreement into a shared social contract for the duration of the session.",
       ],
       list: [
         "One person speaks at a time to keep the recording usable",

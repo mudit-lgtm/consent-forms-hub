@@ -42,10 +42,10 @@ export const content: PageContent = {
   path: "/dissertation-interview-consent-form/",
   crumb: "Dissertation interview consent",
   siloId: "interview",
-  h1: "Consent Form for Research Fieldwork: Free Dissertation Template",
-  metaTitle: "Consent Form for Research Fieldwork (Dissertations) | ConsentForms.xyz",
+  h1: "Dissertation & Student Interview Consent Form: Free Template",
+  metaTitle: "Dissertation & Student Interview Consent Form",
   metaDescription:
-    "Free consent form for research interviews in masters and PhD fieldwork, covering supervisor sign-off, university ethics approval, thesis repository deposit and data retention.",
+    "Free consent form for dissertation, masters, PhD and student coursework interviews, covering supervisor sign-off, ethics approval and data retention.",
   primaryKeyword: "consent form for research",
   imageAlt: "Consent form for research fieldwork used in a masters or PhD dissertation",
   hreflang: true,
@@ -59,14 +59,14 @@ export const content: PageContent = {
       h2: "Naming the supervisor on the consent form for research",
       body: [
         "Participants are agreeing to be interviewed by a student. It is reasonable for them to know who is overseeing that work academically. Naming the supervisor on the [interview consent form](/interview-consent-form/) gives participants a point of accountability beyond the student.",
-        "This transparency is also typically expected by university ethics committees reviewing the application. It ensures that the [informed consent form](/informed-interview-consent-form/) meets the rigorous standards required for academic research involving human participants, and it mirrors what a [research consent form](/irb-interview-consent-form/) expects.",
+        "This transparency is also typically expected by university ethics committees reviewing the application. It ensures that the [informed consent form](/interview-consent-form-for-research/) meets the rigorous standards required for academic research involving human participants, and it mirrors what a [research consent form](/irb-interview-consent-form/) expects.",
       ],
     },
     {
       h2: "University ethics approval, not a standalone IRB",
       body: [
         "Most dissertation research goes through a departmental or faculty research ethics committee. While this differs from a separate institutional review board, the underlying principles are similar. Record the approval reference number on the form so it can be traced.",
-        "You should use whatever wording your particular committee\'s template requires. This varies more between universities than it does for IRB-governed studies. If you are unsure, consult our guide on [how to write an interview consent form](/how-to-write-an-interview-consent-form/) for layout tips.",
+        "You should use whatever wording your particular committee\'s template requires. This varies more between universities than it does for IRB-governed studies. If you are unsure, consult our [interview consent form guide](/interview-consent-form/) for layout tips.",
       ],
     },
     {
@@ -99,7 +99,33 @@ export const content: PageContent = {
       h2: "Practical differences from a funded research project",
       body: [
         "Dissertation fieldwork is usually unfunded, single-researcher, and time-limited to the length of the degree. That changes a few practical details. There is rarely a research team to hand data to if the student is unreachable.",
-        "Building in the supervisor or department as an ongoing contact matters more here than in a larger project. Ensure your form reflects these institutional realities. For a practical example, see our [interview consent form sample](/interview-consent-form-sample/) adapted for student use.",
+        "Building in the supervisor or department as an ongoing contact matters more here than in a larger project. Ensure your form reflects these institutional realities. For a practical worked example, see the [interview consent form template](/interview-consent-form-template/), which you can adapt for student use.",
+      ],
+    },
+    {
+      h2: "Tutor and teacher oversight",
+      body: [
+        "Since the student is not a professional researcher, name the supervising teacher on the form. This gives the interviewee a point of contact for any concerns.",
+        "It also gives the school a record that the assignment was properly supervised. This is vital if the project is displayed publicly or if questions arise later.",
+      ],
+    },
+    {
+      h2: "Interviewing family members or classmates",
+      body: [
+        "Many student assignments involve family or friends. Familiarity can make consent feel like a mere formality, but it should still be documented properly on a student interview consent form.",
+        "A relative reading a specific form and signing it is different from an informal chat. The form protects both parties if the material is shared more widely.",
+      ],
+    },
+    {
+      h2: "Parental permission where the interviewee is a minor",
+      body: [
+        "If the interviewee is under 18, a parent should give permission alongside the young person\'s agreement. This ensures the safeguarding and legal requirements for working with minors are met.",
+        "Keep this section short and specific. Explain what the interview is for and whether it will be recorded. Two signatures provide a clearer record than either alone.",
+      ],
+      list: [
+        "State plainly who will see the finished project",
+        "Ask separately about recording and public display",
+        "Keep the language accessible to both parent and child",
       ],
     },
   ],

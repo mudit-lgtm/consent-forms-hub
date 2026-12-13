@@ -117,7 +117,7 @@ export const content: PageContent = {
   faqs: [
     {
       q: "Do I need a written release for every podcast guest?",
-      a: "It is good practice for any guest who is not also a co-host. As explained in our guide on [what is an interview consent form](/what-is-an-interview-consent-form/), a signed release protects both the show and the guest from future disputes.",
+      a: "It is good practice for any guest who is not also a co-host. As the [interview consent form guide](/interview-consent-form/) explains, a signed release protects both the show and the guest from future disputes.",
     },
     {
       q: "Can a guest ask for an episode to be taken down after it is published?",

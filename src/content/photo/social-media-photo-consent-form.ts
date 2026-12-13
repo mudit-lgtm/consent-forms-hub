@@ -55,7 +55,7 @@ export const content: PageContent = {
   imageAlt: "Social media photo consent form signed before a photo is posted to a school or business account",
   hreflang: true,
   h1: "Social Media Photo Consent Form: Free Template for Posting Photos Online",
-  metaTitle: "Social Media Photo Consent Form Template (Free) | ConsentForms.xyz",
+  metaTitle: "Social Media Photo Consent Form Template (Free)",
   metaDescription:
     "A free social media photo consent form for schools, clubs and businesses, covering platform selection, withdrawal, and safeguarding children's images.",
   lede: [
@@ -78,7 +78,7 @@ export const content: PageContent = {
       body: [
         "A photo release form for social media should name the platforms and explain that public posts may be copied, screenshotted, or reshared. This is more specific than a general photography consent form for social media because the audience can change quickly after publication.",
         "For organisations handling identifiable people in the UK or Europe, a photo consent form for social media should state the purpose, audience, retention approach, and withdrawal route in clear language. That is GDPR-style transparency, not a promise that a template is legally compliant in every situation; ask a qualified privacy professional to review the wording for your organisation and jurisdiction.",
-        "Use the platform-specific [social media photo consent form](/photo-release-forms/social-media-photo-consent-form/) when posting is the main purpose, and keep general website or print permission separate where the audience and risks differ.",
+        "Use the platform-specific social media photo consent form when posting is the main purpose, and keep general website or print permission separate where the audience and risks differ.",
       ],
     },
     {
@@ -141,7 +141,7 @@ export const content: PageContent = {
       body: [
         "Photos of children on public social accounts warrant extra caution: avoid captions naming a school, home location or full schedule, since these details can help identify a child's routine to strangers.",
         "Many schools and clubs use a tiered picture consent form specifically for social media, requiring separate guardian sign-off distinct from consent for a printed newsletter or internal record.",
-        "Some organisations also limit which staff can post on public accounts and require a second reviewer to check captions before publishing, echoing safeguarding practices used alongside [photography consent forms](/photo-release-forms/photography-consent-form/).",
+        "Some organisations also limit which staff can post on public accounts and require a second reviewer to check captions before publishing, echoing safeguarding practices used alongside a [photo release form](/photo-release-forms/photo-release-form/).",
       ],
     },
     {

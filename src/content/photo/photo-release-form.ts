@@ -57,10 +57,10 @@ export const content: PageContent = {
   primaryKeyword: "photo release form",
   imageAlt: "Photo release form granting usage rights for a photograph in print and online",
   hreflang: true,
-  h1: "Photo Release Form: Free Template for Print, Web and Advertising Rights",
-  metaTitle: "Photo Release Form Template (Free) | ConsentForms.xyz",
+  h1: "Photo Release & Photography Consent Form: Free Template",
+  metaTitle: "Photo Release & Photography Consent Form (Free)",
   metaDescription:
-    "A free photo release form covering print, web and advertising usage rights, with a fill-online option and guidance for US, UK, Canadian and Australian businesses.",
+    "Free photo release and photography consent form covering print, web and advertising rights and being photographed at events, schools or clinics.",
   lede: [
     "A photo release form is a signed agreement in which a subject grants a photographer, business or publisher the right to use their photograph in specified ways, such as a website, a brochure or a paid advertisement. It is the broadest document in this silo, useful whenever the goal is simply to secure usage rights rather than to record consent for a specific event or commercial licensing deal.",
     "This page explains what usage rights to spell out, how long a release should last, and how a photo release form differs from the more specific documents covered elsewhere in this consent form and release form family.",
@@ -80,7 +80,7 @@ export const content: PageContent = {
       h2: "Photo release waivers and common names",
       body: [
         "A photo release waiver is another common name for a short agreement that records permission to use an identifiable person's likeness. Organisations may also call it a picture release form, photo authorization, or consent form for photographs; the important question is what use the signer actually approves.",
-        "This free photo release form is designed for general print, web, advertising, and social media permissions. If the purpose is permission to take photographs during a session, use the more specific [photography consent form](/photo-release-forms/photography-consent-form/) instead. If both still images and filming are involved, review the [photo and video release form](/photo-release-forms/video-release-form/) option.",
+        "This free photo release form is designed for general print, web, advertising, and social media permissions. If the purpose is permission to take photographs during a session, use the photography-permission section below instead. If both still images and filming are involved, review the [photo and video release form](/photo-release-forms/video-release-form/) option.",
       ],
     },
     {
@@ -116,7 +116,7 @@ export const content: PageContent = {
       h2: "Withdrawing consent after signing",
       body: [
         "Most tier-1 privacy frameworks allow a subject to withdraw consent for future use of their photograph, even after signing a photo release form, though material already published in fixed formats may remain in circulation.",
-        "Organisations should log withdrawal requests and remove the photo from any digital library so it is not accidentally reused in a later campaign or [photography consent](/photo-release-forms/photography-consent-form/) publication.",
+        "Organisations should log withdrawal requests and remove the photo from any digital library so it is not accidentally reused in a later campaign or publication.",
       ],
     },
     {
@@ -124,6 +124,33 @@ export const content: PageContent = {
       body: [
         "A still photograph and a video recording raise slightly different consent issues, since video may capture voice, movement and extended context that a single photo does not.",
         "If your project involves filming rather than still images, use a [video release form](/photo-release-forms/video-release-form/) instead, since it addresses distribution channels such as broadcast and streaming that a photo release does not cover.",
+      ],
+    },
+    {
+      h2: "Photography permission before a session",
+      body: [
+        "A consent for photography form should be offered before a session, event, or appointment begins. It gives the subject a genuine choice about being photographed and records the purpose in plain language instead of relying on a sign at the venue entrance.",
+        "A photography permission form is especially useful for school portraits, clinic documentation, workplace headshots, and community events. Ask separately about public publication, because consent to take a photograph does not automatically grant every later usage right; a photo release form handles that broader decision.",
+      ],
+    },
+    {
+      h2: "Photography consent in schools",
+      body: [
+        "Schools commonly collect a single consent form for photographs at enrolment covering the school year, layered so parents can approve internal use while declining public website or social media use.",
+        "Photography at sports days, plays and trips should still respect any earlier opt-out, so staff need a simple way to check status before a specific shoot, not just a filing cabinet record checked once a year.",
+      ],
+      list: [
+        "Internal yearbook and classroom display use",
+        "Newsletter or printed prospectus use",
+        "Public school website use",
+        "Social media posting, addressed on the [social media photo consent form](/photo-release-forms/social-media-photo-consent-form/) page",
+      ],
+    },
+    {
+      h2: "Declining to be photographed",
+      body: [
+        "A photography consent form should make clear that declining does not affect treatment, enrolment, employment or entry to an event, since consent obtained under implied pressure is weaker consent.",
+        "Practical alternatives include seating declining attendees away from the main camera area, or issuing a visible marker such as a lanyard so photographers can identify who has opted out during a busy event.",
       ],
     },
   ],

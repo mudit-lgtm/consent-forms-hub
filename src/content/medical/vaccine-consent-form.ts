@@ -56,7 +56,7 @@ export const content: PageContent = {
   h1: "Vaccine Consent Form: Immunisation Screening, Allergy Checks and Dose Records",
   metaTitle: "Vaccine Consent Form Template — Free PDF & Word",
   metaDescription:
-    "Free vaccine consent form template with pre-vaccination screening questions, allergy checks, dose and batch record, and parental consent wording for school and workplace immunisation clinics.",
+    "Free vaccine consent form with pre-vaccination screening questions, allergy checks, dose and batch record, and parental consent wording for school clinics.",
   primaryKeyword: "vaccine consent form",
   imageAlt: "Vaccine consent form template with screening questions, allergy checks and dose and batch record fields",
   hreflang: true,
@@ -87,7 +87,7 @@ export const content: PageContent = {
       h2: "School and workplace immunisation clinics",
       body: [
         "Mass immunisation sessions run on tight schedules. The form must be quick to complete while capturing vital screening questions. It needs fields for the setting, such as a school class or workplace department.",
-        "This aids record-keeping and follow-up for the occupational health team. For school sessions, forms are usually sent home in advance, much like a [student consent form](/student-interview-consent-form/) sent ahead of a session. They are returned before the day rather than completed on the spot by the child.",
+        "This aids record-keeping and follow-up for the occupational health team. For school sessions, forms are usually sent home in advance, much like a [school trip permission slip](/travel-consent-forms/parental-consent-form-for-travel/) sent ahead of an outing. They are returned before the day rather than completed on the spot by the child.",
         "Build in a clear return deadline on covering letters. Treat a missing form as 'no consent given'. This is easier to manage than chasing permission during travel, much like [travel consent forms](/travel-consent-forms/) requirements.",
       ],
     },

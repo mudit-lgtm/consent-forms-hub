@@ -51,7 +51,7 @@ export const content: PageContent = {
   h1: "X-Ray Consent Form: Radiation Dose, Pregnancy Checks and Paediatric Imaging",
   metaTitle: "X-Ray Consent Form Template — Free PDF & Word",
   metaDescription:
-    "Free X-ray consent form template covering ionising radiation dose information, pregnancy screening, paediatric imaging safeguards and the difference between dental and medical radiograph consent.",
+    "Free X-ray consent form covering radiation dose information, pregnancy screening, paediatric imaging safeguards and dental versus medical radiograph consent.",
   primaryKeyword: "x-ray consent form",
   imageAlt: "X-ray consent form template with radiation dose, pregnancy screening and paediatric imaging fields",
   hreflang: true,
@@ -67,7 +67,7 @@ export const content: PageContent = {
       body: [
         "X-rays involve small doses of ionising radiation. This carries a tiny statistical increase in lifetime cancer risk. Referrers justify each request against the diagnostic benefit. This follows [informed medical consent](/medical-consent-forms/) best practices.",
         "The form should state that the clinician has weighed benefit against risk. Do not ask the patient to make this judgement alone. Provide honest, proportionate information. Avoid minimizing or overstating the radiation risks for routine chest X-rays.",
-        "Clear communication is as important here as it is in a [focus group interview consent form](/focus-group-interview-consent-form/) setting. It ensures participants or patients feel respected and informed about the procedures they undergo.",
+        "Clear communication is as important as the clinical detail. It ensures patients feel respected and informed about the procedures they undergo.",
       ],
     },
     {

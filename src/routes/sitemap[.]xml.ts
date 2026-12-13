@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { silos, staticPages } from "@/data/forms";
+import { LAST_UPDATED_ISO } from "@/lib/author";
 
 const BASE_URL = "https://consentforms.xyz";
 
@@ -28,19 +29,14 @@ export const Route = createFileRoute("/sitemap.xml")({
               changefreq: "monthly" as const,
               priority: "0.7",
             })),
-            ...s.guides.map((f) => ({
-              path: f.path,
-              changefreq: "monthly" as const,
-              priority: "0.6",
-            })),
           ]),
-
         ];
 
         const urls = entries.map((e) =>
           [
             `  <url>`,
             `    <loc>${BASE_URL}${e.path}</loc>`,
+            `    <lastmod>${LAST_UPDATED_ISO}</lastmod>`,
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,

@@ -49,11 +49,27 @@ function isH3SwallowedErrorBody(body: string): boolean {
  * index and consolidate into the surviving page.
  */
 const MERGED: Record<string, string> = {
+  // Earlier consolidation
   "/participant-interview-consent-form/": "/interview-consent-form-template/",
   "/simple-interview-consent-form/": "/interview-consent-form-template/",
   "/media-interview-consent-form/": "/journalism-interview-consent-form/",
   "/qualitative-interview-consent-form/": "/interview-consent-form-for-research/",
   "/online-interview-consent-form/": "/recording-interview-consent-form/",
+  // Definition / how-to guides: answered directly in search results, so folded into the pillar
+  "/what-is-an-interview-consent-form/": "/interview-consent-form/",
+  "/how-to-write-an-interview-consent-form/": "/interview-consent-form/",
+  // Near-duplicate templates merged into the stronger page
+  "/interview-consent-form-sample/": "/interview-consent-form-template/",
+  "/informed-interview-consent-form/": "/interview-consent-form-for-research/",
+  "/student-interview-consent-form/": "/dissertation-interview-consent-form/",
+  "/medical-consent-forms/patient-consent-form/": "/medical-consent-forms/general-medical-consent-form/",
+  "/medical-consent-forms/extraction-consent-form/": "/medical-consent-forms/oral-surgery-consent-form/",
+  "/photo-release-forms/photography-consent-form/": "/photo-release-forms/photo-release-form/",
+  "/waiver-forms/general-waiver-form/": "/waiver-forms/liability-waiver-form/",
+  "/waiver-forms/general-authorization-form/": "/waiver-forms/",
+  "/waiver-forms/field-trip-waiver-form/": "/travel-consent-forms/parental-consent-form-for-travel/",
+  "/hipaa-consent-forms/hipaa-compliant-consent-form/": "/hipaa-consent-forms/hipaa-authorization-form/",
+  "/travel-consent-forms/minor-travel-consent-form/": "/travel-consent-forms/child-travel-consent-form/",
 };
 
 /**
@@ -90,7 +106,8 @@ function trailingSlashRedirect(request: Request): Response | undefined {
 
 function mergedRedirect(request: Request): Response | undefined {
   const url = new URL(request.url);
-  const target = MERGED[url.pathname];
+  // Look up with a trailing slash so a slash-less legacy URL redirects in one hop.
+  const target = MERGED[url.pathname.endsWith("/") ? url.pathname : `${url.pathname}/`];
   if (!target) return;
   url.pathname = target;
   return Response.redirect(url.toString(), 301);

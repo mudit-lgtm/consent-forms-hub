@@ -109,7 +109,7 @@ export const content: PageContent = {
       body: [
         "Before signing, confirm what parental responsibility means in your jurisdiction, since it is not automatic for every parent. In the UK, a mother automatically has it; a father generally has it if married to the mother at birth.",
         "Fathers named on the birth certificate after a certain date also have it. Step-parents or guardians need a specific legal basis, such as a court order or adoption, and the consent template includes fields to record this basis clearly.",
-        "Getting this wrong matters, since signing without holding legal responsibility does not create it retroactively. A passport authority may reject an application if the legal basis is disputed, much like [informed interview consent](/informed-interview-consent-form/) where authority must be verified.",
+        "Getting this wrong matters, since signing without holding legal responsibility does not create it retroactively. A passport authority may reject an application if the legal basis is disputed, much like a [medical consent form for a minor](/medical-consent-forms/medical-consent-form-for-minor/) where authority must be verified.",
       ],
     },
     {
@@ -123,7 +123,7 @@ export const content: PageContent = {
       h2: "If a parent does not consent",
       body: [
         "A parent who refuses consent should not just withhold their signature. The applying parent may still proceed if they have sole custody, so a parent with genuine concerns should contact the passport authority directly in writing.",
-        "This applies to fears of international abduction or active custody disputes. In the US, parents can request entry into the Children's Passport Issuance Alert Program, which flags a child's name if an application is filed — a legal mechanism separate from the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) process.",
+        "This applies to fears of international abduction or active custody disputes. In the US, parents can request entry into the Children's Passport Issuance Alert Program, which flags a child's name if an application is filed — a legal mechanism separate from the [travel consent letter](/travel-consent-forms/child-travel-consent-form/) process.",
       ],
     },
     {
@@ -136,7 +136,7 @@ export const content: PageContent = {
     {
       h2: "Passport consent versus travel consent",
       body: [
-        "It is easy to conflate these, but they solve different problems. Passport consent authorises the document itself; a minor travel consent form authorises a specific journey on specific dates and is produced fresh for each trip.",
+        "It is easy to conflate these, but they solve different problems. Passport consent authorises the document itself; a [child travel consent form](/travel-consent-forms/child-travel-consent-form/) authorises a specific journey on specific dates and is produced fresh for each trip.",
         "A signed passport form is not a substitute for a travel letter. Families travelling internationally with a child should expect to need both at different stages, ensuring compliance with passport issuance and border control requirements alike.",
       ],
     },

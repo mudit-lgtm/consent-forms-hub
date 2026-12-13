@@ -55,7 +55,7 @@ export const content: PageContent = {
   h1: "Surgery Consent Form: Template and Guide to Operative Consent",
   metaTitle: "Surgery Consent Form Template — Operative Consent",
   metaDescription:
-    "Free surgery consent form template covering the procedure, anaesthesia and risk disclosure, with a guide to what makes an operation consent form valid before surgery.",
+    "Free surgery consent form covering the procedure, anaesthesia and risk disclosure, with a guide to what makes operative consent valid before surgery.",
   primaryKeyword: "surgery consent form",
   imageAlt: "Surgery consent form template with procedure, anaesthesia and risk disclosure fields",
   hreflang: true,
@@ -82,7 +82,7 @@ export const content: PageContent = {
         "Confirmation on the day — a safety check that the patient still wishes to proceed and the site is correct",
       ],
       after: [
-        "If time has passed, the discussion should be repeated as fresh consent rather than a formality, similar to how [qualitative interview consent](/interview-consent-form-for-research/) is re-confirmed when participants may change their minds over a long study.",
+        "If time has passed, the discussion should be repeated as fresh consent rather than a formality, because a patient's wishes and condition can change between the original discussion and the day of surgery.",
       ],
     },
     {
@@ -111,7 +111,7 @@ export const content: PageContent = {
       h2: "Consent for minors and adults lacking capacity",
       body: [
         "For children, a parent or legal guardian signs the surgery consent form unless the young person meets a recognised mature-minor standard. Involve the child in age-appropriate explanations for planned surgery to build trust and reduce anxiety.",
-        "For adults lacking capacity, surgery proceeds in their best interests through a documented, rigorous decision-making process, mirroring the care taken in [recording interview consent](/recording-interview-consent-form/) for vulnerable participants in research settings.",
+        "For adults lacking capacity, surgery proceeds in their best interests through a documented, rigorous decision-making process, following the same best-interests approach as [NHS consent form 4](/nhs-consent-forms/nhs-consent-form-4/).",
       ],
       subs: [
         {

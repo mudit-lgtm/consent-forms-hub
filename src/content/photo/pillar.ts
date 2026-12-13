@@ -10,10 +10,10 @@ export const content: PageContent = {
   h1: "Photo Release Form: Free Templates for Photos, Video and Models",
   metaTitle: "Photo Release Form — Free Templates | ConsentForms.xyz",
   metaDescription:
-    "A free photo release form for photographers, schools, clubs and businesses, plus guides to photography consent, video release, model release and social media consent.",
+    "A free photo release form for photographers, schools, clubs and businesses, plus video release, model release and social media consent templates.",
   lede: [
     "A photo release form is a signed document in which a subject or their guardian grants a photographer, school, business or publisher permission to use a photograph in specific ways, such as print, a website or an advertisement. It protects the person taking or publishing the image from later disputes about how a picture is used, and it gives the subject clarity on where their likeness will appear.",
-    "This silo covers five related but distinct documents: a general photo release form for usage rights, a photography consent form for being photographed at an event or clinic, a video release form for moving footage, a model release form for commercial licensing, and a social media photo consent form for platform posting. Pick the page that matches your situation below.",
+    "This silo covers four related but distinct documents: a general photo release form for usage rights and for being photographed at an event or clinic, a video release form for moving footage, a model release form for commercial licensing, and a social media photo consent form for platform posting. Pick the page that matches your situation below.",
   ],
   sections: [
     {
@@ -21,7 +21,7 @@ export const content: PageContent = {
       body: [
         "A photo release form exists because copyright in a photograph usually belongs to the photographer, but the subject's likeness is a separate right that many US states, and the UK, Canada, Australia and New Zealand, protect through privacy or publicity law.",
         "Without a signed release, publishing a recognisable photo of someone in an advert, brochure or social feed can expose a business to a complaint, even if the photographer legally owns the image file itself.",
-        "Schools, clinics, gyms and event organisers ask for a [photography consent form](/photo-release-forms/photography-consent-form/) before taking pictures at all, rather than requesting permission only after publishing them.",
+        "Schools, clinics, gyms and event organisers ask for [photography consent](/photo-release-forms/photo-release-form/) before taking pictures at all, rather than requesting permission only after publishing them.",
       ],
     },
     {
@@ -61,13 +61,12 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "The five documents covered in this silo",
+      h2: "The four documents covered in this silo",
       body: [
         "Each page below addresses a different scenario. Choosing the correct one keeps your paperwork accurate rather than stretching a general photo release form to cover every situation.",
       ],
       list: [
-        "Photo Release Form — [broad usage rights for a photograph](/photo-release-forms/photo-release-form/)",
-        "Photography Consent Form — [being photographed at an event, school or clinic](/photo-release-forms/photography-consent-form/)",
+        "Photo Release Form — [usage rights, and photography consent at an event, school or clinic](/photo-release-forms/photo-release-form/)",
         "Video Release Form — [moving footage and distribution rights](/photo-release-forms/video-release-form/)",
         "Model Release Form — [commercial licensing and stock photography](/photo-release-forms/model-release-form/)",
         "Social Media Photo Consent Form — [platform posting and children's images](/photo-release-forms/social-media-photo-consent-form/)",
@@ -117,8 +116,8 @@ export const content: PageContent = {
       a: "It depends on the jurisdiction and use. Commercial and promotional use of an identifiable person generally needs consent, while editorial or incidental crowd photography may not, depending on local privacy law.",
     },
     {
-      q: "Which of the five photo pages should I use?",
-      a: "Use the photo release form for general usage rights, photography consent for being photographed at an event, video release for footage, model release for commercial licensing, and social media consent for platform posting.",
+      q: "Which of the four photo pages should I use?",
+      a: "Use the photo release form for general usage rights and photography consent at an event, video release for footage, model release for commercial licensing, and social media consent for platform posting.",
     },
     {
       q: "Can a parent sign a photo consent form for their child?",

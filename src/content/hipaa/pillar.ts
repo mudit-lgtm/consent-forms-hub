@@ -8,12 +8,12 @@ export const content: PageContent = {
   imageAlt: "HIPAA consent form authorizing release of protected health information, signed by a patient",
   hreflang: true,
   h1: "HIPAA Consent Form: Free Templates for Authorization and Records Release",
-  metaTitle: "HIPAA Consent Form — Free Templates & Guide | ConsentForms.xyz",
+  metaTitle: "HIPAA Consent Form — Free Templates & Guide",
   metaDescription:
-    "Free HIPAA consent form templates covering authorization to disclose protected health information, medical records release and Privacy Rule compliance, plus tier-1 equivalents for the UK, Canada, Australia and NZ.",
+    "Free HIPAA consent form templates: authorization to disclose health information and medical records release, with UK, Canada, Australia and NZ notes.",
   lede: [
     "A HIPAA consent form is the document a US healthcare provider uses to get a patient's written permission before using or sharing protected health information for a purpose outside routine treatment, payment or operations. The HIPAA Privacy Rule, at 45 CFR 164.508, sets out exactly what a valid authorization to disclose protected health information must contain, and a form missing any core element is not legally valid no matter how many signatures it collects.",
-    "This silo covers three related documents: the standard HIPAA authorization form, a medical records release form for requesting your own or a relative's records, and a checklist for building a hipaa compliant consent form from scratch. Each page includes a downloadable, fillable hipaa consent form template in PDF and Word, plus the correct equivalent framework for patients outside the United States.",
+    "This silo covers two related documents: the standard HIPAA authorization form (with a checklist for building a hipaa compliant consent form from scratch) and a medical records release form for requesting your own or a relative's records. Each page includes a downloadable, fillable hipaa consent form template in PDF and Word, plus the correct equivalent framework for patients outside the United States.",
   ],
   sections: [
     {
@@ -25,14 +25,13 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "The three documents in this silo",
+      h2: "The two documents in this silo",
       body: [
         "Each page below targets a different task. Pick the one that matches what you actually need rather than adapting a generic release, since HIPAA's core-elements requirement is specific about wording.",
       ],
       list: [
-        "HIPAA Authorization Form — the core-elements document required by 45 CFR 164.508 for any non-routine disclosure",
+        "[HIPAA Authorization Form](/hipaa-consent-forms/hipaa-authorization-form/) — the core-elements document required by 45 CFR 164.508 for any non-routine disclosure, plus the checklist and defects that most often invalidate a HIPAA compliant consent form",
         "[Medical Records Release Form](/hipaa-consent-forms/medical-records-release-form/) — requesting your own or a relative's chart, with fee and turnaround expectations",
-        "[HIPAA Compliant Consent Form](/hipaa-consent-forms/hipaa-compliant-consent-form/) — the compliance checklist and the defects that most often invalidate one",
       ],
     },
     {
@@ -112,7 +111,7 @@ export const content: PageContent = {
       h2: "Choosing a fillable HIPAA consent form template",
       body: [
         "A usable hipaa consent form template should be fillable on screen, print cleanly to a hipaa consent form pdf, and already include the core elements above rather than leaving you to draft them from scratch.",
-        "Each page in this silo includes a free, downloadable template you can complete online or print, alongside guidance on the specific scenario it covers — whether that is a routine [medical release](/hipaa-consent-forms/medical-records-release-form/) or a full audit of what makes a consent form [hipaa compliant](/hipaa-consent-forms/hipaa-compliant-consent-form/).",
+        "Each page in this silo includes a free, downloadable template you can complete online or print, alongside guidance on the specific scenario it covers — whether that is a routine [medical release](/hipaa-consent-forms/medical-records-release-form/) or a full audit of what makes a consent form [hipaa compliant](/hipaa-consent-forms/hipaa-authorization-form/).",
         "For clinical consent unrelated to information sharing, see our broader [medical consent forms](/medical-consent-forms/) library, and for NHS-specific records requests in the UK, see our [NHS consent forms](/nhs-consent-forms/) guide.",
       ],
     },

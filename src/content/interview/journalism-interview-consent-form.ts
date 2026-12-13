@@ -92,7 +92,7 @@ export const content: PageContent = {
       h2: "The right to quote and the absence of copy approval",
       body: [
         "Reputable outlets do not offer interviewees the right to review stories before publication. A consent form should say this plainly. This prevents the interviewee from assuming they have editorial control.",
-        "You can offer a commitment that direct quotes will not be altered in meaning. They might be trimmed for length or tidied for readability. This is different from the extensive releases used for a [media interview consent form](/journalism-interview-consent-form/) where b-roll is involved.",
+        "You can offer a commitment that direct quotes will not be altered in meaning. They might be trimmed for length or tidied for readability. This is different from the extensive releases used for broadcast and media interviews where b-roll is involved.",
         "Some journalists offer to read back quoted material for accuracy checking only. This does not extend to the surrounding article. Say so explicitly and distinguish it clearly from copy approval on your form.",
       ],
     },

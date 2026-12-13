@@ -61,9 +61,9 @@ export const content: PageContent = {
   imageAlt: "Medical records release form used to request a patient's own or a relative's medical records",
   hreflang: true,
   h1: "Medical Records Release Form: Requesting Your Own or a Relative's Records",
-  metaTitle: "Medical Records Release Form — Free Template | ConsentForms.xyz",
+  metaTitle: "Medical Records Release Form — Free Template",
   metaDescription:
-    "Free medical records release form template for requesting your own or a family member's chart, with realistic fee and turnaround expectations and portal alternatives.",
+    "Free medical records release form for requesting your own or a family member's chart, with fee and turnaround expectations and portal alternatives.",
   lede: [
     "A medical records release form is what a patient, parent or legal representative signs to request a copy of a chart from a doctor's office or hospital, rather than to authorize sharing with a third party. It is a consent to release medical information form pointed at yourself instead of at an insurer or employer.",
     "This page covers how a medical records release form differs from a broader hipaa consent form, what fees and turnaround times to expect, when a patient portal makes the paper form unnecessary, and how to request records for a minor child or a deceased relative's estate. It includes a free release of information form you can fill online.",
@@ -77,7 +77,7 @@ export const content: PageContent = {
         "A medical records release form or consent to release medical information form is used when the patient wants their own copy to bring to a new doctor, rather than to a third party.",
         "When the goal instead is releasing information to someone else, such as an insurer or attorney, the correct document is usually the broader [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/), which carries the specific core elements the Privacy Rule requires for third-party disclosures.",
         "Many practices use one combined release of information form for both purposes, so read the recipient field carefully before assuming which category your request falls into.",
-        "If a practice's own records-release process is the bottleneck, the [HIPAA compliant consent form](/hipaa-consent-forms/hipaa-compliant-consent-form/) page covers the checklist the office's paperwork should satisfy.",
+        "If a practice's own records-release process is the bottleneck, the [HIPAA compliant consent form checklist](/hipaa-consent-forms/hipaa-authorization-form/) covers the checklist the office's paperwork should satisfy.",
       ],
     },
     {
@@ -162,7 +162,7 @@ export const content: PageContent = {
       h2: "Using the free medical records release form",
       body: [
         "The template above includes fields for the requester's relationship to the patient, the specific records wanted, delivery preference, and a place for the office to log fees and turnaround — details that generic templates often skip.",
-        "If your actual need is authorizing disclosure to an insurer, attorney or employer, use the [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/) instead, and see the [HIPAA compliant consent form](/hipaa-consent-forms/hipaa-compliant-consent-form/) checklist if you are building either document from scratch for a practice.",
+        "If your actual need is authorizing disclosure to an insurer, attorney or employer, use the [HIPAA authorization form](/hipaa-consent-forms/hipaa-authorization-form/) instead, and see the [HIPAA compliant consent form](/hipaa-consent-forms/hipaa-authorization-form/) checklist if you are building either document from scratch for a practice.",
         "For UK-specific subject access requests, see our [NHS consent forms](/nhs-consent-forms/) guide, or return to the [HIPAA & Medical Release pillar](/hipaa-consent-forms/) for the full silo.",
       ],
     },

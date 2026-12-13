@@ -64,7 +64,7 @@ export const content: PageContent = {
   crumb: "Interview consent forms",
   siloId: "interview",
   h1: "Interview Consent Form: Free Templates and Complete Guide",
-  metaTitle: "Interview Consent Form — Free Templates (PDF & Word) | ConsentForms.xyz",
+  metaTitle: "Interview Consent Form — Free Templates (PDF & Word)",
   metaDescription:
     "Free interview consent form templates in PDF and Word, plus a plain-English guide to what the form must contain, who signs it and how to store recordings.",
   primaryKeyword: "interview consent form",
@@ -80,7 +80,7 @@ export const content: PageContent = {
       h2: "What an interview consent form is",
       body: [
         "A consent form is not a contract that transfers ownership of someone's story. It is a record of an informed decision. The participant reads what you plan to do, decides whether they are comfortable, and signs to say so.",
-        "If your form does not give enough information, it is not really consent. It is just a signature. This distinction matters because most form failures are not about missing signatures. They are about misunderstandings of [what is an interview consent form](/what-is-an-interview-consent-form/).",
+        "If your form does not give enough information, it is not really consent. It is just a signature. This distinction matters because most form failures are not about missing signatures. They are about misunderstandings of what the form is for.",
         "Disputes often arise because the person did not realise their name would be printed. They might not have known the audio would be published. A form written in plain language prevents these arguments before they start.",
       ],
     },
@@ -88,7 +88,7 @@ export const content: PageContent = {
       h2: "When you need one",
       body: [
         "You need a signed form whenever an interview will be recorded or published. It is also required when you hold data about an identifiable person. This applies to almost every research session or broadcast interview.",
-        "Knowing [how to write an interview consent form](/how-to-write-an-interview-consent-form/) is a vital skill for modern researchers. Like [medical consent forms](/medical-consent-forms/), these documents ensure legal and ethical compliance across different sectors.",
+        "Knowing how to write a clear consent form is a vital skill for modern researchers. Like [medical consent forms](/medical-consent-forms/), these documents ensure legal and ethical compliance across different sectors.",
       ],
       list: [
         "Academic research, including undergraduate projects and funded studies",
@@ -160,7 +160,7 @@ export const content: PageContent = {
         "The general template works for most situations. However, specialised pages adjust wording for specific contexts. Start from the closest match rather than editing the general form heavily.",
       ],
       list: [
-        "Research and academia: research consent form, IRB, qualitative research consent form, and student versions",
+        "Research and academia: research consent form, IRB, qualitative research consent form, dissertation and student versions",
         "Publishing and media: journalism, podcast, media and video versions",
         "Format and method: recording, online interview and simple one-page versions",
         "Product research: the UX interview version for session recording",

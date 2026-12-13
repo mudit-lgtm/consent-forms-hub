@@ -47,13 +47,13 @@ export const content: PageContent = {
   h1: "Root Canal Consent Form: Template for Endodontic Treatment",
   metaTitle: "Root Canal Consent Form Template | Endodontic Treatment",
   metaDescription:
-    "Free root canal consent form template covering endodontic treatment risks, alternatives to extraction, retreatment and the crown or restoration needed afterwards.",
+    "Free root canal consent form covering endodontic treatment risks, alternatives to extraction, retreatment and the crown or restoration needed afterwards.",
   primaryKeyword: "root canal consent form",
   imageAlt: "Root canal consent form template covering endodontic treatment risks and alternatives",
   hreflang: true,
   lede: [
     "A root canal consent form needs to do more than list a procedure name, because most patients arrive at endodontic treatment already anxious about pain and uncertain whether the tooth can really be saved. Clear informed consent for root canal treatment should walk through why the tooth is infected or inflamed, what the alternative of extraction would mean, and what can go wrong during the procedure itself.",
-    "This page sets out a root canal consent form template built specifically for endodontic treatment, distinct from the risks that apply to [tooth extraction](/medical-consent-forms/extraction-consent-form/) or wider [dental treatment](/medical-consent-forms/dental-treatment-consent-form/) generally.",
+    "This page sets out a root canal consent form template built specifically for endodontic treatment, distinct from the risks that apply to [tooth extraction](/medical-consent-forms/oral-surgery-consent-form/) or wider [dental treatment](/medical-consent-forms/dental-treatment-consent-form/) generally.",
   ],
   templates: [template],
   sections: [

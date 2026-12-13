@@ -52,10 +52,10 @@ export const content: PageContent = {
   primaryKeyword: "liability waiver form",
   imageAlt: "Liability waiver form being reviewed and signed before a high-risk activity",
   hreflang: true,
-  h1: "Liability Waiver Form: Assumption of Risk and Its Legal Limits",
-  metaTitle: "Liability Waiver Form Template (Free) | ConsentForms.xyz",
+  h1: "Liability Waiver Form: General Release, Assumption of Risk and Legal Limits",
+  metaTitle: "Liability Waiver Form Template (Free)",
   metaDescription:
-    "A free liability waiver form for higher-risk activities, covering assumption of risk, negligence carve-outs and enforceability across US, UK, Canadian, Australian and NZ law.",
+    "Free liability waiver form for events, volunteering and higher-risk activities: assumption of risk, negligence carve-outs and enforceability by country.",
   lede: [
     "A liability waiver form asks a participant to formally assume the inherent risks of a higher-risk activity and to release the organiser from claims of ordinary negligence before those risks materialise. It is the strongest form of release form covered in this silo, but it is not absolute in any of the five tier-1 markets discussed here.",
     "This page explains what an assumption of risk clause should say, why every liability waiver form has enforceability limits, and how the rules differ between the US, UK, Canada, Australia and New Zealand.",
@@ -66,7 +66,7 @@ export const content: PageContent = {
     {
       h2: "What makes a liability waiver form different from a general release",
       body: [
-        "A liability waiver form is used for activities with meaningfully higher injury risk, such as climbing, watersports, motorsports or adventure tourism, where a [general waiver form](/waiver-forms/general-waiver-form/) would understate the danger.",
+        "A liability waiver form is used for activities with meaningfully higher injury risk, such as climbing, watersports, motorsports or adventure tourism, where a generic release would understate the danger.",
         "It goes further by requiring the participant to explicitly assume named risks, rather than simply acknowledging that risk exists, which makes the release form more specific and more defensible if challenged.",
       ],
     },
@@ -132,8 +132,22 @@ export const content: PageContent = {
     {
       h2: "Pairing a liability waiver with other documents",
       body: [
-        "For events involving minors, pair this document with the [field trip waiver form](/waiver-forms/field-trip-waiver-form/) structure or a dedicated parental consent section, since a liability waiver form alone is unlikely to bind a child's own future claim.",
+        "For events involving minors, pair this document with the [parental consent form for school trips](/travel-consent-forms/parental-consent-form-for-travel/) structure or a dedicated parental consent section, since a liability waiver form alone is unlikely to bind a child's own future claim.",
         "Activities involving image capture should use a separate [photo release form](/photo-release-forms/), and any on-site medical treatment authorisation should reference our [medical consent forms](/medical-consent-forms/) guidance rather than being folded into the liability release.",
+      ],
+    },
+    {
+      h2: "Volunteer work and one-off events",
+      body: [
+        "Volunteer coordinators often need a general authorization form covering both a liability release and basic emergency contact information, since volunteers may work with tools, vehicles or physical labour.",
+        "This differs from an authorization form used for medical or data purposes (see [HIPAA authorization](/hipaa-consent-forms/hipaa-authorization-form/)); a volunteer waiver focuses on activity risk rather than information sharing, so keep the two documents separate.",
+      ],
+    },
+    {
+      h2: "Common mistakes with a waiver form",
+      body: [
+        "The most common error is copying generic wording without describing the actual activity, which courts in every tier-1 market view unfavourably when assessing whether a participant understood the risk.",
+        "Another common mistake is collecting signatures after the activity begins rather than before, which can undermine the argument that consent was informed and voluntary.",
       ],
     },
   ],

@@ -45,10 +45,10 @@ export const content: PageContent = {
   path: "/medical-consent-forms/general-medical-consent-form/",
   crumb: "General medical consent form",
   siloId: "medical",
-  h1: "General Medical Consent Form: Template for Routine Examination and Treatment",
-  metaTitle: "General Medical Consent Form Template | Free Download",
+  h1: "General Medical & Patient Consent Form: Routine Examination and Treatment",
+  metaTitle: "General Medical & Patient Consent Form Template",
   metaDescription:
-    "Free general medical consent form template covering routine examination and treatment, plus guidance on scope, wording, and the medical consent form for a minor.",
+    "Free general medical and patient consent form covering routine examination, treatment, patient rights and communication, with guidance on scope and wording.",
   primaryKeyword: "general medical consent form",
   imageAlt: "General medical consent form template showing scope of treatment and signature fields",
   hreflang: true,
@@ -93,7 +93,7 @@ export const content: PageContent = {
       h2: "Wording the scope of consent clearly",
       body: [
         "The most important line on a general form states what it covers. Vague language such as 'consent to treatment as required' invites disputes; be concrete about the visit and the presenting problem.",
-        "Instead of 'I consent to treatment', write 'I consent to examination and the treatment of [specific problem]'. This produces the same kind of clarity as a [simple interview consent](/interview-consent-form-template/) form for the patient and clinician alike.",
+        "Instead of 'I consent to treatment', write 'I consent to examination and the treatment of [specific problem]'. This gives the patient and clinician the same, specific understanding of what was agreed.",
         "Treat each new problem as requiring its own fresh confirmation. Even under a broad structure, specifics matter, and the form should state explicitly that surgery and higher-risk procedures are excluded.",
       ],
     },
@@ -142,6 +142,29 @@ export const content: PageContent = {
       body: [
         "A form signed at registration does not stay valid indefinitely. Treat it as a baseline understanding of routine care, and confirm consent afresh, verbally and in notes, for anything new or unusual.",
         "This matters if the patient's circumstances have changed, or if the proposed care carries new risks. Regular updates keep the medical consent forms on file accurate and legally sound.",
+      ],
+    },
+    {
+      h2: "Patient rights that belong on the form",
+      body: [
+        "A patient consent form should always make certain rights explicit, rather than assuming the patient already knows them from a leaflet in the waiting room.",
+      ],
+      list: [
+        "The right to ask questions before agreeing to any treatment",
+        "The right to refuse treatment or withdraw consent at any time",
+        "The right to seek a second opinion",
+        "The right to understand how personal health information will be used and shared",
+        "The right to know how to raise a complaint or concern",
+      ],
+      after: [
+        "Presenting these clearly protects the practice as much as the patient, since it demonstrates that consent was informed rather than assumed.",
+      ],
+    },
+    {
+      h2: "Covering communication and financial matters",
+      body: [
+        "Because this form is often the only document a patient signs before ongoing care begins, it is a practical place to record communication preferences and fee or cancellation policies.",
+        "Keep these administrative acknowledgements visually separate from the clinical consent section, so patients are not confused about what they are agreeing to for treatment versus billing.",
       ],
     },
   ],

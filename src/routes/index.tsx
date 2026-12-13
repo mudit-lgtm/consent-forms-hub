@@ -47,9 +47,9 @@ const faqs: Faq[] = [
 export const Route = createFileRoute("/")({
   head: () =>
     buildHead({
-      title: "Free Consent Form Templates — Research, Medical, Travel & NHS",
+      title: "Free Consent Form Templates — Research, Medical, Travel",
       description:
-        "Download free consent form templates for interviews, research, medical treatment, child travel, NHS care, photo and video releases, liability waivers and HIPAA medical records releases. No signup, instant PDF and Word download.",
+        "Free consent form templates for interviews, research, medical, child travel, NHS, photo release, waiver and HIPAA. No signup, instant PDF and Word.",
       path: "/",
       faqs,
       howTo: true,
@@ -122,7 +122,7 @@ const inclusions = [
   },
 ];
 
-export default function Home() {
+function Home() {
   return (
     <>
       {/* Hero */}
@@ -133,14 +133,15 @@ export default function Home() {
           <p className="inline-flex items-center gap-2 rounded-full border border-ink-border bg-white/5 px-3.5 py-1.5 text-xs font-medium tracking-wide text-ink-muted uppercase">
             <Sparkles className="size-3.5" /> {allForms.length} templates · {silos.length} categories · PDF &amp; Word
           </p>
-          <h1 className="mt-6 max-w-3xl font-display text-5xl leading-[1.05] sm:text-7xl">
-            Consent Forms.
-            <span className="block text-ink-muted">Free to create, fill &amp; download.</span>
+          <h1 className="mt-6 max-w-4xl font-display text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">
+            Free Consent Form Templates
+            <span className="block text-ink-muted">for Research, Medical, Travel &amp; More</span>
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">
             Ready-to-use consent form templates for research and interviews, medical treatment,
-            child travel, NHS care, photo and video releases, liability waivers and HIPAA medical records releases. Written from scratch, structured the way ethics committees
-            and clinics expect — and free forever.
+            child travel, NHS care, photo and video releases, liability waivers and HIPAA medical
+            records releases. Fill them in online or download a PDF or Word copy — free, with no
+            signup.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <AppLink
@@ -173,7 +174,7 @@ export default function Home() {
       {/* Category grid */}
       <section className="mx-auto max-w-7xl px-4 py-20">
         <p className="text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
-          {silos.length} silos
+          {silos.length} categories
         </p>
         <h2 className="mt-3 font-display text-4xl">Browse consent forms by category</h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">
@@ -199,7 +200,7 @@ export default function Home() {
                   {s.tagline}
                 </span>
                 <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                  {s.forms.length + s.guides.length} pages
+                  {s.forms.length} templates
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                 </span>
               </AppLink>
@@ -275,13 +276,13 @@ export default function Home() {
               to="/interview-consent-form-template/"
               className="cta inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground"
             >
-              <FileText className="size-4" /> Get the PDF
+              <FileText className="size-4" /> Get the free template
             </AppLink>
             <AppLink
-              to="/interview-consent-form-template/"
+              to="/interview-consent-form/"
               className="inline-flex items-center gap-2 rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold"
             >
-              <FileType2 className="size-4" /> Get the Word file
+              <FileType2 className="size-4" /> Read the guide
             </AppLink>
           </div>
         </div>
@@ -315,10 +316,10 @@ export default function Home() {
               </p>
             </div>
             <AppLink
-              to="/what-is-an-interview-consent-form/"
+              to="/interview-consent-form/"
               className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
             >
-              Read the full explainer <ArrowRight className="size-4" />
+              Read the interview consent form guide <ArrowRight className="size-4" />
             </AppLink>
           </div>
 
@@ -394,16 +395,28 @@ export default function Home() {
             Open the full index <ArrowRight className="size-4" />
           </AppLink>
         </div>
-        <div className="mt-8 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          {allForms.map((f) => (
-            <AppLink
-              key={f.path}
-              to={f.path}
-              className="flex items-center gap-2.5 rounded-xl border border-border bg-card px-4 py-3 text-sm transition-colors hover:border-primary/40 hover:bg-secondary"
-            >
-              <ShieldCheck className="size-4 shrink-0 text-primary" />
-              <span className="leading-snug">{f.name}</span>
-            </AppLink>
+        <div className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          {silos.map((silo) => (
+            <div key={silo.id}>
+              <h3 className="border-b border-border pb-2 font-display text-xl">
+                <AppLink to={silo.pillarPath} className="hover:text-primary hover:underline">
+                  {silo.name}
+                </AppLink>
+              </h3>
+              <ul className="mt-3 space-y-1.5">
+                {silo.forms.map((f) => (
+                  <li key={f.path}>
+                    <AppLink
+                      to={f.path}
+                      className="flex items-center gap-2 py-1 text-sm hover:text-primary hover:underline"
+                    >
+                      <ShieldCheck className="size-4 shrink-0 text-primary" />
+                      <span className="leading-snug">{f.name}</span>
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </section>
@@ -427,58 +440,94 @@ export default function Home() {
             start and no watermark on the output. The whole document is generated inside your
             browser, which also means nothing you type is transmitted to us.
           </p>
-          <p>
-            We bring the four categories people search for most into a single place: interview and
-            research consent, medical and patient consent, travel and minor consent, and the UK NHS
-            consent form family. Each template comes with a plain-English explanation of what the
-            form is for, when it should be signed, and the mistakes that most often make a consent
-            record worthless — because a signature on the wrong form protects nobody.
-          </p>
 
           <h2>Every Consent Form You Might Need</h2>
 
-          <h3>Interview &amp; Research Consent</h3>
+          <h3>
+            <AppLink to="/interview-consent-form/">Interview &amp; Research Consent</AppLink>
+          </h3>
           <p>
             An <strong>interview consent form</strong> records that a participant understood the
             purpose of your study and agreed to take part voluntarily. Whether you need a general{" "}
-            <strong>research consent form</strong> for an ethics submission, a{" "}
-            <strong>qualitative interview consent form</strong> for semi-structured fieldwork, or a
-            focus group version that addresses shared confidentiality, our interview silo covers
-            twenty variants — including IRB-ready wording, dissertation forms with supervisor
-            details, journalism release forms and standalone recording permissions.
+            <AppLink to="/interview-consent-form-for-research/">research consent form</AppLink> for
+            an ethics submission, an{" "}
+            <AppLink to="/irb-interview-consent-form/">IRB-ready form</AppLink>, a{" "}
+            <strong>qualitative interview consent form</strong> for semi-structured fieldwork, or a{" "}
+            <AppLink to="/focus-group-interview-consent-form/">focus group version</AppLink> that
+            addresses shared confidentiality, the interview category covers{" "}
+            {silos[0].forms.length} variants — including dissertation forms with supervisor
+            details, journalism and podcast releases and standalone recording permissions.
           </p>
 
-          <h3>Medical &amp; Patient Consent</h3>
+          <h3>
+            <AppLink to="/medical-consent-forms/">Medical &amp; Patient Consent</AppLink>
+          </h3>
           <p>
             A <strong>medical consent form</strong> documents that a patient was told what a
             procedure involves, what the realistic risks are, and what the alternatives were before
-            they agreed. Our <strong>patient consent form</strong> templates span routine
-            examination and treatment, a detailed <strong>surgery consent form</strong> covering
-            anaesthesia and possible additional procedures, plus dedicated versions for dental
-            treatment, vaccination, blood transfusion and diagnostic X-rays with pregnancy screening
-            questions built in.
+            they agreed. Our <strong>patient consent form</strong> templates span the{" "}
+            <AppLink to="/medical-consent-forms/general-medical-consent-form/">
+              general medical consent form
+            </AppLink>
+            , a detailed{" "}
+            <AppLink to="/medical-consent-forms/surgery-consent-form/">surgery consent form</AppLink>{" "}
+            covering anaesthesia and possible additional procedures, plus dedicated versions for
+            dental treatment, vaccination, blood transfusion, endoscopy and diagnostic X-rays with
+            pregnancy screening questions built in.
           </p>
 
-          <h3>Travel &amp; Minor Consent</h3>
+          <h3>
+            <AppLink to="/travel-consent-forms/">Travel &amp; Minor Consent</AppLink>
+          </h3>
           <p>
             A <strong>child travel consent form</strong> is the letter border officers ask for when
-            a child crosses a frontier without both legal parents present. We publish a{" "}
-            <strong>minor travel consent form</strong> for the one-parent case, a version for
-            children travelling with a relative or group leader, a general{" "}
-            <strong>parental consent form for travel</strong> that also authorises emergency medical
-            treatment, and a passport application consent letter for the non-applying parent — each
-            with the identity and itinerary fields officials expect.
+            a child crosses a frontier without both legal parents present. The{" "}
+            <AppLink to="/travel-consent-forms/child-travel-consent-form/">
+              child and minor travel consent form
+            </AppLink>{" "}
+            covers one parent, neither parent or another adult travelling. We also publish a{" "}
+            <AppLink to="/travel-consent-forms/parental-consent-form-for-travel/">
+              parental consent form for travel
+            </AppLink>{" "}
+            for school and field trips with emergency medical authorisation, and a passport consent
+            letter for the non-applying parent.
           </p>
 
-          <h3>NHS Consent Forms (UK)</h3>
+          <h3>
+            <AppLink to="/nhs-consent-forms/">NHS Consent Forms (UK)</AppLink>
+          </h3>
           <p>
             UK healthcare uses a numbered family of consent documents. Our{" "}
-            <strong>NHS consent form 1</strong> template covers an adult consenting for themselves,
-            form 2 covers parental consent for a child, form 3 covers minor procedures where the
-            patient stays conscious, and form 4 covers best-interests decisions for adults lacking
-            capacity under the Mental Capacity Act. Each <strong>NHS consent form template</strong>{" "}
-            is an original, reusable <strong>consent to treatment form</strong> modelled on standard
-            UK structure — not a copy of any individual trust's paperwork.
+            <AppLink to="/nhs-consent-forms/nhs-consent-form-1/">NHS consent form 1</AppLink>{" "}
+            template covers an adult consenting for themselves, form 2 covers parental consent for
+            a child, form 3 covers minor procedures where the patient stays conscious, and form 4
+            covers best-interests decisions for adults lacking capacity under the Mental Capacity
+            Act. Each <strong>NHS consent form template</strong> is an original, reusable{" "}
+            <strong>consent to treatment form</strong> modelled on standard UK structure — not a
+            copy of any individual trust's paperwork.
+          </p>
+
+          <h3>
+            <AppLink to="/photo-release-forms/">Photo &amp; Video Release</AppLink>,{" "}
+            <AppLink to="/waiver-forms/">Waiver</AppLink> and{" "}
+            <AppLink to="/hipaa-consent-forms/">HIPAA</AppLink> Forms
+          </h3>
+          <p>
+            Beyond consent to treatment or interview, we publish a{" "}
+            <AppLink to="/photo-release-forms/photo-release-form/">photo release form</AppLink>,{" "}
+            <AppLink to="/photo-release-forms/model-release-form/">model release</AppLink> and{" "}
+            <AppLink to="/photo-release-forms/video-release-form/">video release form</AppLink>, a{" "}
+            <AppLink to="/waiver-forms/liability-waiver-form/">liability waiver form</AppLink> and{" "}
+            <AppLink to="/waiver-forms/sports-waiver-form/">sports waiver</AppLink> for activity
+            providers, and a{" "}
+            <AppLink to="/hipaa-consent-forms/hipaa-authorization-form/">
+              HIPAA authorization form
+            </AppLink>{" "}
+            with a{" "}
+            <AppLink to="/hipaa-consent-forms/medical-records-release-form/">
+              medical records release form
+            </AppLink>{" "}
+            for US practices.
           </p>
 
           <h2>Built for Researchers, Parents, Clinics, and Individuals</h2>

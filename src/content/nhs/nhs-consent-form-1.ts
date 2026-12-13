@@ -58,7 +58,7 @@ export const content: PageContent = {
   h1: "NHS Consent Form 1: Adult Patient Agreement to Treatment",
   metaTitle: "NHS Consent Form 1 Template — Free PDF & Word",
   metaDescription:
-    "Free NHS consent form 1 template in PDF and Word. Patient agreement to investigation or treatment where consciousness is impaired, with risks, extra procedures and sign-off.",
+    "Free NHS consent form 1 in PDF and Word: patient agreement to investigation or treatment, with risks, extra procedures and sign-off.",
   primaryKeyword: "NHS consent form 1",
   imageAlt: "NHS consent form 1 template for adult patient agreement to investigation or treatment",
   hreflang: true,

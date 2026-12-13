@@ -50,7 +50,7 @@ export const content: PageContent = {
   h1: "NHS Consent Form 3: Procedures Where You Stay Conscious",
   metaTitle: "NHS Consent Form 3 Template — Free PDF & Word",
   metaDescription:
-    "Free NHS consent form 3 template in PDF and Word. Patient or parental agreement for minor procedures where consciousness is not impaired, with risks and sign-off fields.",
+    "Free NHS consent form 3 in PDF and Word: patient or parental agreement for minor procedures where consciousness is not impaired, with risks and sign-off.",
   primaryKeyword: "NHS consent form 3",
   imageAlt: "NHS consent form 3 template for procedures where the patient's consciousness is not impaired",
   hreflang: true,

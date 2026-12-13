@@ -54,7 +54,7 @@ export const content: PageContent = {
   h1: "Blood Transfusion Consent Form: Risks, Alternatives and Advance Refusal",
   metaTitle: "Blood Transfusion Consent Form Template — Free PDF & Word",
   metaDescription:
-    "Free blood transfusion consent form template covering blood products, transfusion risks, cell salvage alternatives and advance refusal of blood products, including for Jehovah's Witness patients.",
+    "Free blood transfusion consent form covering blood products, risks, cell salvage alternatives and advance refusal, including for Jehovah's Witness patients.",
   primaryKeyword: "blood transfusion consent form",
   imageAlt: "Blood transfusion consent form template with blood product, risk disclosure and advance refusal fields",
   hreflang: true,
@@ -70,7 +70,7 @@ export const content: PageContent = {
       body: [
         "Whole blood is rarely transfused these days. Patients more commonly receive separated components. These include red cells, platelets, plasma or cryoprecipitate. Each has a different clinical purpose and risk profile.",
         "A [medical consent form](/medical-consent-forms/) that only says 'blood transfusion' without naming the specific product obscures exactly what is being agreed to. This matters enormously for patients with religious or personal objections to specific fractions.",
-        "List the product or products proposed explicitly. Where a patient has specific preferences, record those by product. This is better than a single blanket yes or no. Proper documentation ensures [informed interview consent](/informed-interview-consent-form/) principles are followed.",
+        "List the product or products proposed explicitly. Where a patient has specific preferences, record those by product. This is better than a single blanket yes or no. Proper documentation ensures [informed consent](/medical-consent-forms/general-medical-consent-form/) principles are followed.",
       ],
     },
     {

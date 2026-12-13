@@ -52,7 +52,7 @@ export const content: PageContent = {
   h1: "Medical Consent Form Templates and a Complete Guide",
   metaTitle: "Medical Consent Form — Free Templates (PDF & Word)",
   metaDescription:
-    "Free medical consent form templates in PDF and Word, plus a guide to valid consent, who can sign, capacity, and record-keeping across the US, UK, Canada and Australia.",
+    "Free medical consent form templates in PDF and Word, plus a guide to valid consent, who can sign, capacity and record-keeping.",
   primaryKeyword: "medical consent form",
   imageAlt: "Medical consent form template with patient signature and clinician sign-off fields",
   hreflang: true,
@@ -148,7 +148,7 @@ export const content: PageContent = {
       h2: "Refusal is a decision that must be recorded",
       body: [
         "An adult with capacity has the right to refuse treatment, including life-sustaining care. A refusal should be documented with the same care as a completed medical consent form, noting what was explained and the risks of refusing.",
-        "Confirming that the patient understood those risks is essential. Do not treat a refusal as a gap in the paperwork — it is a specific choice that deserves a clear, [informed interview consent](/informed-interview-consent-form/) style record.",
+        "Confirming that the patient understood those risks is essential. Do not treat a refusal as a gap in the paperwork — it is a specific choice that deserves a clear, [informed consent](/medical-consent-forms/general-medical-consent-form/) style record.",
       ],
     },
     {

@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { AppLink } from "./AppLink";
-import { silos } from "@/data/forms";
+import { silos, popularForms } from "@/data/forms";
 import { AUTHOR } from "@/lib/author";
 
 const LEGAL = [
@@ -12,15 +12,15 @@ const LEGAL = [
 ];
 
 /**
- * Deliberately condensed: one link per category plus a browse-all link. The
- * per-category template lists live on each category hub, not in a sitewide
- * mega-footer repeated on every page.
+ * Sitewide link equity: every category hub plus the most-used templates are
+ * linked from every page. Full per-category lists live on the hubs and on
+ * /all-consent-forms/, not in a mega-footer.
  */
 export function Footer() {
   return (
     <footer className="mt-24 bg-ink text-ink-foreground">
       <div className="mx-auto max-w-7xl px-4 py-14">
-        <div className="grid gap-x-10 gap-y-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,2fr)]">
+        <div className="grid gap-x-10 gap-y-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,2.6fr)]">
           <div>
             <span className="flex items-center gap-2.5">
               <img
@@ -57,7 +57,7 @@ export function Footer() {
             </AppLink>
           </div>
 
-          <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
+          <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-[1fr_1.3fr_1fr]">
             <div>
               <p className="text-xs font-semibold tracking-[0.14em] uppercase">Categories</p>
               <ul className="mt-4 space-y-2.5">
@@ -68,6 +68,21 @@ export function Footer() {
                       className="text-sm text-ink-muted transition-colors hover:text-ink-foreground"
                     >
                       {s.navLabel}
+                    </AppLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className="text-xs font-semibold tracking-[0.14em] uppercase">Popular templates</p>
+              <ul className="mt-4 space-y-2.5">
+                {popularForms.map((f) => (
+                  <li key={f.path}>
+                    <AppLink
+                      to={f.path}
+                      className="text-sm text-ink-muted transition-colors hover:text-ink-foreground"
+                    >
+                      {f.name}
                     </AppLink>
                   </li>
                 ))}

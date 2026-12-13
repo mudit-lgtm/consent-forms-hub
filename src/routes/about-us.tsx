@@ -9,7 +9,7 @@ export const Route = createFileRoute("/about-us")({
     buildHead({
       title: "About Consent Forms — Publisher Mudit Agarwal",
       description:
-        "Consent Forms is published by Mudit Agarwal, a digital marketing expert with 8 years' experience. Free, originally written consent form templates checked against official sources.",
+        "Consent Forms is published by Mudit Agarwal. Free, originally written consent form templates, checked against official sources.",
       path: "/about-us/",
       breadcrumbs: [
         { name: "Home", path: "/" },

@@ -45,10 +45,10 @@ export const content: PageContent = {
   path: "/medical-consent-forms/oral-surgery-consent-form/",
   crumb: "Oral surgery consent form",
   siloId: "medical",
-  h1: "Oral Surgery Consent Form: Template for Wisdom Teeth, Implants and Jaw Surgery",
-  metaTitle: "Oral Surgery Consent Form Template | Implants & Jaw Surgery",
+  h1: "Oral Surgery & Tooth Extraction Consent Form: Wisdom Teeth, Implants, Jaw Surgery",
+  metaTitle: "Oral Surgery & Tooth Extraction Consent Form",
   metaDescription:
-    "Free oral surgery consent form template covering wisdom tooth removal, dental implants and jaw surgery, with nerve injury risk, sedation consent and recovery guidance.",
+    "Free oral surgery and tooth extraction consent form covering wisdom teeth, implants and jaw surgery, with nerve injury risk, sedation and recovery guidance.",
   primaryKeyword: "oral surgery consent form",
   imageAlt: "Oral surgery consent form template covering wisdom teeth, implants and jaw surgery",
   hreflang: true,
@@ -128,6 +128,30 @@ export const content: PageContent = {
             "The Dental Board of Australia and, for hospital-based cases, state health department policies require separate documented consent for sedation or general anaesthesia in oral surgery.",
           ],
         },
+      ],
+    },
+    {
+      h2: "Simple versus surgical extraction consent",
+      body: [
+        "A simple extraction removes a visible tooth using forceps and elevators, while a surgical extraction involves cutting gum tissue or removing bone to access a tooth that is impacted or broken below the gumline. The risk profile differs enough that a tooth extraction consent form should specify which type applies.",
+      ],
+      list: [
+        "Simple extraction: typically local anaesthetic only, shorter recovery, lower complication rate",
+        "Surgical extraction: may involve incision, bone removal or tooth sectioning, longer recovery, higher risk of swelling and nerve involvement",
+      ],
+    },
+    {
+      h2: "Nerve injury risk in lower wisdom tooth and molar extraction",
+      body: [
+        "Lower wisdom teeth and lower molars sit close to the inferior alveolar and lingual nerves, and extraction in this area carries a recognised risk of altered sensation. This risk should be disclosed specifically, matching the standard expected for oral surgery generally.",
+        "Where imaging shows a tooth root is close to the nerve canal, this should be discussed directly with the patient before they decide whether to proceed.",
+      ],
+    },
+    {
+      h2: "Tooth replacement options and alternatives to extraction",
+      body: [
+        "Before agreeing to extraction, a patient should be told whether [root canal treatment](/medical-consent-forms/root-canal-consent-form/) could save the tooth instead, and what replacing an extracted tooth would involve if they choose removal.",
+        "A gap left by extraction can shift neighbouring teeth over time, so replacement options such as a bridge, implant or partial denture should be mentioned even if the patient decides not to pursue one immediately.",
       ],
     },
   ],

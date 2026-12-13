@@ -9,7 +9,7 @@ export const Route = createFileRoute("/terms-of-use")({
     buildHead({
       title: "Terms of Use — Consent Forms Templates",
       description:
-        "The terms covering use of Consent Forms templates: permitted use, no legal or medical advice, accuracy, intellectual property, liability limits and governing terms.",
+        "Terms for using Consent Forms templates: permitted use, no legal or medical advice, accuracy, intellectual property and liability limits.",
       path: "/terms-of-use/",
       breadcrumbs: [
         { name: "Home", path: "/" },

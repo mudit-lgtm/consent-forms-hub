@@ -5,12 +5,12 @@ import { relatedFor, siloById, type SiloId } from "@/data/forms";
 import { siloTint } from "@/lib/silo-style";
 
 export function RelatedForms({ path, siloId }: { path: string; siloId: SiloId }) {
-  const related = relatedFor(path, siloId).slice(0, 3);
+  const related = relatedFor(path, siloId);
 
   return (
     <section className="mt-14">
       <h2 className="font-display text-3xl">Related Consent Forms</h2>
-      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-6 grid gap-5 sm:grid-cols-2">
         {related.map((f) => (
           <AppLink
             key={f.path}
@@ -23,7 +23,7 @@ export function RelatedForms({ path, siloId }: { path: string; siloId: SiloId })
               {f.blurb}
             </span>
             <span className="mt-3 flex items-center gap-1 text-xs font-semibold text-primary">
-              {f.siloId !== siloId ? siloById[f.siloId].navLabel : "View template"}
+              {f.siloId !== siloId ? siloById[f.siloId].navLabel : f.path === siloById[f.siloId].pillarPath ? "View category" : "View template"}
               <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
             </span>
           </AppLink>

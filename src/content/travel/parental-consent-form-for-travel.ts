@@ -54,10 +54,10 @@ export const content: PageContent = {
   primaryKeyword: "parental consent form for travel",
   imageAlt: "Parental consent form for travel signed for a school trip abroad",
   hreflang: true,
-  h1: "Parental Consent Form for Travel: School Trips, Camps and Group Tours",
-  metaTitle: "Parental Consent Form for Travel (School Trips) | ConsentForms.xyz",
+  h1: "Parental Consent Form for Travel: School Trips, Field Trips, Camps and Tours",
+  metaTitle: "Parental Consent Form for School & Field Trips",
   metaDescription:
-    "A free parental consent form for travel on school trips, camps and sports tours, covering emergency medical authorisation and US, UK, Canadian and Australian expectations.",
+    "Free parental consent form for school trips, field trips, camps and sports tours, with emergency medical authorisation and supervision expectations.",
   lede: [
     "When a child travels as part of an organised group — a school trip abroad, a residential camp, a sports tour, a scout expedition — a parental consent form for travel needs to cover far more than a simple letter allowing a child to cross a border. Parents are trusting an organisation with day-to-day care of their child for days or weeks at a time, often in a different country, so the form must cover supervision, medical emergencies, known health needs, and who can decide if a parent cannot be reached.",
     "This page sets out a parental consent form built specifically for organised group travel run by schools and clubs, rather than for a child travelling independently with one parent or a non-parent companion. It focuses on the organiser's responsibilities, emergency medical authorisation, and the supervision arrangements parents are agreeing to.",
@@ -121,13 +121,13 @@ export const content: PageContent = {
       body: [
         "Collect allergies, current medication and dosing instructions. Trip leaders are not medical professionals but must act sensibly, and accurate information is vital if they must talk to a doctor or pharmacist.",
         "Ask about health insurance details up front, since many countries expect proof of cover for non-emergency cases. Chasing this after an incident wastes time that a stressed trip leader does not have.",
-        "Provide a dedicated line for treatments to be avoided, common for religious or medical reasons. This follows [informed interview consent](/informed-interview-consent-form/) principles of transparency, so leaders can find the instruction quickly under pressure.",
+        "Provide a dedicated line for treatments to be avoided, common for religious or medical reasons. This follows [informed-consent](/medical-consent-forms/medical-consent-form-for-minor/) principles of transparency, so leaders can find the instruction quickly under pressure.",
       ],
     },
     {
       h2: "Supervision and conduct expectations",
       body: [
-        "Parents agree to a specific level of supervision when they sign. State the adult-to-child ratio clearly alongside any [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) already collected, and describe any unsupervised free time allowed for older students.",
+        "Parents agree to a specific level of supervision when they sign. State the adult-to-child ratio clearly alongside any [child travel consent form](/travel-consent-forms/child-travel-consent-form/) already collected, and describe any unsupervised free time allowed for older students.",
         "Explain what the code of conduct expects of the children so informed decisions prevent surprises once the trip has started, protecting the organisation by documenting agreed safety arrangements in writing.",
       ],
     },
@@ -141,8 +141,28 @@ export const content: PageContent = {
     {
       h2: "When to use a different travel letter",
       body: [
-        "This form is not for single-parent or independent travel. If the concern is primarily border crossing or an airline policy, use a dedicated letter such as the minor travel consent form pages instead.",
+        "This form is not for single-parent or independent travel. If the concern is primarily border crossing or an airline policy, use the [child travel consent form](/travel-consent-forms/child-travel-consent-form/) instead.",
         "This organised-travel form is for multi-day group responsibilities and covers the full set of risks an organisation takes on, so choosing the correct travel consent form keeps border officials satisfied with the paperwork.",
+      ],
+    },
+    {
+      h2: "Transport and supervision ratios",
+      body: [
+        "The waiver should state the mode of transport, whether school bus, public transport or parent-driven car, since liability and insurance coverage can differ significantly between them.",
+        "It should also record the planned supervision ratio for the trip, since inadequate supervision is one of the few grounds on which a liability release is unlikely to protect a school from a negligence claim.",
+      ],
+      list: [
+        "Confirmed mode of transport and any transfers involved",
+        "Number of supervising staff or volunteers relative to student numbers",
+        "A clear itinerary of planned activities and locations",
+        "A contingency plan for delays or itinerary changes",
+      ],
+    },
+    {
+      h2: "Sports and activity-based excursions",
+      body: [
+        "Field trips involving physical activity, such as outdoor education or sports tournaments, should pair this waiver with the specific injury and concussion language found in the [sports waiver form](/waiver-forms/sports-waiver-form/) template.",
+        "Where the trip involves a genuinely higher-risk activity such as climbing or watersports, consider layering in the assumption-of-risk wording from the [liability waiver form](/waiver-forms/liability-waiver-form/) rather than relying on general permission language alone.",
       ],
     },
   ],

@@ -66,7 +66,7 @@ export const content: PageContent = {
     {
       h2: "One-party and two-party consent",
       body: [
-        "In some places, one person can lawfully record without telling others. In other jurisdictions, every party must agree. Rules vary by location and whether the call is in-person or a [online interview consent form](/recording-interview-consent-form/) situation.",
+        "In some places, one person can lawfully record without telling others. In other jurisdictions, every party must agree. Rules vary by location and whether the call is in-person or an online (Zoom or Teams) interview.",
         "Whatever the legal minimum is, asking for recorded consent is the safer practice. It produces evidence you will want later if anyone asks whether they agreed to the session.",
       ],
     },

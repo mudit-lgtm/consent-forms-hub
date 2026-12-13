@@ -67,8 +67,8 @@ export function FilledDoc({
           if (b.t === "field")
             return (
               <p key={i} className="flex items-baseline gap-2">
-                <span className="shrink-0 text-muted-foreground">{b.label}:</span>
-                <span className="min-w-8 flex-1 border-b border-border pb-0.5">{filled(id)}</span>
+                <span className="max-w-[60%] shrink-0 break-words text-muted-foreground">{b.label}:</span>
+                <span className="min-w-0 flex-1 break-words border-b border-border pb-0.5">{filled(id)}</span>
               </p>
             );
           return (

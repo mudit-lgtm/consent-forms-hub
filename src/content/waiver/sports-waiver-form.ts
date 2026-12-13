@@ -55,9 +55,9 @@ export const content: PageContent = {
   imageAlt: "Sports waiver form signed by a junior athlete and parent before a competition",
   hreflang: true,
   h1: "Sports Waiver Form: Injury Risk, Concussion Consent and Fitness Declaration",
-  metaTitle: "Sports Waiver Form Template (Free) | ConsentForms.xyz",
+  metaTitle: "Sports Waiver Form Template (Free)",
   metaDescription:
-    "A free sports waiver form covering injury risk, concussion consent and fitness declarations, built as a consent form for sports participation across US, UK, Canadian, Australian and NZ leagues.",
+    "Free sports waiver form covering injury risk, concussion consent and fitness declarations for sports participation.",
   lede: [
     "A sports waiver form is a consent form for sports participation that records a fitness declaration, an acknowledgement of injury and concussion risk, and a liability release before an athlete takes the field. Clubs and leagues in the US, UK, Canada, Australia and New Zealand rely on it for both adult and junior athletes.",
     "Unlike a general release form, a sports waiver form must address specific hazards such as collision, overexertion and head injury, and junior athletes typically need a parent or guardian's separate signature. This page covers what to include and how enforceability differs by country.",
@@ -68,7 +68,7 @@ export const content: PageContent = {
     {
       h2: "Why a sports waiver form needs more than a generic release",
       body: [
-        "A sports waiver form has to name the specific physical risks of the sport, since a vague [general waiver form](/waiver-forms/general-waiver-form/) rarely covers collision sports, contact drills or high-speed events adequately.",
+        "A sports waiver form has to name the specific physical risks of the sport, since a vague generic release rarely covers collision sports, contact drills or high-speed events adequately.",
         "Leagues that run multiple sports should tailor the liability release for each one; a form written for swimming will not adequately describe the risks of rugby or ice hockey, and courts look at whether the wording matches the actual activity.",
       ],
     },
@@ -88,7 +88,7 @@ export const content: PageContent = {
     {
       h2: "Junior athletes and youth sports consent",
       body: [
-        "A youth sports consent form needs more than a signature line: it should combine the liability release with a separate parental consent section, similar in structure to the [field trip waiver form](/waiver-forms/field-trip-waiver-form/) used for school excursions.",
+        "A youth sports consent form needs more than a signature line: it should combine the liability release with a separate parental consent section, similar in structure to the [parental consent form](/travel-consent-forms/parental-consent-form-for-travel/) used for school excursions.",
         "Several US states limit how far a parent's signature can bind a minor's own future injury claim, so a waiver form template for sports aimed at youth leagues should not be treated as an absolute shield against liability.",
         "An athletic waiver template for a junior programme should also capture emergency treatment authorisation, so coaches can act quickly during away fixtures when a parent is not present.",
       ],

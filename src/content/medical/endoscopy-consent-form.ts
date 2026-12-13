@@ -61,7 +61,7 @@ export const content: PageContent = {
       h2: "Why endoscopy needs its own consent form",
       body: [
         "Endoscopic procedures sit between routine outpatient care and full surgery. They are common and generally safe, but they involve sedation, instrumentation of internal tissue, and a real chance that a biopsy or polyp removal will happen mid-procedure.",
-        "A general [patient consent form](/medical-consent-forms/patient-consent-form/) is not detailed enough for this. Use this endoscopy consent form instead so sedation, biopsy and perforation risk are all explicitly acknowledged before the patient is sedated.",
+        "A [general medical consent form](/medical-consent-forms/general-medical-consent-form/) is not detailed enough for this. Use this endoscopy consent form instead so sedation, biopsy and perforation risk are all explicitly acknowledged before the patient is sedated.",
       ],
     },
     {

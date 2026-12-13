@@ -7,13 +7,13 @@ export const content: PageContent = {
   primaryKeyword: "waiver form",
   imageAlt: "Waiver form being signed by a participant before a recreational activity",
   hreflang: true,
-  h1: "Waiver Form Templates: Free General, Sports, Liability and Field Trip Releases",
-  metaTitle: "Waiver Form Templates (Free) — General, Sports & Liability | ConsentForms.xyz",
+  h1: "Waiver Form Templates: Free Liability and Sports Releases",
+  metaTitle: "Waiver Form Templates (Free) — Liability & Sports",
   metaDescription:
-    "Free waiver form templates for general activities, sports participation, liability release and school field trips, plus a country-by-country guide to enforceability.",
+    "Free waiver form templates for general activities, liability release and sports participation, plus a country-by-country guide to enforceability.",
   lede: [
     "A waiver form is a signed document in which a participant agrees to accept certain risks of an activity and releases the organiser from liability for injuries that can occur even when reasonable care is taken. Clubs, event organisers, schools and activity providers across the US, UK, Canada, Australia and New Zealand rely on a waiver form to record that a participant understood the risks before taking part.",
-    "No waiver form is bulletproof. Courts in every tier-1 market limit what a release form can actually exclude, and the rules differ sharply by country and even by state or province. This pillar explains what a waiver form can and cannot do, then links to four dedicated templates for the most common scenarios.",
+    "No waiver form is bulletproof. Courts in every tier-1 market limit what a release form can actually exclude, and the rules differ sharply by country and even by state or province. This pillar explains what a waiver form can and cannot do, then links to two dedicated templates for the most common scenarios.",
   ],
   sections: [
     {
@@ -61,15 +61,14 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "The four waiver forms covered in this silo",
+      h2: "The waiver forms covered in this silo",
       body: [
         "Each page below targets a different situation. Pick the one that matches your activity rather than adapting a generic waiver form, since courts look closely at whether the wording matches the actual risk.",
       ],
       list: [
-        "General Waiver Form — adaptable [release form](/waiver-forms/general-waiver-form/) for events, activities and volunteer work",
+        "Liability Waiver Form — adaptable [release for events, volunteer work](/waiver-forms/liability-waiver-form/) and higher-risk activities, with assumption of risk and negligence carve-outs",
         "Sports Waiver Form — injury risk and concussion acknowledgement for [sports participation](/waiver-forms/sports-waiver-form/)",
-        "Liability Waiver Form — assumption of risk and negligence carve-outs for [higher-risk activities](/waiver-forms/liability-waiver-form/)",
-        "Field Trip Waiver Form — school excursion permission and [emergency medical authorisation](/waiver-forms/field-trip-waiver-form/)",
+        "School excursions use the [parental consent form for travel](/travel-consent-forms/parental-consent-form-for-travel/), which adds emergency medical authorisation",
       ],
     },
     {
@@ -98,7 +97,7 @@ export const content: PageContent = {
       h2: "Minors and parental signatures",
       body: [
         "Waivers signed by a parent on behalf of a child face extra scrutiny. Several US states will not enforce a parental waiver against the child's own future claim, even though the same waiver may still bind the parent.",
-        "UK, Canadian, Australian and New Zealand approaches to parental waivers also vary, which is why the [field trip waiver form](/waiver-forms/field-trip-waiver-form/) on this site pairs a liability release with separate parental permission and emergency medical authorisation sections.",
+        "UK, Canadian, Australian and New Zealand approaches to parental waivers also vary, which is why the [parental consent form for school trips](/travel-consent-forms/parental-consent-form-for-travel/) on this site pairs parental permission with a separate emergency medical authorisation section.",
       ],
     },
     {
@@ -128,7 +127,7 @@ export const content: PageContent = {
     },
     {
       q: "Which waiver form should I use for my activity?",
-      a: "Use the general waiver form for adaptable events, the sports waiver form for athletic participation, the liability waiver form for higher-risk activities, and the field trip waiver form for school excursions.",
+      a: "Use the liability waiver form for events, volunteering and higher-risk activities, the sports waiver form for athletic participation, and the parental consent form for school excursions.",
     },
     {
       q: "Can a parent sign a waiver form for their child?",

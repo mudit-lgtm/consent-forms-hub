@@ -56,7 +56,7 @@ export const content: PageContent = {
   h1: "NHS Consent Form 4: Adults Who Lack Capacity to Consent",
   metaTitle: "NHS Consent Form 4 Template — Best Interests (PDF & Word)",
   metaDescription:
-    "Free NHS consent form 4 template in PDF and Word: the best-interests form for adults lacking capacity, covering Mental Capacity Act assessment, consultation and sign-off.",
+    "Free NHS consent form 4 in PDF and Word: the best-interests form for adults lacking capacity, with Mental Capacity Act assessment, consultation and sign-off.",
   primaryKeyword: "NHS consent form 4",
   imageAlt: "NHS consent form 4 template recording a best-interests decision for an adult lacking capacity",
   hreflang: true,

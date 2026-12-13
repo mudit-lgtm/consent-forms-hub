@@ -8,12 +8,12 @@ export const content: PageContent = {
   imageAlt: "Travel consent form for minor being signed by a parent before an international flight",
   hreflang: true,
   h1: "Travel Consent Form for Minor: Free Templates and a Complete Guide",
-  metaTitle: "Travel Consent Form for Minor — Free Templates | ConsentForms.xyz",
+  metaTitle: "Travel Consent Form for Minor — Free Templates",
   metaDescription:
-    "Free travel consent form for minor children flying with one parent, a guardian, a school group, or alone, plus a country-by-country guide to notarisation and border checks.",
+    "Free travel consent form for minors flying with one parent, a guardian, a school group or alone, plus a guide to notarisation and border checks.",
   lede: [
     "A travel consent form for minor children is written proof that a parent or guardian has agreed to a specific trip, and airlines and border officials in the US, UK, Canada and Australia are increasingly likely to ask for one when a child crosses a border without both parents present. There is no single universal document — requirements vary by country, airline and circumstance — but the underlying idea is consistent: put the absent parent's or guardian's permission in writing, name the signer and the situation, and be ready to show it.",
-    "This silo covers four related but distinct situations, from a consent form for minor to travel with one parent to a full passport consent form. Below you will find guidance on which one applies to you, and links to a dedicated template and explanation for each.",
+    "This silo covers three related but distinct situations, from a consent form for minor to travel with one parent or neither parent to a school-trip permission form and a passport consent form. Below you will find guidance on which one applies to you, and links to a dedicated template and explanation for each.",
   ],
   sections: [
     {
@@ -61,13 +61,12 @@ export const content: PageContent = {
       ],
     },
     {
-      h2: "The four situations covered in this silo",
+      h2: "The three situations covered in this silo",
       body: [
         "Each page addresses a different scenario. Start with the one that matches your trip rather than adapting a generic consent form for minor to travel, since this keeps your documentation accurate and effective.",
       ],
       list: [
-        "Child Travel Consent — standard letter of permission",
-        "Minor Travel Consent — [travelling with one or neither parent](/travel-consent-forms/minor-travel-consent-form/)",
+        "Child & Minor Travel Consent — [one parent, both parents or neither parent travelling](/travel-consent-forms/child-travel-consent-form/)",
         "Parental Consent for Group Travel — [school trips and sports tours](/travel-consent-forms/parental-consent-form-for-travel/)",
         "Passport Consent — [consent for minor passport applications](/travel-consent-forms/passport-consent-form-for-minor/)",
       ],
@@ -83,7 +82,7 @@ export const content: PageContent = {
     {
       h2: "What border and airline checks typically look for",
       body: [
-        "While practices vary, most authorities look for core elements in a free travel consent form for minor travellers to verify the legitimacy of the trip, similar to the detail required in a [qualitative interview consent form](/interview-consent-form-for-research/).",
+        "While practices vary, most authorities look for core elements in a free travel consent form for minor travellers to verify the legitimacy of the trip, including names, passport details, dates, destination and contact numbers.",
       ],
       list: [
         "The full legal name and date of birth of the travelling child",
@@ -105,21 +104,21 @@ export const content: PageContent = {
       h2: "International travel consent for a minor",
       body: [
         "An international travel consent form for a minor should identify every country on the itinerary, including transit countries, and explain who is responsible for the child during the journey. A letter of consent to travel internationally is supporting evidence, not a replacement for a passport, visa, or custody order.",
-        "For a general trip, start with the [child travel consent form](/travel-consent-forms/child-travel-consent-form/). If the child is crossing a border with one parent or another adult, the more specific [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) usually gives officials clearer context.",
+        "Start with the [child travel consent form](/travel-consent-forms/child-travel-consent-form/), which has versions for a child crossing a border with one parent or with another adult, giving officials clear context.",
       ],
     },
     {
       h2: "Travelling with one parent",
       body: [
         "A sample letter of consent to travel with one parent should name the travelling parent, the non-travelling parent, the child, and the exact dates and destinations. It should also include current contact details so an airline or border officer can verify permission quickly.",
-        "Families sometimes search for a letter of consent to travel with one parent PDF, but the file format matters less than accurate, signed information. Use the [one-parent travel template](/travel-consent-forms/minor-travel-consent-form/) and print a signed copy for check-in and border checks.",
+        "Families sometimes search for a letter of consent to travel with one parent PDF, but the file format matters less than accurate, signed information. Use the [one-parent travel template](/travel-consent-forms/child-travel-consent-form/) and print a signed copy for check-in and border checks.",
       ],
     },
     {
       h2: "Travelling with grandparents or other relatives",
       body: [
         "A letter for grandparents to travel with grandchildren should name each accompanying grandparent and state whether they may provide emergency contact or medical information during the trip. Since neither parent is present, both parents or guardians should sign where they hold parental responsibility.",
-        "The same principle applies to a child travelling with an aunt, uncle, or family friend. Choose the [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) when both parents are absent, rather than adapting a one-parent letter and leaving the accompanying adult unclear.",
+        "The same principle applies to a child travelling with an aunt, uncle, or family friend. Use the neither-parent version of the [child travel consent form](/travel-consent-forms/child-travel-consent-form/) when both parents are absent, rather than adapting a one-parent letter and leaving the accompanying adult unclear.",
       ],
     },
     {
@@ -150,8 +149,8 @@ export const content: PageContent = {
       a: "There is no universal law, but many authorities request one for children travelling with only one parent or non-parents. It is strongly recommended for most international travel to avoid delays.",
     },
     {
-      q: "Which of the four travel consent pages should I use?",
-      a: "Use Child Travel Consent for standard letters; Minor Travel Consent for single parent trips; Parental Consent for school trips; and Passport Consent for passport applications.",
+      q: "Which of the three travel consent pages should I use?",
+      a: "Use the Child Travel Consent Form for any trip with one parent, neither parent or another adult; the Parental Consent Form for school trips and group tours; and the Passport Consent Form for passport applications.",
     },
     {
       q: "Does the consent letter need to be notarised?",

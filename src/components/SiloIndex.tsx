@@ -8,13 +8,13 @@ import { siloById, type SiloId } from "@/data/forms";
  */
 export function SiloIndex({ siloId }: { siloId: SiloId }) {
   const silo = siloById[siloId];
-  const items = [...silo.forms, ...silo.guides];
+  const items = silo.forms;
 
   return (
     <section className="mt-14">
       <h2 className="font-display text-3xl">Every {silo.navLabel.toLowerCase()} on this site</h2>
       <p className="mt-2 text-sm text-muted-foreground">
-        All {items.length} pages in this category — each with a free PDF and Word download.
+        All {items.length} templates in this category — each with a free PDF and Word download.
       </p>
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         {items.map((f) => (

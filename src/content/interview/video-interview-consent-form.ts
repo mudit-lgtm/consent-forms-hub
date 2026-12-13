@@ -97,7 +97,7 @@ export const content: PageContent = {
       h2: "Reuse of still images",
       body: [
         "Frame grabs can be reused as social media posts or promotional stills. This is distinct from publishing the moving footage itself. Someone comfortable with video might dislike stills.",
-        "State clearly if stills may be extracted. Define the purposes for these images. This provides a similar level of protection to a [passport consent form for minor](/travel-consent-forms/passport-consent-form-for-minor/) regarding identification.",
+        "State clearly if stills may be extracted. Define the purposes for these images. This keeps the participant's likeness from being reused in ways they never agreed to.",
       ],
     },
     {

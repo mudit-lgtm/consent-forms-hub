@@ -52,7 +52,7 @@ export const content: PageContent = {
   h1: "Medical Consent Form for a Minor: Free Parent Authorization Template",
   metaTitle: "Medical Consent Form for a Minor | Free Template",
   metaDescription:
-    "Free medical consent form for a minor covering parental authorization, caregiver delegation for school or camp, and emergency treatment across US, UK, Canada and Australia.",
+    "Free medical consent form for a minor: parental authorization, caregiver delegation for school or camp, and emergency treatment.",
   primaryKeyword: "medical consent form for a minor",
   imageAlt: "Medical consent form for a minor with parent authorization and caregiver delegation fields",
   hreflang: true,
@@ -90,7 +90,7 @@ export const content: PageContent = {
         "The form should name the delegated caregiver specifically, state the exact dates the authorization applies to, and confirm what type of treatment the caregiver can consent to on the parent's behalf.",
       ],
       after: [
-        "This is closely related to a [child travel consent form](/interview-consent-form-template/) used for travel, but the medical version focuses on treatment authority rather than travel permission.",
+        "This is closely related to a [child travel consent form](/travel-consent-forms/child-travel-consent-form/) used for travel, but the medical version focuses on treatment authority rather than travel permission.",
       ],
     },
     {
@@ -129,7 +129,7 @@ export const content: PageContent = {
       h2: "Parental consent letters for other situations",
       body: [
         "Parental consent is not limited to medical treatment. Schools, activity providers and border authorities all ask for written parental permission in their own contexts, each with a different document.",
-        "A child travelling without both parents usually needs the travel-specific documents covered in our [travel consent forms](/travel-consent-forms/) silo, while school excursions are handled by a [field trip waiver form](/waiver-forms/field-trip-waiver-form/) that combines permission with a liability release.",
+        "A child travelling without both parents usually needs the travel-specific documents covered in our [travel consent forms](/travel-consent-forms/) silo, while school excursions are handled by a [parental consent form for school trips](/travel-consent-forms/parental-consent-form-for-travel/) that includes emergency medical authorisation.",
         "Keep this medical form focused on treatment authority; mixing travel or school wording into it can confuse clinicians and weaken the document's clarity in an emergency.",
       ],
     },

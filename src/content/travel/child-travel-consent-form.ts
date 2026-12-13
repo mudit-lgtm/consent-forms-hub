@@ -54,10 +54,10 @@ export const content: PageContent = {
   primaryKeyword: "child travel consent form",
   imageAlt: "Child travel consent form signed by a parent for an international trip",
   hreflang: true,
-  h1: "Child Travel Consent Form: Domestic and International Permission Letter",
-  metaTitle: "Child Travel Consent Form Template (Free) | ConsentForms.xyz",
+  h1: "Child & Minor Travel Consent Form: One Parent, Both Parents or Neither",
+  metaTitle: "Child & Minor Travel Consent Form (Free Template)",
   metaDescription:
-    "A free child travel consent form covering domestic and international trips, notarisation, and what US, UK, Canadian and Australian officials check.",
+    "Free child and minor travel consent form for one parent, neither parent or another adult travelling, with notarisation tips and what border officials check.",
   lede: [
     "A child travel consent form is a written statement from a parent or legal guardian confirming that a named child is permitted to make a specific trip, and it exists mainly to reassure airlines and border officials that the travel has been agreed by everyone with legal responsibility. It is the most general-purpose free child travel consent form in this silo, suitable whenever a more specific scenario — one parent travelling, no parent travelling, a school group, or a passport application — does not apply.",
     "This page explains what a standard letter should contain, when domestic trips need one as well as international trips, how notarisation works, and what actually happens when the letter is checked at a border or check-in desk.",
@@ -113,7 +113,7 @@ export const content: PageContent = {
       h2: "International travel and border security",
       body: [
         "Crossing an international border raises the stakes, since officials in unfamiliar jurisdictions have no way to know if an adult has the right to accompany a child. Many countries and major airlines ask for evidence of consent.",
-        "This is critical for lone-parent or non-parent travellers, and you should use a [minor travel consent form](/travel-consent-forms/minor-travel-consent-form/) for these specific cases. Some destinations publish explicit requirements, such as notarised letters for entry or exit.",
+        "This is critical for lone-parent or non-parent travellers, and the sections below on travel with one parent or neither parent apply. Some destinations publish explicit requirements, such as notarised letters for entry or exit.",
         "Check requirements for the departure country and any transit countries, plus the destination and the airline, since each can set different expectations and none is bound by another's rules.",
       ],
     },
@@ -137,6 +137,28 @@ export const content: PageContent = {
       body: [
         "A consent letter should state specific dates and a destination; open-ended permission for any future trip is often questioned. If plans change after signing, reissue the document to match the new itinerary.",
         "This applies if the dates, destination, or accompanying adult changes. For school excursions, a [parental consent form for travel](/travel-consent-forms/parental-consent-form-for-travel/) is often better, since it covers broader responsibilities like medical care during the group trip.",
+      ],
+    },
+    {
+      h2: "When neither parent is travelling",
+      body: [
+        "A child travelling with a relative or family friend sits at the higher end of border scrutiny, since neither parent is present to be asked if anything seems amiss. Both parents or all legal guardians should sign this version.",
+        "Consent from only one parent may not be considered sufficient when neither is present. This child travel consent form variant needs more practical detail, including accommodation addresses and explicit authorisation for emergency medical decisions.",
+        "Trip leaders also need clear instructions, so that nobody has to guess what a child may or may not do. Airlines running unaccompanied minor programmes have their own separate paperwork and fee structures.",
+      ],
+    },
+    {
+      h2: "Getting both parents' consent when co-parenting is difficult",
+      body: [
+        "Obtaining a second signature can be hard if communication is strained. Raise travel plans as early as possible, provide full details in writing, and be prepared to adjust plans if there are legitimate objections.",
+        "Treat the process transparently and keep the other parent informed. If a parent refuses consent without reasonable grounds, seek legal advice rather than relying on a forged letter.",
+      ],
+    },
+    {
+      h2: "Unaccompanied minors: a related but separate process",
+      body: [
+        "Where a child is travelling entirely alone, most airlines require enrolment in a formal unaccompanied minor service with its own consent forms, fees, and handover procedures, handled directly through the airline.",
+        "The travel consent letter described on this page is useful supporting documentation for immigration, but it does not replace the airline's own internal process. Always check the airline's specific policy before booking.",
       ],
     },
   ],

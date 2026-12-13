@@ -64,7 +64,7 @@ export const content: PageContent = {
       body: [
         "Usability sessions record both the screen and spoken commentary. Treat these as separate permissions. Someone might be comfortable narrating thoughts but uneasy about recording their screen.",
         "If a webcam is recording the face, give it a separate tick box. Many studies only need audio. Refer to the [recording interview consent form](/recording-interview-consent-form/) for general file handling guidelines.",
-        "Just as [x-ray consent forms](/medical-consent-forms/x-ray-consent-form/) focus on specific imaging tech, UX forms focus on the technical capture of user behavior and digital interaction.",
+        "UX forms focus on the technical capture of user behavior and digital interaction: screen, voice, clicks and sometimes camera.",
       ],
     },
     {

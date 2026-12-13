@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "IRB Research Consent Form: Template and Compliance Guide",
   metaTitle: "IRB Research Consent Form — Free Template | ConsentForms.xyz",
   metaDescription:
-    "Free IRB-ready research consent form template with protocol number, review category, IRB office contact and Common Rule elements, plus a guide to what boards expect.",
+    "Free IRB-ready research consent form with protocol number, review category, IRB contact and Common Rule elements, plus a guide to what boards expect.",
   primaryKeyword: "research consent form",
   imageAlt: "IRB research consent form with protocol number and review category fields",
   hreflang: true,
@@ -81,7 +81,7 @@ export const content: PageContent = {
       h2: "The Common Rule elements",
       body: [
         "The US federal policy for the protection of human subjects is known as the Common Rule. It sets out the basic elements a consent document should contain. Your IRB's template will reflect these requirements.",
-        "This is particularly important for [student interview consent forms](/student-interview-consent-form/) where the researcher is still learning compliance. This form's checklist follows the same federal structure used by most institutions.",
+        "This is particularly important for [student interview consent forms](/dissertation-interview-consent-form/) where the researcher is still learning compliance. This form's checklist follows the same federal structure used by most institutions.",
       ],
       list: [
         "A statement that the study involves research and an explanation of its purposes",

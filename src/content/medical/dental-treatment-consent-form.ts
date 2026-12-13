@@ -47,7 +47,7 @@ export const content: PageContent = {
   h1: "Dental Treatment Consent Form: Template for Extractions, Fillings and More",
   metaTitle: "Dental Treatment Consent Form Template | Extractions",
   metaDescription:
-    "Free dental treatment consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with guidance on risk disclosure, cost consent and orthodontics.",
+    "Free dental treatment consent form covering extractions, root canal, oral surgery and cosmetic dentistry, with risk disclosure and cost consent guidance.",
   primaryKeyword: "dental treatment consent form",
   imageAlt: "Dental treatment consent form template covering extraction, root canal and cosmetic dentistry",
   hreflang: true,
@@ -94,7 +94,7 @@ export const content: PageContent = {
       body: [
         "Where treatment is cosmetic or involves oral surgery, the conversation should be more thorough. This includes teeth whitening, veneers, dental implants, or elective orthodontic consent form situations with no underlying clinical problem to weigh risks against.",
         "A patient should understand that the procedure is elective, what results can realistically be expected, and that a natural degree of variation in outcome is normal even with highly skilled clinical treatment.",
-        "Clear expectations about the final result matter just as much here as they do in a [podcast interview consent form](/podcast-interview-consent-form/), preventing dissatisfaction when the outcome differs from the patient's original vision.",
+        "Clear expectations about the final result matter just as much here as the clinical risks, preventing dissatisfaction when the outcome differs from the patient's original vision.",
       ],
       list: [
         "State plainly whether the treatment is cosmetic or clinically necessary",

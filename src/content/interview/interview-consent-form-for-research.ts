@@ -49,9 +49,9 @@ export const content: PageContent = {
   crumb: "Research interview consent",
   siloId: "interview",
   h1: "Informed Consent Form for Research: Free Template and Guide",
-  metaTitle: "Informed Consent Form for Research — Free Template | ConsentForms.xyz",
+  metaTitle: "Informed Consent Form for Research — Free Template",
   metaDescription:
-    "Free informed consent form for research interviews, covering study aims, funding disclosure, data controller details and research outputs, with a participant information sheet.",
+    "Free informed consent form for research interviews: study aims, funding disclosure, data controller details and outputs, with a participant information sheet.",
   primaryKeyword: "informed consent form for research",
   imageAlt: "Informed consent form for research paired with a participant information sheet",
   hreflang: true,
@@ -65,7 +65,7 @@ export const content: PageContent = {
       h2: "Why an informed consent form for research needs an information sheet",
       body: [
         "Most ethics committees expect two documents, not one. The participant information sheet is where you explain the study in full. The [interview consent form](/interview-consent-form/) is deliberately short.",
-        "It consists of a list of statements the participant ticks and signs. This confirms they have read the sheet and agree to specific uses of their data. This approach is standard for an [informed interview consent form](/informed-interview-consent-form/) and for any [research consent form](/irb-interview-consent-form/) in academic settings.",
+        "It consists of a list of statements the participant ticks and signs. This confirms they have read the sheet and agree to specific uses of their data. This approach is standard for an informed consent form and for any [research consent form](/irb-interview-consent-form/) in academic settings.",
         "Keeping the two separate avoids forms that are too dense to read. A participant who ticks eight short, specific boxes has likely understood the terms better than one reading a two-page wall of text.",
       ],
     },
@@ -105,6 +105,26 @@ export const content: PageContent = {
       body: [
         "Public institutions typically rely on 'public task' as their legal basis for processing research data. Whichever applies, state it, along with retention periods and storage location. This satisfies both ethics reviewers and data protection officers.",
         "Ensuring these details are present protects the integrity of your research. It also provides participants with a clear understanding of their rights under current data protection legislation. Always keep a copy of the signed form for your records.",
+      ],
+    },
+    {
+      h2: "The four conditions behind a valid informed consent form",
+      list: [
+        "Capacity — the person is able to understand and weigh the decision at the time it is made",
+        "Disclosure — they have been given the material information about what will happen and why",
+        "Comprehension — they have actually understood what was disclosed, not just heard it",
+        "Voluntariness — the decision is free of coercion, pressure or undue inducement",
+      ],
+      after: [
+        "A consent form only ever documents that these conditions were addressed. It cannot create them on its own. The conversation before the signature is where informed consent actually happens.",
+        "Establishing these four pillars is crucial for any [interview consent form](/interview-consent-form/). Without them, the legal and ethical validity of the participant\'s agreement may be challenged later.",
+      ],
+    },
+    {
+      h2: "Information sheet versus informed consent form: two documents",
+      body: [
+        "Treat the information sheet and the consent form as separate documents. The information sheet explains what the study involves and the risks. The informed interview consent form is short and confirms that the sheet was read.",
+        "Combining the two often produces a form that people skim without reading. Separating them lets the information sheet be thorough while the research consent form stays short. If you need help drafting these, see [how to write an interview consent form](/interview-consent-form/).",
       ],
     },
   ],

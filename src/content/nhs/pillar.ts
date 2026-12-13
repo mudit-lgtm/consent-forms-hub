@@ -55,7 +55,7 @@ export const content: PageContent = {
   h1: "NHS Consent Form Templates: Forms 1 to 4 Explained",
   metaTitle: "NHS Consent Form Templates 1–4 (Free PDF & Word)",
   metaDescription:
-    "Free NHS consent form templates in PDF and Word. Understand NHS consent forms 1, 2, 3 and 4, who signs each one, Gillick competence, and Mental Capacity Act rules.",
+    "Free NHS consent form templates in PDF and Word. Understand NHS consent forms 1–4, who signs each one, Gillick competence and Mental Capacity Act rules.",
   primaryKeyword: "NHS consent form",
   imageAlt: "NHS consent form template showing patient statement and health professional signature sections",
   hreflang: true,

@@ -58,9 +58,9 @@ export const content: PageContent = {
   crumb: "Template",
   siloId: "interview",
   h1: "Consent Form Template for Research: Blank, Editable Interview Form",
-  metaTitle: "Consent Form Template for Research (Editable) | ConsentForms.xyz",
+  metaTitle: "Consent Form Template for Research (Editable)",
   metaDescription:
-    "Download a blank, adaptable consent form template for research interviews in PDF and Word, with guidance on what to customise, what to delete and how to version it.",
+    "Download a blank, editable consent form template for research interviews in PDF and Word, with a filled-in example and guidance on what to customise.",
   primaryKeyword: "consent form template for research",
   imageAlt: "Blank consent form template for research ready to customise before an interview",
   hreflang: true,
@@ -75,7 +75,7 @@ export const content: PageContent = {
       body: [
         "Every defensible [interview consent form](/interview-consent-form/) contains the same handful of elements. You must define who is asking and what recording will happen. You also need to explain what happens to the material and how someone withdraws.",
         "Writing that from scratch each time invites you to forget one of them. Usually, this is the withdrawal deadline or the storage period. Using a template ensures all elements are present and grouped under clear headings.",
-        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing, and it works just as well as a starting point for a general [research consent form](/interview-consent-form-for-research/) or a [participant consent form](/interview-consent-form-template/).",
+        "Your editing job becomes subtraction and light rewriting rather than composition. This is much faster than starting from nothing, and it works just as well as a starting point for a general [research consent form](/interview-consent-form-for-research/) or a participant consent form.",
       ],
     },
     {
@@ -92,7 +92,7 @@ export const content: PageContent = {
       h2: "What you can safely delete",
       body: [
         "Most interviews do not need every clause in the master template. Deleting rows that do not apply makes the form shorter. It also removes any ambiguity about permissions you never intended to ask for.",
-        "If you find this template too long, you might prefer a [simple interview consent form](/interview-consent-form-template/) for low-risk projects, or the shorter [interviewee consent form](/interview-consent-form-template/) wording. Trimming the master is usually the safest approach for most users.",
+        "If you find this template too long, you can trim it down for low-risk projects, keeping only the purpose, voluntary-participation and signature clauses. Trimming the master is usually the safest approach for most users.",
       ],
       list: [
         "Video recording permission, if you are only ever recording audio",
@@ -118,7 +118,7 @@ export const content: PageContent = {
         {
           h3: "Digital sign-off",
           body: [
-            "You may be collecting consent through an e-signature platform. Convert each tick box into its own required field rather than a single checkbox. This ensures [informed interview consent](/informed-interview-consent-form/) is captured properly.",
+            "You may be collecting consent through an e-signature platform. Convert each tick box into its own required field rather than a single checkbox. This ensures [informed consent](/interview-consent-form-for-research/) is captured properly.",
             "Make sure the participant receives a copy of what they agreed to. This should not just be a confirmation email. It must include the full text of their agreements.",
           ],
         },
@@ -128,7 +128,7 @@ export const content: PageContent = {
       h2: "Versioning the template across a team",
       body: [
         "Small local edits accumulate quickly when many interviewers use the same base. Someone ends up interviewing on an out-of-date version. Keep a single master copy in a shared location.",
-        "Name each exported version with a date suffix. Record what changed between versions in a short changelog. This is more reliable than relying on memory for [how to write an interview consent form](/how-to-write-an-interview-consent-form/).",
+        "Name each exported version with a date suffix. Record what changed between versions in a short changelog. This is more reliable than relying on memory — see the [interview consent form guide](/interview-consent-form/) for what each clause is for.",
       ],
       list: [
         "Store the master as an editable file, not a scanned or flattened PDF",
@@ -141,7 +141,7 @@ export const content: PageContent = {
       h2: "Adjusting the template for different research contexts",
       body: [
         "The same base structure works for a one-off interview and a multi-year study. However, the emphasis shifts significantly. A single interview needs a tight purpose statement and a firm withdrawal date.",
-        "A longitudinal study needs a note about how consent will be revisited. Permissions agreed at the first meeting should not be assumed to cover interviews years later. See our guide on [what is an interview consent form](/what-is-an-interview-consent-form/) for more on these distinctions.",
+        "A longitudinal study needs a note about how consent will be revisited. Permissions agreed at the first meeting should not be assumed to cover interviews years later. The [interview consent form guide](/interview-consent-form/) explains these distinctions in more depth.",
       ],
     },
     {
@@ -151,6 +151,21 @@ export const content: PageContent = {
         "Changing the wording of a permission box without changing the actual request",
         "Deleting the interviewer signature line — it fixes accountability on a named person",
         "Forgetting to update the retention period after switching data storage providers",
+      ],
+    },
+    {
+      h2: "Why the purpose line is written that way",
+      body: [
+        "Notice the purpose field names both outputs: the article and the report. If Priya uses the interview in a conference talk not mentioned, she has gone beyond the agreement.",
+        "Naming every output at the time of consent avoids problems. It gives Marcus a real basis for deciding whether to take part. If you are drafting your own, check [how to write an interview consent form](/interview-consent-form/).",
+      ],
+    },
+    {
+      h2: "Why attribution and withdrawal deadlines matter",
+      body: [
+        "Marcus agreed to be identified by his first name and his business. This is a middle option between anonymity and full attribution. It is common in local research to make the piece feel real.",
+        "The form gives a specific withdrawal date. A vague 'any time' would be dishonest because removing a quote after typesetting is not realistic. This specificity is as important as it is in [medical consent forms](/medical-consent-forms/).",
+        "Providing a clear date tied to a production milestone is honest. It ensures the participant knows exactly how long they have to change their mind before the work is published.",
       ],
     },
   ],

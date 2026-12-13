@@ -58,7 +58,7 @@ export const content: PageContent = {
   h1: "NHS Consent Form 2: Parental Agreement for a Child",
   metaTitle: "NHS Consent Form 2 Template — Child Consent (PDF & Word)",
   metaDescription:
-    "Free NHS consent form 2 template in PDF and Word: parental agreement to investigation or treatment for a child, covering parental responsibility and Gillick competence.",
+    "Free NHS consent form 2 in PDF and Word: parental agreement to investigation or treatment for a child, with parental responsibility and Gillick competence.",
   primaryKeyword: "NHS consent form 2",
   imageAlt: "NHS consent form 2 template for parental agreement to a child's investigation or treatment",
   hreflang: true,
@@ -80,7 +80,7 @@ export const content: PageContent = {
         "A local authority holding a care order, or a person named in a child arrangements order",
       ],
       after: [
-        "Record who signed and their relationship to the child. This mirrors the evidence expected on a [child travel consent form](/travel-consent-forms/child-travel-consent-form/) when authority to act is questioned.",
+        "Record who signed and their relationship to the child. This is the evidence that matters if anyone later questions who had authority to act for the child.",
       ],
     },
     {
@@ -141,7 +141,7 @@ export const content: PageContent = {
       h2: "Emergencies and unaccompanied children",
       body: [
         "If a child needs urgent treatment and no one with parental responsibility is contactable, clinicians may act in the child's best interests without a signed form. Document the attempts made to reach a parent.",
-        "For planned care where a grandparent or carer attends, ask the parent to provide written authorisation in advance. A [medical consent form for a minor](/medical-consent-forms/general-medical-consent-form/) can cover routine care while a parent is away.",
+        "For planned care where a grandparent or carer attends, ask the parent to provide written authorisation in advance. A [medical consent form for a minor](/medical-consent-forms/medical-consent-form-for-minor/) can cover routine care while a parent is away.",
       ],
     },
   ],

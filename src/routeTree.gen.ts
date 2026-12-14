@@ -9,133 +9,76 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as VideoInterviewConsentFormRouteImport } from './routes/video-interview-consent-form'
-import { Route as UxInterviewConsentFormRouteImport } from './routes/ux-interview-consent-form'
-import { Route as TermsOfUseRouteImport } from './routes/terms-of-use'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as RecordingInterviewConsentFormRouteImport } from './routes/recording-interview-consent-form'
-import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
-import { Route as PodcastInterviewConsentFormRouteImport } from './routes/podcast-interview-consent-form'
-import { Route as JournalismInterviewConsentFormRouteImport } from './routes/journalism-interview-consent-form'
-import { Route as IrbInterviewConsentFormRouteImport } from './routes/irb-interview-consent-form'
-import { Route as InterviewConsentFormTemplateRouteImport } from './routes/interview-consent-form-template'
-import { Route as InterviewConsentFormForResearchRouteImport } from './routes/interview-consent-form-for-research'
-import { Route as InterviewConsentFormRouteImport } from './routes/interview-consent-form'
-import { Route as FocusGroupInterviewConsentFormRouteImport } from './routes/focus-group-interview-consent-form'
-import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
-import { Route as DissertationInterviewConsentFormRouteImport } from './routes/dissertation-interview-consent-form'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
-import { Route as AboutUsRouteImport } from './routes/about-us'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as WaiverFormsIndexRouteImport } from './routes/waiver-forms.index'
-import { Route as TravelConsentFormsIndexRouteImport } from './routes/travel-consent-forms.index'
-import { Route as PhotoReleaseFormsIndexRouteImport } from './routes/photo-release-forms.index'
-import { Route as NhsConsentFormsIndexRouteImport } from './routes/nhs-consent-forms.index'
-import { Route as MedicalConsentFormsIndexRouteImport } from './routes/medical-consent-forms.index'
+import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as AllConsentFormsRouteImport } from './routes/all-consent-forms'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DissertationInterviewConsentFormRouteImport } from './routes/dissertation-interview-consent-form'
+import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
+import { Route as FocusGroupInterviewConsentFormRouteImport } from './routes/focus-group-interview-consent-form'
+import { Route as InterviewConsentFormRouteImport } from './routes/interview-consent-form'
+import { Route as InterviewConsentFormForResearchRouteImport } from './routes/interview-consent-form-for-research'
+import { Route as InterviewConsentFormTemplateRouteImport } from './routes/interview-consent-form-template'
+import { Route as IrbInterviewConsentFormRouteImport } from './routes/irb-interview-consent-form'
+import { Route as JournalismInterviewConsentFormRouteImport } from './routes/journalism-interview-consent-form'
+import { Route as PodcastInterviewConsentFormRouteImport } from './routes/podcast-interview-consent-form'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as RecordingInterviewConsentFormRouteImport } from './routes/recording-interview-consent-form'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TermsOfUseRouteImport } from './routes/terms-of-use'
+import { Route as UxInterviewConsentFormRouteImport } from './routes/ux-interview-consent-form'
+import { Route as VideoInterviewConsentFormRouteImport } from './routes/video-interview-consent-form'
 import { Route as HipaaConsentFormsIndexRouteImport } from './routes/hipaa-consent-forms.index'
-import { Route as WaiverFormsSportsWaiverFormRouteImport } from './routes/waiver-forms.sports-waiver-form'
-import { Route as WaiverFormsLiabilityWaiverFormRouteImport } from './routes/waiver-forms.liability-waiver-form'
-import { Route as TravelConsentFormsPassportConsentFormForMinorRouteImport } from './routes/travel-consent-forms.passport-consent-form-for-minor'
-import { Route as TravelConsentFormsParentalConsentFormForTravelRouteImport } from './routes/travel-consent-forms.parental-consent-form-for-travel'
-import { Route as TravelConsentFormsChildTravelConsentFormRouteImport } from './routes/travel-consent-forms.child-travel-consent-form'
-import { Route as PhotoReleaseFormsVideoReleaseFormRouteImport } from './routes/photo-release-forms.video-release-form'
-import { Route as PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport } from './routes/photo-release-forms.social-media-photo-consent-form'
-import { Route as PhotoReleaseFormsPhotoReleaseFormRouteImport } from './routes/photo-release-forms.photo-release-form'
-import { Route as PhotoReleaseFormsModelReleaseFormRouteImport } from './routes/photo-release-forms.model-release-form'
-import { Route as NhsConsentFormsNhsConsentForm4RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-4'
-import { Route as NhsConsentFormsNhsConsentForm3RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-3'
-import { Route as NhsConsentFormsNhsConsentForm2RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-2'
-import { Route as NhsConsentFormsNhsConsentForm1RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-1'
-import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
-import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
-import { Route as MedicalConsentFormsSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.surgery-consent-form'
-import { Route as MedicalConsentFormsRootCanalConsentFormRouteImport } from './routes/medical-consent-forms.root-canal-consent-form'
-import { Route as MedicalConsentFormsOrthodonticConsentFormRouteImport } from './routes/medical-consent-forms.orthodontic-consent-form'
-import { Route as MedicalConsentFormsOralSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.oral-surgery-consent-form'
-import { Route as MedicalConsentFormsMedicalConsentFormForMinorRouteImport } from './routes/medical-consent-forms.medical-consent-form-for-minor'
-import { Route as MedicalConsentFormsGeneralMedicalConsentFormRouteImport } from './routes/medical-consent-forms.general-medical-consent-form'
-import { Route as MedicalConsentFormsEndoscopyConsentFormRouteImport } from './routes/medical-consent-forms.endoscopy-consent-form'
-import { Route as MedicalConsentFormsDentalTreatmentConsentFormRouteImport } from './routes/medical-consent-forms.dental-treatment-consent-form'
-import { Route as MedicalConsentFormsBloodTransfusionConsentFormRouteImport } from './routes/medical-consent-forms.blood-transfusion-consent-form'
-import { Route as HipaaConsentFormsMedicalRecordsReleaseFormRouteImport } from './routes/hipaa-consent-forms.medical-records-release-form'
 import { Route as HipaaConsentFormsHipaaAuthorizationFormRouteImport } from './routes/hipaa-consent-forms.hipaa-authorization-form'
+import { Route as HipaaConsentFormsMedicalRecordsReleaseFormRouteImport } from './routes/hipaa-consent-forms.medical-records-release-form'
+import { Route as MedicalConsentFormsIndexRouteImport } from './routes/medical-consent-forms.index'
+import { Route as MedicalConsentFormsBloodTransfusionConsentFormRouteImport } from './routes/medical-consent-forms.blood-transfusion-consent-form'
+import { Route as MedicalConsentFormsDentalTreatmentConsentFormRouteImport } from './routes/medical-consent-forms.dental-treatment-consent-form'
+import { Route as MedicalConsentFormsEndoscopyConsentFormRouteImport } from './routes/medical-consent-forms.endoscopy-consent-form'
+import { Route as MedicalConsentFormsGeneralMedicalConsentFormRouteImport } from './routes/medical-consent-forms.general-medical-consent-form'
+import { Route as MedicalConsentFormsMedicalConsentFormForMinorRouteImport } from './routes/medical-consent-forms.medical-consent-form-for-minor'
+import { Route as MedicalConsentFormsOralSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.oral-surgery-consent-form'
+import { Route as MedicalConsentFormsOrthodonticConsentFormRouteImport } from './routes/medical-consent-forms.orthodontic-consent-form'
+import { Route as MedicalConsentFormsRootCanalConsentFormRouteImport } from './routes/medical-consent-forms.root-canal-consent-form'
+import { Route as MedicalConsentFormsSurgeryConsentFormRouteImport } from './routes/medical-consent-forms.surgery-consent-form'
+import { Route as MedicalConsentFormsVaccineConsentFormRouteImport } from './routes/medical-consent-forms.vaccine-consent-form'
+import { Route as MedicalConsentFormsXRayConsentFormRouteImport } from './routes/medical-consent-forms.x-ray-consent-form'
+import { Route as NhsConsentFormsIndexRouteImport } from './routes/nhs-consent-forms.index'
+import { Route as NhsConsentFormsNhsConsentForm1RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-1'
+import { Route as NhsConsentFormsNhsConsentForm2RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-2'
+import { Route as NhsConsentFormsNhsConsentForm3RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-3'
+import { Route as NhsConsentFormsNhsConsentForm4RouteImport } from './routes/nhs-consent-forms.nhs-consent-form-4'
+import { Route as PhotoReleaseFormsIndexRouteImport } from './routes/photo-release-forms.index'
+import { Route as PhotoReleaseFormsModelReleaseFormRouteImport } from './routes/photo-release-forms.model-release-form'
+import { Route as PhotoReleaseFormsPhotoReleaseFormRouteImport } from './routes/photo-release-forms.photo-release-form'
+import { Route as PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport } from './routes/photo-release-forms.social-media-photo-consent-form'
+import { Route as PhotoReleaseFormsVideoReleaseFormRouteImport } from './routes/photo-release-forms.video-release-form'
+import { Route as TravelConsentFormsIndexRouteImport } from './routes/travel-consent-forms.index'
+import { Route as TravelConsentFormsChildTravelConsentFormRouteImport } from './routes/travel-consent-forms.child-travel-consent-form'
+import { Route as TravelConsentFormsParentalConsentFormForTravelRouteImport } from './routes/travel-consent-forms.parental-consent-form-for-travel'
+import { Route as TravelConsentFormsPassportConsentFormForMinorRouteImport } from './routes/travel-consent-forms.passport-consent-form-for-minor'
+import { Route as WaiverFormsIndexRouteImport } from './routes/waiver-forms.index'
+import { Route as WaiverFormsLiabilityWaiverFormRouteImport } from './routes/waiver-forms.liability-waiver-form'
+import { Route as WaiverFormsSportsWaiverFormRouteImport } from './routes/waiver-forms.sports-waiver-form'
 
-const VideoInterviewConsentFormRoute =
-  VideoInterviewConsentFormRouteImport.update({
-    id: '/video-interview-consent-form',
-    path: '/video-interview-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const UxInterviewConsentFormRoute = UxInterviewConsentFormRouteImport.update({
-  id: '/ux-interview-consent-form',
-  path: '/ux-interview-consent-form',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TermsOfUseRoute = TermsOfUseRouteImport.update({
-  id: '/terms-of-use',
-  path: '/terms-of-use',
+const AboutUsRoute = AboutUsRouteImport.update({
+  id: '/about-us',
+  path: '/about-us',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
+const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
+  id: '/all-consent-forms',
+  path: '/all-consent-forms',
   getParentRoute: () => rootRouteImport,
 } as any)
-const RecordingInterviewConsentFormRoute =
-  RecordingInterviewConsentFormRouteImport.update({
-    id: '/recording-interview-consent-form',
-    path: '/recording-interview-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
-  id: '/privacy-policy',
-  path: '/privacy-policy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PodcastInterviewConsentFormRoute =
-  PodcastInterviewConsentFormRouteImport.update({
-    id: '/podcast-interview-consent-form',
-    path: '/podcast-interview-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const JournalismInterviewConsentFormRoute =
-  JournalismInterviewConsentFormRouteImport.update({
-    id: '/journalism-interview-consent-form',
-    path: '/journalism-interview-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const IrbInterviewConsentFormRoute = IrbInterviewConsentFormRouteImport.update({
-  id: '/irb-interview-consent-form',
-  path: '/irb-interview-consent-form',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const InterviewConsentFormTemplateRoute =
-  InterviewConsentFormTemplateRouteImport.update({
-    id: '/interview-consent-form-template',
-    path: '/interview-consent-form-template',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const InterviewConsentFormForResearchRoute =
-  InterviewConsentFormForResearchRouteImport.update({
-    id: '/interview-consent-form-for-research',
-    path: '/interview-consent-form-for-research',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const InterviewConsentFormRoute = InterviewConsentFormRouteImport.update({
-  id: '/interview-consent-form',
-  path: '/interview-consent-form',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FocusGroupInterviewConsentFormRoute =
-  FocusGroupInterviewConsentFormRouteImport.update({
-    id: '/focus-group-interview-consent-form',
-    path: '/focus-group-interview-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
-  id: '/editorial-policy',
-  path: '/editorial-policy',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DissertationInterviewConsentFormRoute =
@@ -144,50 +87,81 @@ const DissertationInterviewConsentFormRoute =
     path: '/dissertation-interview-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
+  id: '/editorial-policy',
+  path: '/editorial-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AllConsentFormsRoute = AllConsentFormsRouteImport.update({
-  id: '/all-consent-forms',
-  path: '/all-consent-forms',
+const FocusGroupInterviewConsentFormRoute =
+  FocusGroupInterviewConsentFormRouteImport.update({
+    id: '/focus-group-interview-consent-form',
+    path: '/focus-group-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormRoute = InterviewConsentFormRouteImport.update({
+  id: '/interview-consent-form',
+  path: '/interview-consent-form',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutUsRoute = AboutUsRouteImport.update({
-  id: '/about-us',
-  path: '/about-us',
+const InterviewConsentFormForResearchRoute =
+  InterviewConsentFormForResearchRouteImport.update({
+    id: '/interview-consent-form-for-research',
+    path: '/interview-consent-form-for-research',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const InterviewConsentFormTemplateRoute =
+  InterviewConsentFormTemplateRouteImport.update({
+    id: '/interview-consent-form-template',
+    path: '/interview-consent-form-template',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IrbInterviewConsentFormRoute = IrbInterviewConsentFormRouteImport.update({
+  id: '/irb-interview-consent-form',
+  path: '/irb-interview-consent-form',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const JournalismInterviewConsentFormRoute =
+  JournalismInterviewConsentFormRouteImport.update({
+    id: '/journalism-interview-consent-form',
+    path: '/journalism-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PodcastInterviewConsentFormRoute =
+  PodcastInterviewConsentFormRouteImport.update({
+    id: '/podcast-interview-consent-form',
+    path: '/podcast-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WaiverFormsIndexRoute = WaiverFormsIndexRouteImport.update({
-  id: '/waiver-forms/',
-  path: '/waiver-forms/',
+const RecordingInterviewConsentFormRoute =
+  RecordingInterviewConsentFormRouteImport.update({
+    id: '/recording-interview-consent-form',
+    path: '/recording-interview-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TravelConsentFormsIndexRoute = TravelConsentFormsIndexRouteImport.update({
-  id: '/travel-consent-forms/',
-  path: '/travel-consent-forms/',
+const TermsOfUseRoute = TermsOfUseRouteImport.update({
+  id: '/terms-of-use',
+  path: '/terms-of-use',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PhotoReleaseFormsIndexRoute = PhotoReleaseFormsIndexRouteImport.update({
-  id: '/photo-release-forms/',
-  path: '/photo-release-forms/',
+const UxInterviewConsentFormRoute = UxInterviewConsentFormRouteImport.update({
+  id: '/ux-interview-consent-form',
+  path: '/ux-interview-consent-form',
   getParentRoute: () => rootRouteImport,
 } as any)
-const NhsConsentFormsIndexRoute = NhsConsentFormsIndexRouteImport.update({
-  id: '/nhs-consent-forms/',
-  path: '/nhs-consent-forms/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MedicalConsentFormsIndexRoute =
-  MedicalConsentFormsIndexRouteImport.update({
-    id: '/medical-consent-forms/',
-    path: '/medical-consent-forms/',
+const VideoInterviewConsentFormRoute =
+  VideoInterviewConsentFormRouteImport.update({
+    id: '/video-interview-consent-form',
+    path: '/video-interview-consent-form',
     getParentRoute: () => rootRouteImport,
   } as any)
 const HipaaConsentFormsIndexRoute = HipaaConsentFormsIndexRouteImport.update({
@@ -195,148 +169,10 @@ const HipaaConsentFormsIndexRoute = HipaaConsentFormsIndexRouteImport.update({
   path: '/hipaa-consent-forms/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WaiverFormsSportsWaiverFormRoute =
-  WaiverFormsSportsWaiverFormRouteImport.update({
-    id: '/waiver-forms/sports-waiver-form',
-    path: '/waiver-forms/sports-waiver-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const WaiverFormsLiabilityWaiverFormRoute =
-  WaiverFormsLiabilityWaiverFormRouteImport.update({
-    id: '/waiver-forms/liability-waiver-form',
-    path: '/waiver-forms/liability-waiver-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const TravelConsentFormsPassportConsentFormForMinorRoute =
-  TravelConsentFormsPassportConsentFormForMinorRouteImport.update({
-    id: '/travel-consent-forms/passport-consent-form-for-minor',
-    path: '/travel-consent-forms/passport-consent-form-for-minor',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const TravelConsentFormsParentalConsentFormForTravelRoute =
-  TravelConsentFormsParentalConsentFormForTravelRouteImport.update({
-    id: '/travel-consent-forms/parental-consent-form-for-travel',
-    path: '/travel-consent-forms/parental-consent-form-for-travel',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const TravelConsentFormsChildTravelConsentFormRoute =
-  TravelConsentFormsChildTravelConsentFormRouteImport.update({
-    id: '/travel-consent-forms/child-travel-consent-form',
-    path: '/travel-consent-forms/child-travel-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PhotoReleaseFormsVideoReleaseFormRoute =
-  PhotoReleaseFormsVideoReleaseFormRouteImport.update({
-    id: '/photo-release-forms/video-release-form',
-    path: '/photo-release-forms/video-release-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PhotoReleaseFormsSocialMediaPhotoConsentFormRoute =
-  PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport.update({
-    id: '/photo-release-forms/social-media-photo-consent-form',
-    path: '/photo-release-forms/social-media-photo-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PhotoReleaseFormsPhotoReleaseFormRoute =
-  PhotoReleaseFormsPhotoReleaseFormRouteImport.update({
-    id: '/photo-release-forms/photo-release-form',
-    path: '/photo-release-forms/photo-release-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const PhotoReleaseFormsModelReleaseFormRoute =
-  PhotoReleaseFormsModelReleaseFormRouteImport.update({
-    id: '/photo-release-forms/model-release-form',
-    path: '/photo-release-forms/model-release-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const NhsConsentFormsNhsConsentForm4Route =
-  NhsConsentFormsNhsConsentForm4RouteImport.update({
-    id: '/nhs-consent-forms/nhs-consent-form-4',
-    path: '/nhs-consent-forms/nhs-consent-form-4',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const NhsConsentFormsNhsConsentForm3Route =
-  NhsConsentFormsNhsConsentForm3RouteImport.update({
-    id: '/nhs-consent-forms/nhs-consent-form-3',
-    path: '/nhs-consent-forms/nhs-consent-form-3',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const NhsConsentFormsNhsConsentForm2Route =
-  NhsConsentFormsNhsConsentForm2RouteImport.update({
-    id: '/nhs-consent-forms/nhs-consent-form-2',
-    path: '/nhs-consent-forms/nhs-consent-form-2',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const NhsConsentFormsNhsConsentForm1Route =
-  NhsConsentFormsNhsConsentForm1RouteImport.update({
-    id: '/nhs-consent-forms/nhs-consent-form-1',
-    path: '/nhs-consent-forms/nhs-consent-form-1',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsXRayConsentFormRoute =
-  MedicalConsentFormsXRayConsentFormRouteImport.update({
-    id: '/medical-consent-forms/x-ray-consent-form',
-    path: '/medical-consent-forms/x-ray-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsVaccineConsentFormRoute =
-  MedicalConsentFormsVaccineConsentFormRouteImport.update({
-    id: '/medical-consent-forms/vaccine-consent-form',
-    path: '/medical-consent-forms/vaccine-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsSurgeryConsentFormRoute =
-  MedicalConsentFormsSurgeryConsentFormRouteImport.update({
-    id: '/medical-consent-forms/surgery-consent-form',
-    path: '/medical-consent-forms/surgery-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsRootCanalConsentFormRoute =
-  MedicalConsentFormsRootCanalConsentFormRouteImport.update({
-    id: '/medical-consent-forms/root-canal-consent-form',
-    path: '/medical-consent-forms/root-canal-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsOrthodonticConsentFormRoute =
-  MedicalConsentFormsOrthodonticConsentFormRouteImport.update({
-    id: '/medical-consent-forms/orthodontic-consent-form',
-    path: '/medical-consent-forms/orthodontic-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsOralSurgeryConsentFormRoute =
-  MedicalConsentFormsOralSurgeryConsentFormRouteImport.update({
-    id: '/medical-consent-forms/oral-surgery-consent-form',
-    path: '/medical-consent-forms/oral-surgery-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsMedicalConsentFormForMinorRoute =
-  MedicalConsentFormsMedicalConsentFormForMinorRouteImport.update({
-    id: '/medical-consent-forms/medical-consent-form-for-minor',
-    path: '/medical-consent-forms/medical-consent-form-for-minor',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsGeneralMedicalConsentFormRoute =
-  MedicalConsentFormsGeneralMedicalConsentFormRouteImport.update({
-    id: '/medical-consent-forms/general-medical-consent-form',
-    path: '/medical-consent-forms/general-medical-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsEndoscopyConsentFormRoute =
-  MedicalConsentFormsEndoscopyConsentFormRouteImport.update({
-    id: '/medical-consent-forms/endoscopy-consent-form',
-    path: '/medical-consent-forms/endoscopy-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsDentalTreatmentConsentFormRoute =
-  MedicalConsentFormsDentalTreatmentConsentFormRouteImport.update({
-    id: '/medical-consent-forms/dental-treatment-consent-form',
-    path: '/medical-consent-forms/dental-treatment-consent-form',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MedicalConsentFormsBloodTransfusionConsentFormRoute =
-  MedicalConsentFormsBloodTransfusionConsentFormRouteImport.update({
-    id: '/medical-consent-forms/blood-transfusion-consent-form',
-    path: '/medical-consent-forms/blood-transfusion-consent-form',
+const HipaaConsentFormsHipaaAuthorizationFormRoute =
+  HipaaConsentFormsHipaaAuthorizationFormRouteImport.update({
+    id: '/hipaa-consent-forms/hipaa-authorization-form',
+    path: '/hipaa-consent-forms/hipaa-authorization-form',
     getParentRoute: () => rootRouteImport,
   } as any)
 const HipaaConsentFormsMedicalRecordsReleaseFormRoute =
@@ -345,10 +181,174 @@ const HipaaConsentFormsMedicalRecordsReleaseFormRoute =
     path: '/hipaa-consent-forms/medical-records-release-form',
     getParentRoute: () => rootRouteImport,
   } as any)
-const HipaaConsentFormsHipaaAuthorizationFormRoute =
-  HipaaConsentFormsHipaaAuthorizationFormRouteImport.update({
-    id: '/hipaa-consent-forms/hipaa-authorization-form',
-    path: '/hipaa-consent-forms/hipaa-authorization-form',
+const MedicalConsentFormsIndexRoute =
+  MedicalConsentFormsIndexRouteImport.update({
+    id: '/medical-consent-forms/',
+    path: '/medical-consent-forms/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsBloodTransfusionConsentFormRoute =
+  MedicalConsentFormsBloodTransfusionConsentFormRouteImport.update({
+    id: '/medical-consent-forms/blood-transfusion-consent-form',
+    path: '/medical-consent-forms/blood-transfusion-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsDentalTreatmentConsentFormRoute =
+  MedicalConsentFormsDentalTreatmentConsentFormRouteImport.update({
+    id: '/medical-consent-forms/dental-treatment-consent-form',
+    path: '/medical-consent-forms/dental-treatment-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsEndoscopyConsentFormRoute =
+  MedicalConsentFormsEndoscopyConsentFormRouteImport.update({
+    id: '/medical-consent-forms/endoscopy-consent-form',
+    path: '/medical-consent-forms/endoscopy-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsGeneralMedicalConsentFormRoute =
+  MedicalConsentFormsGeneralMedicalConsentFormRouteImport.update({
+    id: '/medical-consent-forms/general-medical-consent-form',
+    path: '/medical-consent-forms/general-medical-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsMedicalConsentFormForMinorRoute =
+  MedicalConsentFormsMedicalConsentFormForMinorRouteImport.update({
+    id: '/medical-consent-forms/medical-consent-form-for-minor',
+    path: '/medical-consent-forms/medical-consent-form-for-minor',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsOralSurgeryConsentFormRoute =
+  MedicalConsentFormsOralSurgeryConsentFormRouteImport.update({
+    id: '/medical-consent-forms/oral-surgery-consent-form',
+    path: '/medical-consent-forms/oral-surgery-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsOrthodonticConsentFormRoute =
+  MedicalConsentFormsOrthodonticConsentFormRouteImport.update({
+    id: '/medical-consent-forms/orthodontic-consent-form',
+    path: '/medical-consent-forms/orthodontic-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsRootCanalConsentFormRoute =
+  MedicalConsentFormsRootCanalConsentFormRouteImport.update({
+    id: '/medical-consent-forms/root-canal-consent-form',
+    path: '/medical-consent-forms/root-canal-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsSurgeryConsentFormRoute =
+  MedicalConsentFormsSurgeryConsentFormRouteImport.update({
+    id: '/medical-consent-forms/surgery-consent-form',
+    path: '/medical-consent-forms/surgery-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsVaccineConsentFormRoute =
+  MedicalConsentFormsVaccineConsentFormRouteImport.update({
+    id: '/medical-consent-forms/vaccine-consent-form',
+    path: '/medical-consent-forms/vaccine-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MedicalConsentFormsXRayConsentFormRoute =
+  MedicalConsentFormsXRayConsentFormRouteImport.update({
+    id: '/medical-consent-forms/x-ray-consent-form',
+    path: '/medical-consent-forms/x-ray-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsIndexRoute = NhsConsentFormsIndexRouteImport.update({
+  id: '/nhs-consent-forms/',
+  path: '/nhs-consent-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NhsConsentFormsNhsConsentForm1Route =
+  NhsConsentFormsNhsConsentForm1RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-1',
+    path: '/nhs-consent-forms/nhs-consent-form-1',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm2Route =
+  NhsConsentFormsNhsConsentForm2RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-2',
+    path: '/nhs-consent-forms/nhs-consent-form-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm3Route =
+  NhsConsentFormsNhsConsentForm3RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-3',
+    path: '/nhs-consent-forms/nhs-consent-form-3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NhsConsentFormsNhsConsentForm4Route =
+  NhsConsentFormsNhsConsentForm4RouteImport.update({
+    id: '/nhs-consent-forms/nhs-consent-form-4',
+    path: '/nhs-consent-forms/nhs-consent-form-4',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsIndexRoute = PhotoReleaseFormsIndexRouteImport.update({
+  id: '/photo-release-forms/',
+  path: '/photo-release-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PhotoReleaseFormsModelReleaseFormRoute =
+  PhotoReleaseFormsModelReleaseFormRouteImport.update({
+    id: '/photo-release-forms/model-release-form',
+    path: '/photo-release-forms/model-release-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsPhotoReleaseFormRoute =
+  PhotoReleaseFormsPhotoReleaseFormRouteImport.update({
+    id: '/photo-release-forms/photo-release-form',
+    path: '/photo-release-forms/photo-release-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsSocialMediaPhotoConsentFormRoute =
+  PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport.update({
+    id: '/photo-release-forms/social-media-photo-consent-form',
+    path: '/photo-release-forms/social-media-photo-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PhotoReleaseFormsVideoReleaseFormRoute =
+  PhotoReleaseFormsVideoReleaseFormRouteImport.update({
+    id: '/photo-release-forms/video-release-form',
+    path: '/photo-release-forms/video-release-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TravelConsentFormsIndexRoute = TravelConsentFormsIndexRouteImport.update({
+  id: '/travel-consent-forms/',
+  path: '/travel-consent-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TravelConsentFormsChildTravelConsentFormRoute =
+  TravelConsentFormsChildTravelConsentFormRouteImport.update({
+    id: '/travel-consent-forms/child-travel-consent-form',
+    path: '/travel-consent-forms/child-travel-consent-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TravelConsentFormsParentalConsentFormForTravelRoute =
+  TravelConsentFormsParentalConsentFormForTravelRouteImport.update({
+    id: '/travel-consent-forms/parental-consent-form-for-travel',
+    path: '/travel-consent-forms/parental-consent-form-for-travel',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TravelConsentFormsPassportConsentFormForMinorRoute =
+  TravelConsentFormsPassportConsentFormForMinorRouteImport.update({
+    id: '/travel-consent-forms/passport-consent-form-for-minor',
+    path: '/travel-consent-forms/passport-consent-form-for-minor',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaiverFormsIndexRoute = WaiverFormsIndexRouteImport.update({
+  id: '/waiver-forms/',
+  path: '/waiver-forms/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WaiverFormsLiabilityWaiverFormRoute =
+  WaiverFormsLiabilityWaiverFormRouteImport.update({
+    id: '/waiver-forms/liability-waiver-form',
+    path: '/waiver-forms/liability-waiver-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaiverFormsSportsWaiverFormRoute =
+  WaiverFormsSportsWaiverFormRouteImport.update({
+    id: '/waiver-forms/sports-waiver-form',
+    path: '/waiver-forms/sports-waiver-form',
     getParentRoute: () => rootRouteImport,
   } as any)
 
@@ -730,123 +730,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/video-interview-consent-form': {
-      id: '/video-interview-consent-form'
-      path: '/video-interview-consent-form'
-      fullPath: '/video-interview-consent-form'
-      preLoaderRoute: typeof VideoInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ux-interview-consent-form': {
-      id: '/ux-interview-consent-form'
-      path: '/ux-interview-consent-form'
-      fullPath: '/ux-interview-consent-form'
-      preLoaderRoute: typeof UxInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/terms-of-use': {
-      id: '/terms-of-use'
-      path: '/terms-of-use'
-      fullPath: '/terms-of-use'
-      preLoaderRoute: typeof TermsOfUseRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/recording-interview-consent-form': {
-      id: '/recording-interview-consent-form'
-      path: '/recording-interview-consent-form'
-      fullPath: '/recording-interview-consent-form'
-      preLoaderRoute: typeof RecordingInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy-policy': {
-      id: '/privacy-policy'
-      path: '/privacy-policy'
-      fullPath: '/privacy-policy'
-      preLoaderRoute: typeof PrivacyPolicyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/podcast-interview-consent-form': {
-      id: '/podcast-interview-consent-form'
-      path: '/podcast-interview-consent-form'
-      fullPath: '/podcast-interview-consent-form'
-      preLoaderRoute: typeof PodcastInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/journalism-interview-consent-form': {
-      id: '/journalism-interview-consent-form'
-      path: '/journalism-interview-consent-form'
-      fullPath: '/journalism-interview-consent-form'
-      preLoaderRoute: typeof JournalismInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/irb-interview-consent-form': {
-      id: '/irb-interview-consent-form'
-      path: '/irb-interview-consent-form'
-      fullPath: '/irb-interview-consent-form'
-      preLoaderRoute: typeof IrbInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/interview-consent-form-template': {
-      id: '/interview-consent-form-template'
-      path: '/interview-consent-form-template'
-      fullPath: '/interview-consent-form-template'
-      preLoaderRoute: typeof InterviewConsentFormTemplateRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/interview-consent-form-for-research': {
-      id: '/interview-consent-form-for-research'
-      path: '/interview-consent-form-for-research'
-      fullPath: '/interview-consent-form-for-research'
-      preLoaderRoute: typeof InterviewConsentFormForResearchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/interview-consent-form': {
-      id: '/interview-consent-form'
-      path: '/interview-consent-form'
-      fullPath: '/interview-consent-form'
-      preLoaderRoute: typeof InterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/focus-group-interview-consent-form': {
-      id: '/focus-group-interview-consent-form'
-      path: '/focus-group-interview-consent-form'
-      fullPath: '/focus-group-interview-consent-form'
-      preLoaderRoute: typeof FocusGroupInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/editorial-policy': {
-      id: '/editorial-policy'
-      path: '/editorial-policy'
-      fullPath: '/editorial-policy'
-      preLoaderRoute: typeof EditorialPolicyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/dissertation-interview-consent-form': {
-      id: '/dissertation-interview-consent-form'
-      path: '/dissertation-interview-consent-form'
-      fullPath: '/dissertation-interview-consent-form'
-      preLoaderRoute: typeof DissertationInterviewConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/all-consent-forms': {
-      id: '/all-consent-forms'
-      path: '/all-consent-forms'
-      fullPath: '/all-consent-forms'
-      preLoaderRoute: typeof AllConsentFormsRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about-us': {
@@ -856,46 +744,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutUsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/all-consent-forms': {
+      id: '/all-consent-forms'
+      path: '/all-consent-forms'
+      fullPath: '/all-consent-forms'
+      preLoaderRoute: typeof AllConsentFormsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/waiver-forms/': {
-      id: '/waiver-forms/'
-      path: '/waiver-forms'
-      fullPath: '/waiver-forms/'
-      preLoaderRoute: typeof WaiverFormsIndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/travel-consent-forms/': {
-      id: '/travel-consent-forms/'
-      path: '/travel-consent-forms'
-      fullPath: '/travel-consent-forms/'
-      preLoaderRoute: typeof TravelConsentFormsIndexRouteImport
+    '/dissertation-interview-consent-form': {
+      id: '/dissertation-interview-consent-form'
+      path: '/dissertation-interview-consent-form'
+      fullPath: '/dissertation-interview-consent-form'
+      preLoaderRoute: typeof DissertationInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/photo-release-forms/': {
-      id: '/photo-release-forms/'
-      path: '/photo-release-forms'
-      fullPath: '/photo-release-forms/'
-      preLoaderRoute: typeof PhotoReleaseFormsIndexRouteImport
+    '/editorial-policy': {
+      id: '/editorial-policy'
+      path: '/editorial-policy'
+      fullPath: '/editorial-policy'
+      preLoaderRoute: typeof EditorialPolicyRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/nhs-consent-forms/': {
-      id: '/nhs-consent-forms/'
-      path: '/nhs-consent-forms'
-      fullPath: '/nhs-consent-forms/'
-      preLoaderRoute: typeof NhsConsentFormsIndexRouteImport
+    '/focus-group-interview-consent-form': {
+      id: '/focus-group-interview-consent-form'
+      path: '/focus-group-interview-consent-form'
+      fullPath: '/focus-group-interview-consent-form'
+      preLoaderRoute: typeof FocusGroupInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/medical-consent-forms/': {
-      id: '/medical-consent-forms/'
-      path: '/medical-consent-forms'
-      fullPath: '/medical-consent-forms/'
-      preLoaderRoute: typeof MedicalConsentFormsIndexRouteImport
+    '/interview-consent-form': {
+      id: '/interview-consent-form'
+      path: '/interview-consent-form'
+      fullPath: '/interview-consent-form'
+      preLoaderRoute: typeof InterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-for-research': {
+      id: '/interview-consent-form-for-research'
+      path: '/interview-consent-form-for-research'
+      fullPath: '/interview-consent-form-for-research'
+      preLoaderRoute: typeof InterviewConsentFormForResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interview-consent-form-template': {
+      id: '/interview-consent-form-template'
+      path: '/interview-consent-form-template'
+      fullPath: '/interview-consent-form-template'
+      preLoaderRoute: typeof InterviewConsentFormTemplateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/irb-interview-consent-form': {
+      id: '/irb-interview-consent-form'
+      path: '/irb-interview-consent-form'
+      fullPath: '/irb-interview-consent-form'
+      preLoaderRoute: typeof IrbInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journalism-interview-consent-form': {
+      id: '/journalism-interview-consent-form'
+      path: '/journalism-interview-consent-form'
+      fullPath: '/journalism-interview-consent-form'
+      preLoaderRoute: typeof JournalismInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcast-interview-consent-form': {
+      id: '/podcast-interview-consent-form'
+      path: '/podcast-interview-consent-form'
+      fullPath: '/podcast-interview-consent-form'
+      preLoaderRoute: typeof PodcastInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recording-interview-consent-form': {
+      id: '/recording-interview-consent-form'
+      path: '/recording-interview-consent-form'
+      fullPath: '/recording-interview-consent-form'
+      preLoaderRoute: typeof RecordingInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-of-use': {
+      id: '/terms-of-use'
+      path: '/terms-of-use'
+      fullPath: '/terms-of-use'
+      preLoaderRoute: typeof TermsOfUseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ux-interview-consent-form': {
+      id: '/ux-interview-consent-form'
+      path: '/ux-interview-consent-form'
+      fullPath: '/ux-interview-consent-form'
+      preLoaderRoute: typeof UxInterviewConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video-interview-consent-form': {
+      id: '/video-interview-consent-form'
+      path: '/video-interview-consent-form'
+      fullPath: '/video-interview-consent-form'
+      preLoaderRoute: typeof VideoInterviewConsentFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/hipaa-consent-forms/': {
@@ -905,172 +870,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HipaaConsentFormsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/waiver-forms/sports-waiver-form': {
-      id: '/waiver-forms/sports-waiver-form'
-      path: '/waiver-forms/sports-waiver-form'
-      fullPath: '/waiver-forms/sports-waiver-form'
-      preLoaderRoute: typeof WaiverFormsSportsWaiverFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/waiver-forms/liability-waiver-form': {
-      id: '/waiver-forms/liability-waiver-form'
-      path: '/waiver-forms/liability-waiver-form'
-      fullPath: '/waiver-forms/liability-waiver-form'
-      preLoaderRoute: typeof WaiverFormsLiabilityWaiverFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/travel-consent-forms/passport-consent-form-for-minor': {
-      id: '/travel-consent-forms/passport-consent-form-for-minor'
-      path: '/travel-consent-forms/passport-consent-form-for-minor'
-      fullPath: '/travel-consent-forms/passport-consent-form-for-minor'
-      preLoaderRoute: typeof TravelConsentFormsPassportConsentFormForMinorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/travel-consent-forms/parental-consent-form-for-travel': {
-      id: '/travel-consent-forms/parental-consent-form-for-travel'
-      path: '/travel-consent-forms/parental-consent-form-for-travel'
-      fullPath: '/travel-consent-forms/parental-consent-form-for-travel'
-      preLoaderRoute: typeof TravelConsentFormsParentalConsentFormForTravelRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/travel-consent-forms/child-travel-consent-form': {
-      id: '/travel-consent-forms/child-travel-consent-form'
-      path: '/travel-consent-forms/child-travel-consent-form'
-      fullPath: '/travel-consent-forms/child-travel-consent-form'
-      preLoaderRoute: typeof TravelConsentFormsChildTravelConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/photo-release-forms/video-release-form': {
-      id: '/photo-release-forms/video-release-form'
-      path: '/photo-release-forms/video-release-form'
-      fullPath: '/photo-release-forms/video-release-form'
-      preLoaderRoute: typeof PhotoReleaseFormsVideoReleaseFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/photo-release-forms/social-media-photo-consent-form': {
-      id: '/photo-release-forms/social-media-photo-consent-form'
-      path: '/photo-release-forms/social-media-photo-consent-form'
-      fullPath: '/photo-release-forms/social-media-photo-consent-form'
-      preLoaderRoute: typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/photo-release-forms/photo-release-form': {
-      id: '/photo-release-forms/photo-release-form'
-      path: '/photo-release-forms/photo-release-form'
-      fullPath: '/photo-release-forms/photo-release-form'
-      preLoaderRoute: typeof PhotoReleaseFormsPhotoReleaseFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/photo-release-forms/model-release-form': {
-      id: '/photo-release-forms/model-release-form'
-      path: '/photo-release-forms/model-release-form'
-      fullPath: '/photo-release-forms/model-release-form'
-      preLoaderRoute: typeof PhotoReleaseFormsModelReleaseFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nhs-consent-forms/nhs-consent-form-4': {
-      id: '/nhs-consent-forms/nhs-consent-form-4'
-      path: '/nhs-consent-forms/nhs-consent-form-4'
-      fullPath: '/nhs-consent-forms/nhs-consent-form-4'
-      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm4RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nhs-consent-forms/nhs-consent-form-3': {
-      id: '/nhs-consent-forms/nhs-consent-form-3'
-      path: '/nhs-consent-forms/nhs-consent-form-3'
-      fullPath: '/nhs-consent-forms/nhs-consent-form-3'
-      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm3RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nhs-consent-forms/nhs-consent-form-2': {
-      id: '/nhs-consent-forms/nhs-consent-form-2'
-      path: '/nhs-consent-forms/nhs-consent-form-2'
-      fullPath: '/nhs-consent-forms/nhs-consent-form-2'
-      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm2RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/nhs-consent-forms/nhs-consent-form-1': {
-      id: '/nhs-consent-forms/nhs-consent-form-1'
-      path: '/nhs-consent-forms/nhs-consent-form-1'
-      fullPath: '/nhs-consent-forms/nhs-consent-form-1'
-      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm1RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/x-ray-consent-form': {
-      id: '/medical-consent-forms/x-ray-consent-form'
-      path: '/medical-consent-forms/x-ray-consent-form'
-      fullPath: '/medical-consent-forms/x-ray-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsXRayConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/vaccine-consent-form': {
-      id: '/medical-consent-forms/vaccine-consent-form'
-      path: '/medical-consent-forms/vaccine-consent-form'
-      fullPath: '/medical-consent-forms/vaccine-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsVaccineConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/surgery-consent-form': {
-      id: '/medical-consent-forms/surgery-consent-form'
-      path: '/medical-consent-forms/surgery-consent-form'
-      fullPath: '/medical-consent-forms/surgery-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsSurgeryConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/root-canal-consent-form': {
-      id: '/medical-consent-forms/root-canal-consent-form'
-      path: '/medical-consent-forms/root-canal-consent-form'
-      fullPath: '/medical-consent-forms/root-canal-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsRootCanalConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/orthodontic-consent-form': {
-      id: '/medical-consent-forms/orthodontic-consent-form'
-      path: '/medical-consent-forms/orthodontic-consent-form'
-      fullPath: '/medical-consent-forms/orthodontic-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsOrthodonticConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/oral-surgery-consent-form': {
-      id: '/medical-consent-forms/oral-surgery-consent-form'
-      path: '/medical-consent-forms/oral-surgery-consent-form'
-      fullPath: '/medical-consent-forms/oral-surgery-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsOralSurgeryConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/medical-consent-form-for-minor': {
-      id: '/medical-consent-forms/medical-consent-form-for-minor'
-      path: '/medical-consent-forms/medical-consent-form-for-minor'
-      fullPath: '/medical-consent-forms/medical-consent-form-for-minor'
-      preLoaderRoute: typeof MedicalConsentFormsMedicalConsentFormForMinorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/general-medical-consent-form': {
-      id: '/medical-consent-forms/general-medical-consent-form'
-      path: '/medical-consent-forms/general-medical-consent-form'
-      fullPath: '/medical-consent-forms/general-medical-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/endoscopy-consent-form': {
-      id: '/medical-consent-forms/endoscopy-consent-form'
-      path: '/medical-consent-forms/endoscopy-consent-form'
-      fullPath: '/medical-consent-forms/endoscopy-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsEndoscopyConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/dental-treatment-consent-form': {
-      id: '/medical-consent-forms/dental-treatment-consent-form'
-      path: '/medical-consent-forms/dental-treatment-consent-form'
-      fullPath: '/medical-consent-forms/dental-treatment-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medical-consent-forms/blood-transfusion-consent-form': {
-      id: '/medical-consent-forms/blood-transfusion-consent-form'
-      path: '/medical-consent-forms/blood-transfusion-consent-form'
-      fullPath: '/medical-consent-forms/blood-transfusion-consent-form'
-      preLoaderRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRouteImport
+    '/hipaa-consent-forms/hipaa-authorization-form': {
+      id: '/hipaa-consent-forms/hipaa-authorization-form'
+      path: '/hipaa-consent-forms/hipaa-authorization-form'
+      fullPath: '/hipaa-consent-forms/hipaa-authorization-form'
+      preLoaderRoute: typeof HipaaConsentFormsHipaaAuthorizationFormRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/hipaa-consent-forms/medical-records-release-form': {
@@ -1080,11 +884,207 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HipaaConsentFormsMedicalRecordsReleaseFormRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/hipaa-consent-forms/hipaa-authorization-form': {
-      id: '/hipaa-consent-forms/hipaa-authorization-form'
-      path: '/hipaa-consent-forms/hipaa-authorization-form'
-      fullPath: '/hipaa-consent-forms/hipaa-authorization-form'
-      preLoaderRoute: typeof HipaaConsentFormsHipaaAuthorizationFormRouteImport
+    '/medical-consent-forms/': {
+      id: '/medical-consent-forms/'
+      path: '/medical-consent-forms'
+      fullPath: '/medical-consent-forms/'
+      preLoaderRoute: typeof MedicalConsentFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/blood-transfusion-consent-form': {
+      id: '/medical-consent-forms/blood-transfusion-consent-form'
+      path: '/medical-consent-forms/blood-transfusion-consent-form'
+      fullPath: '/medical-consent-forms/blood-transfusion-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsBloodTransfusionConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/dental-treatment-consent-form': {
+      id: '/medical-consent-forms/dental-treatment-consent-form'
+      path: '/medical-consent-forms/dental-treatment-consent-form'
+      fullPath: '/medical-consent-forms/dental-treatment-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsDentalTreatmentConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/endoscopy-consent-form': {
+      id: '/medical-consent-forms/endoscopy-consent-form'
+      path: '/medical-consent-forms/endoscopy-consent-form'
+      fullPath: '/medical-consent-forms/endoscopy-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsEndoscopyConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/general-medical-consent-form': {
+      id: '/medical-consent-forms/general-medical-consent-form'
+      path: '/medical-consent-forms/general-medical-consent-form'
+      fullPath: '/medical-consent-forms/general-medical-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsGeneralMedicalConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/medical-consent-form-for-minor': {
+      id: '/medical-consent-forms/medical-consent-form-for-minor'
+      path: '/medical-consent-forms/medical-consent-form-for-minor'
+      fullPath: '/medical-consent-forms/medical-consent-form-for-minor'
+      preLoaderRoute: typeof MedicalConsentFormsMedicalConsentFormForMinorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/oral-surgery-consent-form': {
+      id: '/medical-consent-forms/oral-surgery-consent-form'
+      path: '/medical-consent-forms/oral-surgery-consent-form'
+      fullPath: '/medical-consent-forms/oral-surgery-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsOralSurgeryConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/orthodontic-consent-form': {
+      id: '/medical-consent-forms/orthodontic-consent-form'
+      path: '/medical-consent-forms/orthodontic-consent-form'
+      fullPath: '/medical-consent-forms/orthodontic-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsOrthodonticConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/root-canal-consent-form': {
+      id: '/medical-consent-forms/root-canal-consent-form'
+      path: '/medical-consent-forms/root-canal-consent-form'
+      fullPath: '/medical-consent-forms/root-canal-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsRootCanalConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/surgery-consent-form': {
+      id: '/medical-consent-forms/surgery-consent-form'
+      path: '/medical-consent-forms/surgery-consent-form'
+      fullPath: '/medical-consent-forms/surgery-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsSurgeryConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/vaccine-consent-form': {
+      id: '/medical-consent-forms/vaccine-consent-form'
+      path: '/medical-consent-forms/vaccine-consent-form'
+      fullPath: '/medical-consent-forms/vaccine-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsVaccineConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medical-consent-forms/x-ray-consent-form': {
+      id: '/medical-consent-forms/x-ray-consent-form'
+      path: '/medical-consent-forms/x-ray-consent-form'
+      fullPath: '/medical-consent-forms/x-ray-consent-form'
+      preLoaderRoute: typeof MedicalConsentFormsXRayConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/': {
+      id: '/nhs-consent-forms/'
+      path: '/nhs-consent-forms'
+      fullPath: '/nhs-consent-forms/'
+      preLoaderRoute: typeof NhsConsentFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-1': {
+      id: '/nhs-consent-forms/nhs-consent-form-1'
+      path: '/nhs-consent-forms/nhs-consent-form-1'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-1'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-2': {
+      id: '/nhs-consent-forms/nhs-consent-form-2'
+      path: '/nhs-consent-forms/nhs-consent-form-2'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-2'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-3': {
+      id: '/nhs-consent-forms/nhs-consent-form-3'
+      path: '/nhs-consent-forms/nhs-consent-form-3'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-3'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nhs-consent-forms/nhs-consent-form-4': {
+      id: '/nhs-consent-forms/nhs-consent-form-4'
+      path: '/nhs-consent-forms/nhs-consent-form-4'
+      fullPath: '/nhs-consent-forms/nhs-consent-form-4'
+      preLoaderRoute: typeof NhsConsentFormsNhsConsentForm4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/': {
+      id: '/photo-release-forms/'
+      path: '/photo-release-forms'
+      fullPath: '/photo-release-forms/'
+      preLoaderRoute: typeof PhotoReleaseFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/model-release-form': {
+      id: '/photo-release-forms/model-release-form'
+      path: '/photo-release-forms/model-release-form'
+      fullPath: '/photo-release-forms/model-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsModelReleaseFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/photo-release-form': {
+      id: '/photo-release-forms/photo-release-form'
+      path: '/photo-release-forms/photo-release-form'
+      fullPath: '/photo-release-forms/photo-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsPhotoReleaseFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/social-media-photo-consent-form': {
+      id: '/photo-release-forms/social-media-photo-consent-form'
+      path: '/photo-release-forms/social-media-photo-consent-form'
+      fullPath: '/photo-release-forms/social-media-photo-consent-form'
+      preLoaderRoute: typeof PhotoReleaseFormsSocialMediaPhotoConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-release-forms/video-release-form': {
+      id: '/photo-release-forms/video-release-form'
+      path: '/photo-release-forms/video-release-form'
+      fullPath: '/photo-release-forms/video-release-form'
+      preLoaderRoute: typeof PhotoReleaseFormsVideoReleaseFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-consent-forms/': {
+      id: '/travel-consent-forms/'
+      path: '/travel-consent-forms'
+      fullPath: '/travel-consent-forms/'
+      preLoaderRoute: typeof TravelConsentFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-consent-forms/child-travel-consent-form': {
+      id: '/travel-consent-forms/child-travel-consent-form'
+      path: '/travel-consent-forms/child-travel-consent-form'
+      fullPath: '/travel-consent-forms/child-travel-consent-form'
+      preLoaderRoute: typeof TravelConsentFormsChildTravelConsentFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-consent-forms/parental-consent-form-for-travel': {
+      id: '/travel-consent-forms/parental-consent-form-for-travel'
+      path: '/travel-consent-forms/parental-consent-form-for-travel'
+      fullPath: '/travel-consent-forms/parental-consent-form-for-travel'
+      preLoaderRoute: typeof TravelConsentFormsParentalConsentFormForTravelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-consent-forms/passport-consent-form-for-minor': {
+      id: '/travel-consent-forms/passport-consent-form-for-minor'
+      path: '/travel-consent-forms/passport-consent-form-for-minor'
+      fullPath: '/travel-consent-forms/passport-consent-form-for-minor'
+      preLoaderRoute: typeof TravelConsentFormsPassportConsentFormForMinorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waiver-forms/': {
+      id: '/waiver-forms/'
+      path: '/waiver-forms'
+      fullPath: '/waiver-forms/'
+      preLoaderRoute: typeof WaiverFormsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waiver-forms/liability-waiver-form': {
+      id: '/waiver-forms/liability-waiver-form'
+      path: '/waiver-forms/liability-waiver-form'
+      fullPath: '/waiver-forms/liability-waiver-form'
+      preLoaderRoute: typeof WaiverFormsLiabilityWaiverFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waiver-forms/sports-waiver-form': {
+      id: '/waiver-forms/sports-waiver-form'
+      path: '/waiver-forms/sports-waiver-form'
+      fullPath: '/waiver-forms/sports-waiver-form'
+      preLoaderRoute: typeof WaiverFormsSportsWaiverFormRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
